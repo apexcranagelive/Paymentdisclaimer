@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "id",
+    "name": "Indonesian",
+    "nativeName": "Bahasa Indonesia",
+    "dir": "ltr",
+    "translationNotice": "Terjemahan Bahasa Indonesia ini disediakan untuk kenyamanan pelanggan. Teks bahasa Inggris tetap menjadi acuan hukum resmi."
+  },
+  "nav": {
+    "home": "Beranda",
+    "disclaimer": "Penafian",
+    "payment": "Pemberitahuan Pembayaran",
+    "refund": "Kebijakan Pengembalian",
+    "safety": "Keamanan Pelanggan",
+    "contact": "Kontak",
+    "skipToContent": "Lewati ke konten utama",
+    "menuToggle": "Buka menu navigasi",
+    "themeDark": "Ubah ke tema gelap",
+    "themeLight": "Ubah ke tema terang",
+    "searchLanguage": "Cari bahasa...",
+    "noLanguagesFound": "Bahasa tidak ditemukan.",
+    "switchToEnglish": "Lihat dalam bahasa Inggris",
+    "fallbackNotice": "Beberapa teks tidak tersedia dalam bahasa terpilih dan ditampilkan menggunakan referensi bahasa Inggris."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – Pemberitahuan Pembayaran Resmi & Ketentuan Layanan",
+    "docVersionLabel": "Versi Dokumen",
+    "lastUpdatedLabel": "Terakhir Diperbarui",
+    "readDisclaimerBtn": "Baca Penafian Lengkap",
+    "paymentNoticeBtn": "Pemberitahuan Pembayaran",
+    "refundPolicyBtn": "Lihat Kebijakan Pengembalian",
+    "safetyBtn": "Panduan Keamanan",
+    "contactBtn": "Kontak & Keluhan",
+    "copyBtn": "Salin Teks Kebijakan",
+    "copiedMsg": "Teks penafian lengkap disalin ke papan klip.",
+    "printBtn": "Cetak",
+    "downloadBtn": "Unduh TXT",
+    "downloadedMsg": "Penafian diunduh sebagai file TXT.",
+    "shareBtn": "Bagikan Halaman",
+    "sharedMsg": "Tautan siap dibagikan.",
+    "backToTop": "Kembali ke atas",
+    "loadingText": "Memuat Portal Pemberitahuan Resmi APEX",
+    "unconfiguredBadge": "Mode Pemberitahuan Belum Dikonfigurasi"
+  },
+  "home": {
+    "heading": "PEMBERITAHUAN PEMBAYARAN RESMI",
+    "subtitle": "Ketentuan Layanan & Informasi Pelanggan 2026–2027",
+    "announcementTitle": "Pemberitahuan Hukum Wajib Sebelum Pembayaran",
+    "announcementBody": "Harap baca penafian lengkap, ketentuan pembayaran, dan kebijakan pengembalian dana sebelum melakukan pembayaran apa pun.",
+    "docCardTitle": "Catatan Publikasi Portal",
+    "docStatusLabel": "Status Portal",
+    "docStatusValue": "Portal Informasi Independen",
+    "docScopeLabel": "Periode Berlaku",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "Afiliasi Pihak Ketiga",
+    "docAffiliationValue": "Tidak ada (tidak berafiliasi dengan Garena atau Free Fire)",
+    "docJurisdictionLabel": "Kerangka Hukum",
+    "docJurisdictionValue": "Hukum India yang Berlaku",
+    "highlightsKicker": "Ringkasan Informasi Pelanggan",
+    "highlightsTitle": "Ketentuan Penting Sebelum Melanjutkan",
+    "highlightsLead": "Pelajari cara kerja APEX, perlindungan keamanan Anda, serta hak pengembalian dana dan keluhan.",
+    "safetyTitle": "Pemberitahuan Keamanan Pembayaran",
+    "safetyDesc": "Jangan pernah membagikan OTP, UPI PIN, atau kata sandi bank. Verifikasi penerima dan simpan setiap ID transaksi.",
+    "safetyLink": "Tinjau ketentuan pembayaran",
+    "rightsTitle": "Hak Pelanggan & Status Independen",
+    "rightsDesc": "APEX adalah penyedia layanan independen tanpa afiliasi resmi dengan Garena atau Free Fire. Hak konsumen wajib tidak dapat dikesampingkan.",
+    "rightsLink": "Baca semua 12 bagian penafian",
+    "refundTitle": "Ringkasan Pengembalian & Pembatalan",
+    "refundDesc": "Aturan jelas berlaku untuk pembatalan sebelum layanan dimulai, tidak terkirim, selesai sebagian, dan transaksi sengketa.",
+    "refundLink": "Lihat kebijakan lengkap",
+    "contactTitle": "Informasi Kontak & Keluhan",
+    "contactDesc": "Saluran resmi dan panduan pengaduan dipublikasikan secara transparan di sini.",
+    "contactLink": "Buka halaman kontak"
+  },
+  "disclaimer": {
+    "heading": "Penafian Hukum Lengkap & Ketentuan Layanan",
+    "subtitle": "Semua 12 bagian pengungkapan yang mengatur layanan digital APEX, pembayaran, privasi, dan perlindungan konsumen (2026–2027).",
+    "searchPlaceholder": "Cari klausul (mis. Garena, pengembalian dana, OTP)...",
+    "expandAll": "Buka Semua",
+    "collapseAll": "Tutup Semua",
+    "showingCount": "Menampilkan {count} dari 12 bagian",
+    "noResults": "Tidak ada bagian yang cocok dengan pencarian Anda.",
+    "resetSearch": "Hapus pencarian",
+    "ackCheckbox": "Saya telah membaca dan memahami Ketentuan Layanan dan Pemberitahuan Pembayaran APEX.",
+    "ackNote": "Mencentang kotak ini hanya mencatat konfirmasi baca secara lokal. Tidak melepaskan hak hukum apa pun dan tidak memulai pembayaran.",
+    "ackConfirmed": "Konfirmasi baca tercatat secara lokal. Tidak ada pembayaran yang dimulai dan hak konsumen Anda tetap utuh.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "Sifat Layanan",
+        "paragraphs": [
+          "APEX beroperasi secara ketat sebagai penyedia bantuan digital dan dukungan informasi independen berdasarkan permintaan sukarela pelanggan.",
+          "APEX bukan penerbit game, meja bantuan resmi, atau lembaga keuangan."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "Tidak Ada Afiliasi Resmi",
+        "paragraphs": [
+          "APEX adalah layanan independen dan TIDAK berafiliasi resmi, didukung, atau disponsori oleh Garena International, Garena Online, atau Free Fire.",
+          "Semua merek dagang adalah milik pemiliknya masing-masing."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "Tidak Ada Jaminan Unban",
+        "paragraphs": [
+          "APEX tidak memberikan klaim jaminan unban atau kepastian pemulihan akun.",
+          "Garena memegang wewenang tunggal dan final atas seluruh pembatasan akun Free Fire."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "Kebijakan Pembayaran Sukarela",
+        "paragraphs": [
+          "Semua pembayaran ke APEX bersifat sukarela dan hanya dilakukan setelah membaca ruang lingkup layanan dan total biaya.",
+          "Jangan pernah membayar di bawah tekanan atau janji palsu."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "Kebijakan Pengembalian & Pembatalan",
+        "paragraphs": [
+          "Permintaan pengembalian dana dan pembatalan ditangani secara transparan sesuai hukum India yang berlaku dan ketentuan tertulis.",
+          "Berlaku untuk pembatalan sebelum mulai, layanan tidak diberikan, atau selesai sebagian."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "Tanggung Jawab Pelanggan",
+        "paragraphs": [
+          "Pelanggan wajib membaca seluruh pemberitahuan sebelum membayar, memverifikasi penerima resmi, dan menyimpan tanda terima serta ID transaksi.",
+          "Hentikan komunikasi segera jika ada pihak meminta rahasia bank atau akses jarak jauh."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "Privasi & Keamanan Akun",
+        "paragraphs": [
+          "APEX TIDAK PERNAH meminta OTP, UPI PIN, PIN ATM, CVV, atau kata sandi akun Anda.",
+          "Portal statis ini tidak menggunakan cookie pelacakan."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "Aktivitas Terlarang",
+        "paragraphs": [
+          "Akses akun tidak sah, peretasan, phishing, distribusi APK berbahaya, atau penyamaran sebagai staf Garena dilarang keras.",
+          "Semua permintaan ilegal ditolak."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "Keluhan & Hak Pelanggan",
+        "paragraphs": [
+          "Pelanggan mempertahankan semua hak konsumen menurut hukum. Tidak ada penafian yang dapat menghapus kewajiban hukum wajib.",
+          "Anda berhak atas tanda terima, klarifikasi tertulis, dan forum perlindungan konsumen."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "Hukum India yang Berlaku",
+        "paragraphs": [
+          "Pemberitahuan ini dan sengketa diatur oleh hukum India yang berlaku, termasuk Consumer Protection Act 2019, IT Act 2000, dan Indian Contract Act 1872.",
+          "Yurisdiksi pengadilan India yang berwenang tidak dibatasi."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "Komunikasi yang Jujur",
+        "paragraphs": [
+          "APEX berkomitmen pada komunikasi jujur tanpa urgensi palsu, persentase keberhasilan rekayasa, atau layar konfirmasi pembayaran palsu.",
+          "Terjemahan disediakan untuk kemudahan; teks bahasa Inggris adalah acuan hukum."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "Pengakuan Akhir",
+        "paragraphs": [
+          "Dengan melanjutkan, Anda memahami bahwa APEX terpisah dari Garena dan Free Fire, tanpa jaminan unban, dan hak konsumen Anda tetap terlindungi.",
+          "Jika saluran pembayaran atau kontak belum dikonfigurasi, jangan kirim dana ke pihak tidak resmi."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "PEMBERITAHUAN PEMBAYARAN PENTING",
+    "subtitle": "Baca setiap aturan verifikasi di bawah ini sebelum menyetujui transfer dana.",
+    "checklistTitle": "Daftar Periksa Sebelum Pembayaran",
+    "items": [
+      {
+        "title": "Baca ketentuan layanan sebelum membayar",
+        "desc": "Tinjau seluruh 12 bagian Penafian dan Kebijakan Pengembalian APEX."
+      },
+      {
+        "title": "Verifikasi identitas penerima",
+        "desc": "Pastikan rincian penerima sesuai dengan saluran resmi di portal ini."
+      },
+      {
+        "title": "Konfirmasi total jumlah pembayaran",
+        "desc": "Dapatkan konfirmasi tertulis atas jumlah total tanpa biaya tersembunyi."
+      },
+      {
+        "title": "Jangan pernah bagikan OTP atau UPI PIN",
+        "desc": "Penyedia layanan resmi tidak pernah meminta OTP, PIN, atau kata sandi."
+      },
+      {
+        "title": "Simpan tanda terima dan ID transaksi",
+        "desc": "Simpan tangkapan layar, nomor UTR, dan waktu transaksi."
+      },
+      {
+        "title": "Jangan membayar berdasarkan janji unban pasti",
+        "desc": "APEX tidak menjamin unban akun. Keputusan akhir ada pada Garena."
+      },
+      {
+        "title": "Hubungi penyedia untuk tanda terima dan klarifikasi",
+        "desc": "Minta tanda terima resmi segera setelah membayar."
+      }
+    ],
+    "infoSectionTitle": "Informasi Konfirmasi Pembayaran",
+    "unavailableMsg": "Informasi pembayaran saat ini tidak tersedia. Hubungi penyedia layanan resmi untuk instruksi pembayaran yang terverifikasi.",
+    "noFakeNotice": "Demi keamanan Anda, portal ini tidak pernah menampilkan tombol pembayaran palsu atau konfirmasi otomatis tiruan.",
+    "configuredRecipient": "Penerima Terverifikasi",
+    "configuredMethod": "Metode Diterima",
+    "configuredInstructions": "Instruksi Pembayaran",
+    "configuredReceipt": "Panduan Tanda Terima"
+  },
+  "refund": {
+    "heading": "Kebijakan Pengembalian Dana & Pembatalan",
+    "subtitle": "Aturan transparan mengenai pembatalan, tidak terkirim, penyelesaian sebagian, dan keluhan.",
+    "rightsBannerTitle": "Hak Konsumen Wajib Tidak Dapat Dikesampingkan",
+    "rightsBannerBody": "Tidak ada pernyataan di situs ini yang membatasi hak hukum konsumen yang wajib berlaku.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Pembatalan Sebelum Layanan Dimulai",
+        "body": "Jika dibatalkan sebelum pekerjaan dimulai, Anda berhak atas pengembalian penuh sesuai ketentuan."
+      },
+      {
+        "number": "02",
+        "title": "Pembatalan Setelah Layanan Dimulai",
+        "body": "Setelah pekerjaan dimulai dengan persetujuan Anda, pengembalian dinilai secara proporsional berdasarkan tahapan selesai."
+      },
+      {
+        "number": "03",
+        "title": "Layanan Tidak Dikirimkan",
+        "body": "Jika layanan tidak diberikan dalam batas waktu yang disepakati, Anda berhak meminta pengembalian penuh."
+      },
+      {
+        "number": "04",
+        "title": "Penyelesaian Layanan Sebagian",
+        "body": "Jika hanya sebagian layanan selesai, pengembalian proporsional dapat diajukan untuk bagian yang belum selesai."
+      },
+      {
+        "number": "05",
+        "title": "Transaksi yang Disengketakan",
+        "body": "Untuk pemotongan ganda, simpan nomor UTR dan segera hubungi APEX serta bank Anda."
+      },
+      {
+        "number": "06",
+        "title": "Prosedur Permintaan Pengembalian",
+        "body": "Kirim permintaan melalui saluran resmi dengan ID transaksi, tanggal, jumlah, dan alasan (jangan kirim OTP/PIN)."
+      },
+      {
+        "number": "07",
+        "title": "Prosedur Keluhan Pelanggan",
+        "body": "Ajukan keluhan tertulis jika belum terselesaikan; hak eskalasi ke badan perlindungan konsumen tetap berlaku."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "Keamanan Pelanggan & Pencegahan Penipuan",
+    "subtitle": "Peringatan penting untuk melindungi dana, ponsel, dan akun pribadi Anda.",
+    "cards": [
+      {
+        "title": "Jangan pernah bagikan OTP",
+        "body": "OTP mengotorisasi transfer dan login. APEX tidak pernah meminta OTP SMS atau email."
+      },
+      {
+        "title": "Jangan pernah bagikan UPI PIN",
+        "body": "UPI PIN hanya untuk mengirim pembayaran, tidak pernah untuk menerima uang."
+      },
+      {
+        "title": "Jangan bagikan kredensial perbankan",
+        "body": "Jangan ungkapkan nomor kartu, CVV, atau kata sandi internet banking."
+      },
+      {
+        "title": "Jangan instal file APK tak dikenal",
+        "body": "Hindari APK tidak terverifikasi atau aplikasi modifikasi yang sering berisi spyware."
+      },
+      {
+        "title": "Jangan beri akses jarak jauh ke ponsel",
+        "body": "Tolak permintaan memasang AnyDesk, TeamViewer, atau aplikasi berbagi layar."
+      },
+      {
+        "title": "Jangan percaya klaim karyawan Garena palsu",
+        "body": "APEX tidak berafiliasi dengan Garena atau Free Fire. Blokir penipu yang menjual unban resmi."
+      }
+    ],
+    "advisoryTitle": "Verifikasi Sebelum Percaya",
+    "advisoryBody": "Selalu periksa saluran resmi di portal ini sebelum membalas pesan di Telegram atau WhatsApp."
+  },
+  "contact": {
+    "heading": "Kontak Resmi & Informasi Keluhan",
+    "subtitle": "Gunakan hanya saluran resmi di bawah ini untuk tanda terima, klarifikasi, dan keluhan.",
+    "channelsTitle": "Saluran Resmi Terkonfigurasi",
+    "unconfiguredMsg": "Informasi kontak resmi belum dikonfigurasi.",
+    "unconfiguredNote": "Selama saluran resmi belum dikonfigurasi, jangan kirim uang kepada pihak mana pun yang mengaku mewakili APEX.",
+    "telegramLabel": "URL Telegram Resmi",
+    "whatsappLabel": "URL WhatsApp Resmi",
+    "emailLabel": "Email Dukungan",
+    "hoursLabel": "Jam Dukungan",
+    "openChannel": "Buka Saluran Resmi",
+    "notSet": "Belum diatur",
+    "complaintTitle": "Petunjuk Pengajuan Keluhan",
+    "complaintSteps": [
+      {
+        "title": "Siapkan Bukti Transaksi",
+        "desc": "Sertakan ID transaksi (UTR), tanggal, jumlah dibayar, dan ringkasan masalah."
+      },
+      {
+        "title": "Lindungi Data Sensitif",
+        "desc": "JANGAN sertakan OTP, UPI PIN, CVV, atau kata sandi."
+      },
+      {
+        "title": "Kirim via Saluran Resmi",
+        "desc": "Setelah dikonfigurasi, gunakan hanya Email, Telegram, atau WhatsApp resmi di halaman ini."
+      },
+      {
+        "title": "Pertahankan Hak Hukum",
+        "desc": "Simpan salinan semua korespondensi untuk keperluan eskalasi ke lembaga konsumen."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – PORTAL PEMBERITAHUAN RESMI",
+    "portalSubtitle": "Portal Informasi Layanan Independen",
+    "affiliation": "APEX adalah layanan independen dan tidak berafiliasi dengan Garena atau Free Fire.",
+    "copyright": "Copyright © 2026–2027 APEX. Seluruh hak cipta dilindungi.",
+    "links": {
+      "terms": "Ketentuan Layanan",
+      "payment": "Pemberitahuan Pembayaran",
+      "refund": "Kebijakan Pengembalian",
+      "privacy": "Privasi",
+      "safety": "Keamanan Pelanggan"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

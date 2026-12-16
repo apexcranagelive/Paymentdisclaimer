@@ -1,0 +1,19 @@
+{
+  "brand": "APEX",
+  "documentVersion": "v2026.1",
+  "lastUpdated": "2026-12-15",
+  "effectivePeriod": "2026–2027",
+  "payment": {
+    "configured": false,
+    "recipientName": "",
+    "paymentMethod": "",
+    "instructions": "",
+    "receiptGuidance": ""
+  },
+  "contact": {
+    "telegramUrl": "",
+    "whatsappUrl": "",
+    "supportEmail": "",
+    "supportHours": ""
+  }
+}

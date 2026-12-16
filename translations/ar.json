@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "ar",
+    "name": "Arabic",
+    "nativeName": "العربية",
+    "dir": "rtl",
+    "translationNotice": "تم توفير هذه الترجمة العربية لراحة العملاء فقط. يظل النص الإنجليزي هو المرجع القانوني المعتمد."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "disclaimer": "إخلاء المسؤولية",
+    "payment": "إشعار الدفع",
+    "refund": "سياسة الاسترداد",
+    "safety": "أمان العملاء",
+    "contact": "اتصل بنا",
+    "skipToContent": "تخطى إلى المحتوى الرئيسي",
+    "menuToggle": "فتح قائمة التنقل",
+    "themeDark": "التبديل إلى الوضع الداكن",
+    "themeLight": "التبديل إلى الوضع الفاتح",
+    "searchLanguage": "ابحث عن اللغة...",
+    "noLanguagesFound": "لم يتم العثور على لغة مطابقة.",
+    "switchToEnglish": "عرض بالإنجليزية",
+    "fallbackNotice": "بعض النصوص غير متوفرة باللغة المختارة وتم عرضها بالإنجليزية."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – إشعار الدفع الرسمي وشروط الخدمة",
+    "docVersionLabel": "إصدار الوثيقة",
+    "lastUpdatedLabel": "آخر تحديث",
+    "readDisclaimerBtn": "اقرأ إخلاء المسؤولية الكامل",
+    "paymentNoticeBtn": "إشعار الدفع",
+    "refundPolicyBtn": "عرض سياسة الاسترداد",
+    "safetyBtn": "دليل أمان العملاء",
+    "contactBtn": "التواصل والشكاوى",
+    "copyBtn": "نسخ نص السياسة",
+    "copiedMsg": "تم نسخ النص الكامل إلى الحافظة.",
+    "printBtn": "طباعة",
+    "downloadBtn": "تنزيل TXT",
+    "downloadedMsg": "تم تنزيل الوثيقة بصيغة TXT.",
+    "shareBtn": "مشاركة الصفحة",
+    "sharedMsg": "رابط الصفحة جاهز للمشاركة.",
+    "backToTop": "العودة للأعلى",
+    "loadingText": "جارٍ تحميل بوابة APEX الرسمية",
+    "unconfiguredBadge": "وضع الإشعار غير المُعد"
+  },
+  "home": {
+    "heading": "إشعار الدفع الرسمي",
+    "subtitle": "شروط الخدمة ومعلومات العملاء 2026–2027",
+    "announcementTitle": "إشعار قانوني إلزامي قبل الدفع",
+    "announcementBody": "يرجى قراءة إخلاء المسؤولية الكامل وشروط الدفع وسياسة الاسترداد قبل إجراء أي دفعة.",
+    "docCardTitle": "سجل نشر البوابة",
+    "docStatusLabel": "حالة البوابة",
+    "docStatusValue": "بوابة معلومات مستقلة",
+    "docScopeLabel": "فترة السريان",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "الارتباط بأطراف ثالثة",
+    "docAffiliationValue": "لا يوجد (غير تابع لـ Garena أو Free Fire)",
+    "docJurisdictionLabel": "الإطار القانوني",
+    "docJurisdictionValue": "القوانين الهندية المعمول بها",
+    "highlightsKicker": "ملخص معلومات العملاء",
+    "highlightsTitle": "الشروط الأساسية قبل المتابعة",
+    "highlightsLead": "تعرف على آلية عمل APEX، وحماية أمانك، وحقوق الاسترداد وتقديم الشكاوى.",
+    "safetyTitle": "إشعار أمان الدفع",
+    "safetyDesc": "لا تشارك أبداً رمز OTP أو UPI PIN أو كلمات المرور المصرفية. تحقق من هوية المستلم واحتفظ برقم كل معاملة.",
+    "safetyLink": "مراجعة شروط الدفع",
+    "rightsTitle": "حقوق العملاء والاستقلالية",
+    "rightsDesc": "APEX مزود خدمة مستقل وغير تابع رسمياً لـ Garena أو Free Fire. لا يمكن التنازل عن حقوق المستهلك القانونية.",
+    "rightsLink": "اقرأ البنود الـ 12 كاملة",
+    "refundTitle": "ملخص الاسترداد والإلغاء",
+    "refundDesc": "تنطبق قواعد واضحة على الإلغاء قبل بدء الخدمة، وعدم التسليم، والتنفيذ الجزئي، والمعاملات المتنازع عليها.",
+    "refundLink": "عرض السياسة الكاملة",
+    "contactTitle": "معلومات التواصل والشكاوى",
+    "contactDesc": "تُنشر القنوات الرسمية وإجراءات الشكاوى بشفافية. تحقق من القنوات الرسمية هنا قبل تحويل أي أموال.",
+    "contactLink": "فتح صفحة التواصل"
+  },
+  "disclaimer": {
+    "heading": "إخلاء المسؤولية القانوني الكامل وشروط الخدمة",
+    "subtitle": "جميع الأقسام الـ 12 التي تحكم خدمات APEX الرقمية والمدفوعات والخصوصية وحماية المستهلك (2026–2027).",
+    "searchPlaceholder": "ابحث في البنود (مثل Garena، استرداد، OTP)...",
+    "expandAll": "توسيع الكل",
+    "collapseAll": "طي الكل",
+    "showingCount": "عرض {count} من أصل 12 قسماً",
+    "noResults": "لم تطابق أي أقسام بحثك.",
+    "resetSearch": "مسح البحث",
+    "ackCheckbox": "لقد قرأت وفهمت شروط خدمة APEX وإشعار الدفع.",
+    "ackNote": "تحديد هذا المربع يسجل تأكيد قراءة محلياً فقط. ولا يتنازل عن أي حقوق قانونية ولا يبدأ أي عملية دفع.",
+    "ackConfirmed": "تم تسجيل تأكيد القراءة محلياً. لم يتم بدء أي دفع وتظل حقوقك كمستهلك محفوظة بالكامل.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "طبيعة الخدمة",
+        "paragraphs": [
+          "تعمل APEX حصرياً كمزود مستقل للمساعدة الرقمية والدعم المعلوماتي بناءً على طلب العميل الطوعي.",
+          "ليست APEX ناشراً للألعاب أو مكتب دعم رسمي أو مؤسسة مالية."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "عدم وجود ارتباط رسمي",
+        "paragraphs": [
+          "APEX مزود خدمة مستقل وغير تابع أو مدعوم أو معتمد رسمياً من Garena International أو Garena Online أو Free Fire.",
+          "جميع العلامات التجارية مملوكة لأصحابها."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "عدم وجود ضمان لرفع الحظر",
+        "paragraphs": [
+          "لا تقدم APEX أي ضمانات لرفع الحظر أو استعادة الحسابات.",
+          "تحتفظ Garena وحدها بالسلطة النهائية والحصرية على جميع قيود حسابات Free Fire."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "سياسة الدفع الطوعي",
+        "paragraphs": [
+          "جميع المدفوعات لـ APEX طوعية تماماً ولا ينبغي إجراؤها إلا بعد قراءة نطاق الخدمة والسعر الإجمالي.",
+          "لا تدفع أبداً تحت الضغط أو الوعود المضللة."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "سياسة الاسترداد والإلغاء",
+        "paragraphs": [
+          "تُعالج طلبات الاسترداد والإلغاء بشفافية وفق القوانين الهندية المعمول بها والشروط المكتوبة.",
+          "يحق للعملاء طلب الاسترداد عند الإلغاء قبل البدء أو عدم التسليم أو التنفيذ الجزئي."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "مسؤوليات العميل",
+        "paragraphs": [
+          "يتحمل العميل مسؤولية قراءة الإشعارات قبل الدفع والتحقق من المستلم الرسمي وحفظ الإيصالات وأرقام المعاملات.",
+          "أوقف التواصل فوراً إذا طلب أي شخص بيانات مصرفية سرية أو وصولاً عن بُعد."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "الخصوصية وأمان الحساب",
+        "paragraphs": [
+          "لن تطلب APEX أبداً رمز OTP أو UPI PIN أو الرقم السري أو CVV أو كلمات المرور.",
+          "لا تستخدم هذه البوابة الثابتة ملفات تعريف ارتباط للتتبع."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "الأنشطة المحظورة",
+        "paragraphs": [
+          "يُحظر تماماً الوصول غير المصرح به أو الاختراق أو التصيد أو توزيع ملفات APK الضارة أو انتحال صفة موظفي Garena.",
+          "تُرفض جميع الطلبات غير القانونية."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "شكاوى العملاء وحقوقهم",
+        "paragraphs": [
+          "يحتفظ العملاء بجميع حقوقهم القانونية. لا يمكن لأي إخلاء مسؤولية إلغاء الالتزامات القانونية الإلزامية.",
+          "للعملاء الحق في الحصول على إيصالات وتوضيحات مكتوبة واللجوء إلى هيئات حماية المستهلك."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "القوانين الهندية المعمول بها",
+        "paragraphs": [
+          "تخضع هذه الإشعارات والنزاعات للقوانين الهندية السارية، بما فيها قانون حماية المستهلك 2019 وقانون تقنية المعلومات 2000 وقانون العقود 1872.",
+          "لا يحد أي نص من اختصاص المحاكم الهندية المختصة."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "التواصل الصادق",
+        "paragraphs": [
+          "تلتزم APEX بالتواصل الصادق والواضح دون استعجال زائف أو نسب نجاح مختلقة أو شاشات تأكيد دفع وهمية.",
+          "الترجمات للتيسير فقط؛ ويبقى النص الإنجليزي هو المرجع القانوني."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "الإقرار النهائي",
+        "paragraphs": [
+          "بالمتابعة، تقر بأن APEX مستقلة عن Garena وFree Fire، ولا تضمن رفع الحظر، وتحتفظ بحقوق المستهلك القانونية.",
+          "إذا كانت قنوات الدفع أو التواصل غير مُعدة هنا، فلا تحول أموالاً لأي طرف ثالث."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "إشعار دفع مهم",
+    "subtitle": "اقرأ كل قاعدة تحقق أدناه قبل الموافقة على أي تحويل مالي.",
+    "checklistTitle": "قائمة التحقق قبل الدفع",
+    "items": [
+      {
+        "title": "اقرأ شروط الخدمة قبل الدفع",
+        "desc": "راجع الأقسام الـ 12 من إخلاء المسؤولية وسياسة الاسترداد."
+      },
+      {
+        "title": "تحقق من هوية المستلم",
+        "desc": "تأكد من تطابق بيانات المستلم مع القنوات الرسمية المعلنة في هذه البوابة."
+      },
+      {
+        "title": "أكد المبلغ الإجمالي",
+        "desc": "احصل على تأكيد مكتوب للمبلغ الدقيق دون أي رسوم خفية."
+      },
+      {
+        "title": "لا تشارك أبداً OTP أو UPI PIN",
+        "desc": "لا يطلب أي مزود خدمة موثوق رمز OTP أو رقم PIN أو كلمة مرور."
+      },
+      {
+        "title": "احتفظ بالإيصالات وأرقام المعاملات",
+        "desc": "احفظ لقطات الشاشة وأرقام UTR وتواريخ الدفع."
+      },
+      {
+        "title": "لا تدفع بناءً على وعود مضمونة لرفع الحظر",
+        "desc": "لا تضمن APEX رفع الحظر؛ القرار النهائي يعود لـ Garena."
+      },
+      {
+        "title": "تواصل للحصول على إيصال وتوضيح",
+        "desc": "اطلب إيصالاً رسمياً وتأكيداً مكتوباً فور الدفع."
+      }
+    ],
+    "infoSectionTitle": "معلومات تأكيد الدفع",
+    "unavailableMsg": "معلومات الدفع غير متوفرة حالياً. تواصل مع مزود الخدمة الرسمي للحصول على تعليمات دفع موثقة.",
+    "noFakeNotice": "لحمايتك، لا تستخدم هذه البوابة أي أزرار دفع وهمية أو شاشات تأكيد تلقائية مزيفة.",
+    "configuredRecipient": "المستلم الموثق",
+    "configuredMethod": "الطريقة المقبولة",
+    "configuredInstructions": "تعليمات الدفع",
+    "configuredReceipt": "إرشادات الإيصال والتأكيد"
+  },
+  "refund": {
+    "heading": "سياسة الاسترداد والإلغاء",
+    "subtitle": "قواعد واضحة للإلغاء وعدم التسليم والتنفيذ الجزئي وشكاوى العملاء.",
+    "rightsBannerTitle": "لا يمكن التنازل عن حقوق المستهلك الإلزامية",
+    "rightsBannerBody": "لا يقيد أي بيان في هذا الموقع حقوق المستهلك الإلزامية الممنوحة بموجب القانون.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "الإلغاء قبل بدء الخدمة",
+        "body": "عند الإلغاء قبل بدء العمل، يحق لك استرداد كامل الرسوم المدفوعة وفق الشروط المتفق عليها."
+      },
+      {
+        "number": "02",
+        "title": "الإلغاء بعد بدء الخدمة",
+        "body": "بعد بدء العمل بموافقتك، يُقيم الاسترداد نسبياً وفق المراحل المنجزة والقانون المعمول به."
+      },
+      {
+        "number": "03",
+        "title": "عدم تسليم الخدمة",
+        "body": "إذا لم تُقدم الخدمة المتفق عليها ضمن المدة المحددة، يحق لك طلب استرداد كامل."
+      },
+      {
+        "number": "04",
+        "title": "اكتمال جزء من الخدمة",
+        "body": "عند تنفيذ جزء فقط من الخدمة، يمكن طلب استرداد نسبي للجزء غير المنفذ."
+      },
+      {
+        "number": "05",
+        "title": "المعاملات المتنازع عليها",
+        "body": "في حال الخصم المكرر، احتفظ برقم UTR وتواصل فوراً مع APEX والبنك."
+      },
+      {
+        "number": "06",
+        "title": "إجراءات طلب الاسترداد",
+        "body": "أرسل رقم المعاملة والتاريخ والمبلغ والسبب عبر القناة الرسمية دون إرسال OTP أو PIN."
+      },
+      {
+        "number": "07",
+        "title": "إجراءات شكاوى العملاء",
+        "body": "إذا لم يُحل النزاع، قدم شكوى مكتوبة، وتظل حقوقك لدى هيئات حماية المستهلك محفوظة."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "أمان العملاء والوقاية من الاحتيال",
+    "subtitle": "تحذيرات أساسية لحماية أموالك وهاتفك وبياناتك من المنتحلين.",
+    "cards": [
+      {
+        "title": "لا تشارك رمز OTP أبداً",
+        "body": "تُجيز رموز OTP التحويلات المصرفية. لن تطلب APEX أبداً رمز OTP عبر الرسائل أو البريد."
+      },
+      {
+        "title": "لا تشارك UPI PIN أبداً",
+        "body": "رقم UPI PIN لإرسال الأموال فقط، ولا يُدخل أبداً لاستلام المال."
+      },
+      {
+        "title": "لا تشارك البيانات المصرفية",
+        "body": "لا تكشف أرقام البطاقات أو CVV أو كلمات مرور الخدمات المصرفية."
+      },
+      {
+        "title": "لا تثبّت ملفات APK مجهولة",
+        "body": "تجنب تنزيل ملفات APK غير الموثوقة أو التطبيقات المعدلة لاحتوائها غالباً على برمجيات تجسس."
+      },
+      {
+        "title": "لا تمنح وصولاً عن بُعد لهاتفك",
+        "body": "ارفض تثبيت تطبيقات مشاركة الشاشة مثل AnyDesk أو TeamViewer."
+      },
+      {
+        "title": "لا تثق بمزاعم موظفي Garena المزيفين",
+        "body": "APEX مستقلة عن Garena وFree Fire. احظر كل من يزعم أنه موظف رسمي لبيع رفع الحظر."
+      }
+    ],
+    "advisoryTitle": "تحقق قبل أن تثق",
+    "advisoryBody": "تحقق دائماً من القنوات الرسمية في هذه البوابة قبل الرد على رسائل تيليجرام أو واتساب."
+  },
+  "contact": {
+    "heading": "معلومات التواصل والشكاوى الرسمية",
+    "subtitle": "استخدم القنوات الرسمية الموضحة أدناه فقط للإيصالات والاستفسارات والشكاوى.",
+    "channelsTitle": "القنوات الرسمية المُعدة",
+    "unconfiguredMsg": "لم يتم إعداد معلومات التواصل الرسمية بعد.",
+    "unconfiguredNote": "حتى يتم إعداد القنوات الرسمية هنا، لا ترسل أموالاً أو وثائق لأي حساب يدعي تمثيل APEX.",
+    "telegramLabel": "رابط Telegram الرسمي",
+    "whatsappLabel": "رابط WhatsApp الرسمي",
+    "emailLabel": "بريد الدعم الإلكتروني",
+    "hoursLabel": "ساعات الدعم",
+    "openChannel": "فتح القناة الرسمية",
+    "notSet": "غير مُعد",
+    "complaintTitle": "تعليمات تقديم الشكوى",
+    "complaintSteps": [
+      {
+        "title": "تجهيز إثبات المعاملة",
+        "desc": "أرفق رقم المعاملة (UTR) والتاريخ والمبلغ وملخص المشكلة."
+      },
+      {
+        "title": "حماية البيانات الحساسة",
+        "desc": "لا ترسل أبداً OTP أو UPI PIN أو CVV أو كلمات المرور."
+      },
+      {
+        "title": "الإرسال عبر القناة الرسمية",
+        "desc": "استخدم فقط البريد الرسمي أو Telegram أو WhatsApp عند إعدادها هنا."
+      },
+      {
+        "title": "الاحتفاظ بالحقوق القانونية",
+        "desc": "احتفظ بنسخ من جميع المراسلات للجوء إلى هيئات حماية المستهلك عند الحاجة."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – بوابة الإشعارات الرسمية",
+    "portalSubtitle": "بوابة معلومات خدمات مستقلة",
+    "affiliation": "APEX خدمة مستقلة وليست تابعة لـ Garena أو Free Fire.",
+    "copyright": "Copyright © 2026–2027 APEX. جميع الحقوق محفوظة.",
+    "links": {
+      "terms": "شروط الخدمة",
+      "payment": "إشعار الدفع",
+      "refund": "سياسة الاسترداد",
+      "privacy": "الخصوصية",
+      "safety": "أمان العملاء"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

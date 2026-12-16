@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "tr",
+    "name": "Turkish",
+    "nativeName": "Türkçe",
+    "dir": "ltr",
+    "translationNotice": "Bu Türkçe çeviri müşteri kolaylığı için sağlanmıştır. Yasal açıdan İngilizce metin esas alınır."
+  },
+  "nav": {
+    "home": "Genel Bakış",
+    "disclaimer": "Yasal Uyarı",
+    "payment": "Ödeme Bildirimi",
+    "refund": "İade Politikası",
+    "safety": "Müşteri Güvenliği",
+    "contact": "İletişim",
+    "skipToContent": "Ana içeriğe geç",
+    "menuToggle": "Menüyü aç",
+    "themeDark": "Koyu temaya geç",
+    "themeLight": "Açık temaya geç",
+    "searchLanguage": "Dil ara...",
+    "noLanguagesFound": "Eşleşen dil bulunamadı.",
+    "switchToEnglish": "İngilizce görüntüle",
+    "fallbackNotice": "Seçilen dilde bulunmayan bazı metinler İngilizce referansla gösterilmektedir."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – Resmi Ödeme Bildirimi ve Hizmet Şartları",
+    "docVersionLabel": "Belge Sürümü",
+    "lastUpdatedLabel": "Son Güncelleme",
+    "readDisclaimerBtn": "Tam Yasal Uyarıyı Oku",
+    "paymentNoticeBtn": "Ödeme Bildirimi",
+    "refundPolicyBtn": "İade Politikasını Gör",
+    "safetyBtn": "Güvenlik Rehberi",
+    "contactBtn": "İletişim ve Şikayet",
+    "copyBtn": "Metni Kopyala",
+    "copiedMsg": "Tam yasal uyarı panoya kopyalandı.",
+    "printBtn": "Yazdır",
+    "downloadBtn": "TXT İndir",
+    "downloadedMsg": "Metin TXT dosyası olarak indirildi.",
+    "shareBtn": "Sayfayı Paylaş",
+    "sharedMsg": "Sayfa bağlantısı paylaşıma hazır.",
+    "backToTop": "Yukarı çık",
+    "loadingText": "APEX Resmi Bildirim Portalı Yükleniyor",
+    "unconfiguredBadge": "Yapılandırılmamış Bildirim Modu"
+  },
+  "home": {
+    "heading": "RESMİ ÖDEME BİLDİRİMİ",
+    "subtitle": "Hizmet Şartları ve Müşteri Bilgileri 2026–2027",
+    "announcementTitle": "Ödeme Öncesi Zorunlu Yasal Bildirim",
+    "announcementBody": "Herhangi bir ödeme yapmadan önce lütfen tam yasal uyarıyı, ödeme koşullarını ve iade politikasını okuyun.",
+    "docCardTitle": "Yayın Kaydı",
+    "docStatusLabel": "Portal Durumu",
+    "docStatusValue": "Bağımsız Bilgi Portalı",
+    "docScopeLabel": "Geçerlilik Dönemi",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "Üçüncü Taraf Bağlantısı",
+    "docAffiliationValue": "Yok (Garena veya Free Fire ile bağlantılı değil)",
+    "docJurisdictionLabel": "Geçerli Hukuk",
+    "docJurisdictionValue": "Uygulanabilir Hindistan Yasaları",
+    "highlightsKicker": "Müşteri Bilgi Özeti",
+    "highlightsTitle": "Devam Etmeden Önce Temel Koşullar",
+    "highlightsLead": "APEX'in nasıl çalıştığını, güvenliğinizin nasıl korunduğunu ve iade/şikayet haklarınızı inceleyin.",
+    "safetyTitle": "Ödeme Güvenliği Bildirimi",
+    "safetyDesc": "Asla OTP, UPI PIN veya banka şifresi paylaşmayın. Ödeme öncesi alıcıyı doğrulayın ve işlem kimliklerini saklayın.",
+    "safetyLink": "Ödeme koşullarını incele",
+    "rightsTitle": "Müşteri Hakları ve Bağımsızlık",
+    "rightsDesc": "APEX, Garena veya Free Fire ile resmi bağı olmayan bağımsız bir hizmet sağlayıcıdır. Yasal tüketici haklarından feragat edilemez.",
+    "rightsLink": "12 bölümün tamamını oku",
+    "refundTitle": "İade ve İptal Özeti",
+    "refundDesc": "Hizmet başlamadan iptal, teslim edilmeme, kısmi tamamlama ve itiraz edilen işlemler için açık kurallar geçerlidir.",
+    "refundLink": "Tam iade politikasını gör",
+    "contactTitle": "İletişim ve Şikayet Bilgileri",
+    "contactDesc": "Resmi destek kanalları ve şikayet adımları şeffaf biçimde yayınlanır.",
+    "contactLink": "İletişim sayfasını aç"
+  },
+  "disclaimer": {
+    "heading": "Tam Yasal Uyarı ve Hizmet Şartları",
+    "subtitle": "APEX dijital hizmetlerini, ödemeleri, gizliliği ve tüketici korumasını düzenleyen 12 bölüm (2026–2027).",
+    "searchPlaceholder": "Maddelerde ara (örn. Garena, iade, OTP)...",
+    "expandAll": "Tümünü Genişlet",
+    "collapseAll": "Tümünü Daralt",
+    "showingCount": "12 bölümden {count} tanesi gösteriliyor",
+    "noResults": "Aramanızla eşleşen bölüm bulunamadı.",
+    "resetSearch": "Aramayı temizle",
+    "ackCheckbox": "APEX Hizmet Şartlarını ve Ödeme Bildirimini okudum ve anladım.",
+    "ackNote": "Bu kutucuğu işaretlemek yalnızca yerel okuma onayını kaydeder; yasal haklardan feragat etmez ve ödeme başlatmaz.",
+    "ackConfirmed": "Okuma onayı yerel olarak kaydedildi. Ödeme başlatılmadı ve tüketici haklarınız eksiksiz korunuyor.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "Hizmetin Niteliği",
+        "paragraphs": [
+          "APEX yalnızca müşterinin gönüllü talebi üzerine danışmanlık ve prosedürel belge rehberliği sunan bağımsız bir destek sağlayıcısıdır.",
+          "Oyun yayıncısı, resmi destek masası veya finans kurumu değildir."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "Resmi Bağlantı Yoktur",
+        "paragraphs": [
+          "APEX bağımsızdır ve Garena International, Garena Online veya Free Fire ile resmi hiçbir bağı yoktur.",
+          "Tüm ticari markalar ilgili sahiplerine aittir."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "Ban Kaldırma Garantisi Yoktur",
+        "paragraphs": [
+          "APEX hiçbir ban kaldırma veya hesap kurtarma garantisi vermez.",
+          "Free Fire hesap kısıtlamalarında nihai yetki yalnızca Garena'ya aittir."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "Gönüllü Ödeme Politikası",
+        "paragraphs": [
+          "APEX'e yapılan tüm ödemeler gönüllüdür ve hizmet kapsamı ile toplam tutar okunduktan sonra yapılmalıdır.",
+          "Baskı veya yanıltıcı vaatlerle ödeme yapmayın."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "İade ve İptal Politikası",
+        "paragraphs": [
+          "İade ve iptal talepleri yürürlükteki Hindistan yasaları ve yazılı şartlar çerçevesinde şeffaf biçimde değerlendirilir.",
+          "Başlamadan iptal, teslim edilmeme veya kısmi tamamlama hallerinde inceleme talep edilebilir."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "Müşteri Sorumlulukları",
+        "paragraphs": [
+          "Ödeme öncesi bildirimleri okumak, resmi alıcıyı doğrulamak ve makbuz ile işlem ID'sini saklamak müşterinin sorumluluğundadır.",
+          "Banka şifresi veya uzaktan erişim isteyen kişilerle iletişimi derhal kesin."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "Gizlilik ve Hesap Güvenliği",
+        "paragraphs": [
+          "APEX ASLA OTP, UPI PIN, ATM PIN, CVV veya hesap şifresi istemez.",
+          "Bu statik portal izleme çerezi kullanmaz."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "Yasak Faaliyetler",
+        "paragraphs": [
+          "Yetkisiz erişim, hackleme, oltalama, zararlı APK dağıtımı veya Garena çalışanı taklidi kesinlikle yasaktır.",
+          "Yasa dışı talepler reddedilir."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "Müşteri Şikayetleri ve Hakları",
+        "paragraphs": [
+          "Müşteriler tüm yasal tüketici haklarını korur. Hiçbir uyarı zorunlu yasal sorumlulukları ortadan kaldıramaz.",
+          "Makbuz, yazılı açıklama ve tüketici mercilerine başvuru hakkı saklıdır."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "Uygulanabilir Hindistan Yasaları",
+        "paragraphs": [
+          "Bu bildirimler ve uyuşmazlıklar Tüketiciyi Koruma Yasası 2019, BT Yasası 2000 ve Hindistan Sözleşmeler Yasası 1872 kapsamındadır.",
+          "Yetkili Hindistan mahkemelerinin yargı yetkisi sınırlanmaz."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "Dürüst İletişim",
+        "paragraphs": [
+          "APEX sahte aciliyet, uydurma başarı oranları veya sahte ödeme ekranları olmadan dürüst iletişim taahhüt eder.",
+          "Çeviriler kolaylık içindir; yasal referans İngilizce metindir."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "Son Onay",
+        "paragraphs": [
+          "Devam ederek APEX'in Garena ve Free Fire'dan bağımsız olduğunu, ban kaldırma garantisi olmadığını ve tüketici haklarınızın korunduğunu kabul edersiniz.",
+          "Kanallar yapılandırılmamışsa üçüncü kişilere para göndermeyin."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "ÖNEMLİ ÖDEME BİLDİRİMİ",
+    "subtitle": "Transferi onaylamadan önce aşağıdaki tüm doğrulama kurallarını okuyun.",
+    "checklistTitle": "Ödeme Öncesi Kontrol Listesi",
+    "items": [
+      {
+        "title": "Ödemeden önce hizmet şartlarını okuyun",
+        "desc": "Transferden önce Yasal Uyarı ve İade Politikasının 12 bölümünü inceleyin."
+      },
+      {
+        "title": "Alıcının kimliğini doğrulayın",
+        "desc": "Alıcı bilgilerinin bu resmi portaldaki doğrulanmış kanallarla eşleştiğinden emin olun."
+      },
+      {
+        "title": "Toplam ödeme tutarını onaylayın",
+        "desc": "Gizli ücret olmaksızın kesin tutarın yazılı onayını alın."
+      },
+      {
+        "title": "Asla OTP veya UPI PIN paylaşmayın",
+        "desc": "Meşru sağlayıcılar ödeme doğrulamak için OTP, PIN veya şifre istemez."
+      },
+      {
+        "title": "Makbuzları ve işlem ID'lerini saklayın",
+        "desc": "Ekran görüntülerini ve UTR numaralarını kaydedin."
+      },
+      {
+        "title": "Garantili ban kaldırma vaadine ödeme yapmayın",
+        "desc": "APEX hesap açılmasını garanti etmez. Nihai yetki Garena'dadır."
+      },
+      {
+        "title": "Makbuz ve açıklama için iletişime geçin",
+        "desc": "Ödeme sonrası hemen resmi makbuz talep edin."
+      }
+    ],
+    "infoSectionTitle": "Ödeme Onay Bilgileri",
+    "unavailableMsg": "Ödeme bilgileri şu anda kullanılamıyor. Doğrulanmış ödeme talimatları için resmi hizmet sağlayıcıyla iletişime geçin.",
+    "noFakeNotice": "Güvenliğiniz için bu portalda sahte ödeme düğmeleri veya otomatik onay ekranları bulunmaz.",
+    "configuredRecipient": "Doğrulanmış Alıcı",
+    "configuredMethod": "Kabul Edilen Yöntem",
+    "configuredInstructions": "Ödeme Talimatları",
+    "configuredReceipt": "Makbuz Rehberi"
+  },
+  "refund": {
+    "heading": "İade ve İptal Politikası",
+    "subtitle": "İptal, teslim edilmeme, kısmi tamamlama ve şikayetlere dair açık kurallar.",
+    "rightsBannerTitle": "Zorunlu Tüketici Haklarından Feragat Edilemez",
+    "rightsBannerBody": "Bu sitedeki hiçbir ifade yasal zorunlu tüketici haklarını kısıtlayamaz.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Hizmet Başlamadan Önce İptal",
+        "body": "Çalışma başlamadan iptal edilirse ödenen ücretin tamamı iade edilir."
+      },
+      {
+        "number": "02",
+        "title": "Hizmet Başladıktan Sonra İptal",
+        "body": "Onayınızla çalışma başladıktan sonra tamamlanan aşamalara göre orantılı iade değerlendirilir."
+      },
+      {
+        "number": "03",
+        "title": "Hizmetin Sunulmaması",
+        "body": "Belirtilen sürede hizmet sunulmazsa tam iade talep edebilirsiniz."
+      },
+      {
+        "number": "04",
+        "title": "Kısmi Hizmet Tamamlama",
+        "body": "Hizmetin yalnızca bir kısmı tamamlandıysa kalan kısım için orantılı iade istenebilir."
+      },
+      {
+        "number": "05",
+        "title": "İtiraz Edilen İşlemler",
+        "body": "Çift çekimlerde UTR numarasını saklayıp derhal APEX ve bankanıza ulaşın."
+      },
+      {
+        "number": "06",
+        "title": "İade Talep Prosedürü",
+        "body": "Resmi kanaldan işlem ID, tarih, tutar ve nedeni iletin; OTP/PIN göndermeyin."
+      },
+      {
+        "number": "07",
+        "title": "Müşteri Şikayet Prosedürü",
+        "body": "Çözüm sağlanmazsa yazılı şikayet gönderin; tüketici hakem heyetlerine başvurma hakkınız saklıdır."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "Müşteri Güvenliği ve Dolandırıcılığı Önleme",
+    "subtitle": "Paranızı, telefonunuzu ve hesaplarınızı korumak için kritik güvenlik uyarıları.",
+    "cards": [
+      {
+        "title": "OTP asla paylaşmayın",
+        "body": "OTP banka işlemlerini ve girişleri onaylar. APEX asla SMS veya e-posta OTP istemez."
+      },
+      {
+        "title": "UPI PIN asla paylaşmayın",
+        "body": "UPI PIN yalnızca para göndermek içindir; para almak için asla girilmez."
+      },
+      {
+        "title": "Banka bilgilerini paylaşmayın",
+        "body": "Kart numarası, CVV veya internet bankacılığı şifresini kimseye vermeyin."
+      },
+      {
+        "title": "Bilinmeyen APK dosyaları yüklemeyin",
+        "body": "Doğrulanmamış APK veya modifiye uygulamalar casus yazılım içerebilir."
+      },
+      {
+        "title": "Telefonunuza uzaktan erişim vermeyin",
+        "body": "AnyDesk veya TeamViewer gibi ekran paylaşım uygulamalarını kurmayın."
+      },
+      {
+        "title": "Sahte Garena çalışanlarına inanmayın",
+        "body": "APEX'in Garena veya Free Fire ile bağı yoktur. Ücretli resmi ban açma vaat edenleri engelleyin."
+      }
+    ],
+    "advisoryTitle": "Güvenmeden Önce Doğrulayın",
+    "advisoryBody": "Telegram veya WhatsApp mesajlarına yanıt vermeden önce her zaman bu portaldaki resmi kanalları kontrol edin."
+  },
+  "contact": {
+    "heading": "Resmi İletişim ve Şikayet Bilgileri",
+    "subtitle": "Makbuz, açıklama ve şikayetler için yalnızca aşağıdaki resmi kanalları kullanın.",
+    "channelsTitle": "Yapılandırılmış Resmi Kanallar",
+    "unconfiguredMsg": "Resmi iletişim bilgileri henüz yapılandırılmamıştır.",
+    "unconfiguredNote": "Resmi kanallar burada yapılandırılana kadar APEX adına para isteyen üçüncü kişilere ödeme yapmayın.",
+    "telegramLabel": "Resmi Telegram URL",
+    "whatsappLabel": "Resmi WhatsApp URL",
+    "emailLabel": "Destek E-postası",
+    "hoursLabel": "Destek Saatleri",
+    "openChannel": "Resmi Kanalı Aç",
+    "notSet": "Yapılandırılmadı",
+    "complaintTitle": "Şikayet Gönderim Talimatları",
+    "complaintSteps": [
+      {
+        "title": "İşlem Kanıtlarını Hazırlayın",
+        "desc": "İşlem ID (UTR), tarih, tutar ve kısa özeti ekleyin."
+      },
+      {
+        "title": "Hassas Verileri Koruyun",
+        "desc": "Mesajlara ASLA OTP, UPI PIN, CVV veya şifre eklemeyin."
+      },
+      {
+        "title": "Resmi Kanaldan Gönderin",
+        "desc": "Yapılandırıldığında yalnızca bu sayfadaki e-posta, Telegram veya WhatsApp'ı kullanın."
+      },
+      {
+        "title": "Yasal Haklarınızı Koruyun",
+        "desc": "Tüm yazışmaların kopyasını saklayın; gerekirse tüketici mercilerine başvurun."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – RESMİ BİLDİRİM PORTALI",
+    "portalSubtitle": "Bağımsız Hizmet Bilgi Portalı",
+    "affiliation": "APEX bağımsız bir hizmettir ve Garena veya Free Fire ile bağlantılı değildir.",
+    "copyright": "Copyright © 2026–2027 APEX. Tüm hakları saklıdır.",
+    "links": {
+      "terms": "Hizmet Şartları",
+      "payment": "Ödeme Bildirimi",
+      "refund": "İade Politikası",
+      "privacy": "Gizlilik",
+      "safety": "Müşteri Güvenliği"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

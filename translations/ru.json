@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "ru",
+    "name": "Russian",
+    "nativeName": "Русский",
+    "dir": "ltr",
+    "translationNotice": "Данный перевод на русский язык предоставлен для удобства пользователей. Юридически определяющим остаётся английский текст."
+  },
+  "nav": {
+    "home": "Главная",
+    "disclaimer": "Дисклеймер",
+    "payment": "Уведомление об оплате",
+    "refund": "Возврат средств",
+    "safety": "Безопасность",
+    "contact": "Контакты",
+    "skipToContent": "Перейти к основному содержанию",
+    "menuToggle": "Открыть меню навигации",
+    "themeDark": "Включить тёмную тему",
+    "themeLight": "Включить светлую тему",
+    "searchLanguage": "Поиск языка...",
+    "noLanguagesFound": "Подходящий язык не найден.",
+    "switchToEnglish": "Открыть на английском",
+    "fallbackNotice": "Некоторые строки недоступны на выбранном языке и показаны на английском."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – Официальное уведомление об оплате и условия обслуживания",
+    "docVersionLabel": "Версия документа",
+    "lastUpdatedLabel": "Последнее обновление",
+    "readDisclaimerBtn": "Читать полный дисклеймер",
+    "paymentNoticeBtn": "Уведомление об оплате",
+    "refundPolicyBtn": "Политика возврата",
+    "safetyBtn": "Руководство по безопасности",
+    "contactBtn": "Контакты и жалобы",
+    "copyBtn": "Копировать текст",
+    "copiedMsg": "Полный текст скопирован в буфер обмена.",
+    "printBtn": "Печать",
+    "downloadBtn": "Скачать TXT",
+    "downloadedMsg": "Документ загружен в формате TXT.",
+    "shareBtn": "Поделиться",
+    "sharedMsg": "Ссылка готова для отправки.",
+    "backToTop": "Наверх",
+    "loadingText": "Загрузка официального портала APEX",
+    "unconfiguredBadge": "Режим без настроенных реквизитов"
+  },
+  "home": {
+    "heading": "ОФИЦИАЛЬНОЕ УВЕДОМЛЕНИЕ ОБ ОПЛАТЕ",
+    "subtitle": "Условия обслуживания и информация для клиентов 2026–2027",
+    "announcementTitle": "Обязательное юридическое уведомление до оплаты",
+    "announcementBody": "Пожалуйста, внимательно прочитайте полный дисклеймер, условия оплаты и политику возврата перед совершением любого платежа.",
+    "docCardTitle": "Сведения о публикации",
+    "docStatusLabel": "Статус портала",
+    "docStatusValue": "Независимый информационный портал",
+    "docScopeLabel": "Срок действия",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "Связь с третьими лицами",
+    "docAffiliationValue": "Отсутствует (не связано с Garena или Free Fire)",
+    "docJurisdictionLabel": "Применимое право",
+    "docJurisdictionValue": "Применимое законодательство Индии",
+    "highlightsKicker": "Сводка для клиента",
+    "highlightsTitle": "Ключевые условия перед началом",
+    "highlightsLead": "Узнайте, как работает APEX, как защищена ваша безопасность и какие права на возврат и жалобы действуют.",
+    "safetyTitle": "Уведомление о безопасности оплаты",
+    "safetyDesc": "Никогда не передавайте OTP, UPI PIN или банковские пароли. Проверяйте получателя и сохраняйте каждый ID транзакции.",
+    "safetyLink": "Проверить условия оплаты",
+    "rightsTitle": "Права клиента и независимость",
+    "rightsDesc": "APEX — независимый поставщик услуг, не связанный с Garena или Free Fire. Обязательные права потребителей не могут быть отменены.",
+    "rightsLink": "Читать все 12 разделов",
+    "refundTitle": "Обзор возврата и отмены",
+    "refundDesc": "Чёткие правила при отмене до начала работ, невыполнении услуги, частичном выполнении и спорных операциях.",
+    "refundLink": "Полная политика возврата",
+    "contactTitle": "Контакты и подача жалоб",
+    "contactDesc": "Официальные каналы связи и порядок подачи обращений опубликованы здесь.",
+    "contactLink": "Открыть страницу контактов"
+  },
+  "disclaimer": {
+    "heading": "Полный юридический дисклеймер и условия обслуживания",
+    "subtitle": "Все 12 разделов, регулирующих услуги APEX, оплату, конфиденциальность и права потребителей (2026–2027).",
+    "searchPlaceholder": "Поиск по разделам (например, Garena, возврат, OTP)...",
+    "expandAll": "Развернуть все",
+    "collapseAll": "Свернуть все",
+    "showingCount": "Показано {count} из 12 разделов",
+    "noResults": "Разделы по вашему запросу не найдены.",
+    "resetSearch": "Сбросить поиск",
+    "ackCheckbox": "Я прочитал(а) и понял(а) Условия обслуживания и Уведомление об оплате APEX.",
+    "ackNote": "Отметка фиксирует только локальное подтверждение ознакомления. Она не отменяет законных прав и не инициирует платёж.",
+    "ackConfirmed": "Подтверждение ознакомления сохранено локально. Платёж не инициирован, ваши права полностью сохранены.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "Характер услуг",
+        "paragraphs": [
+          "APEX действует исключительно как независимый поставщик цифровой консультационной и информационной поддержки по добровольному запросу клиента.",
+          "APEX не является издателем игр, официальной службой поддержки или финансовой организацией."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "Отсутствие официальной связи",
+        "paragraphs": [
+          "APEX является независимым сервисом и не связан официально с Garena International, Garena Online или Free Fire.",
+          "Все товарные знаки принадлежат их законным владельцам."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "Отсутствие гарантии разблокировки",
+        "paragraphs": [
+          "APEX не даёт гарантий разблокировки или восстановления аккаунтов.",
+          "Окончательные решения по всем ограничениям Free Fire принимает исключительно Garena."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "Политика добровольной оплаты",
+        "paragraphs": [
+          "Все платежи в APEX являются добровольными и осуществляются после изучения объёма услуг и стоимости.",
+          "Никогда не оплачивайте под давлением или из-за ложных обещаний."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "Политика возврата и отмены",
+        "paragraphs": [
+          "Запросы на возврат рассматриваются прозрачно в соответствии с применимым законодательством Индии и письменными условиями.",
+          "Возврат возможен при отмене до начала, неоказании или частичном оказании услуги."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "Обязанности клиента",
+        "paragraphs": [
+          "Клиент обязан прочитать уведомления до оплаты, проверить получателя и сохранить квитанции и ID транзакций.",
+          "Немедленно прекратите общение, если кто-то запрашивает банковские коды или удалённый доступ."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "Конфиденциальность и безопасность",
+        "paragraphs": [
+          "APEX НИКОГДА не запрашивает ваш OTP, UPI PIN, ПИН-код, CVV или пароли.",
+          "Этот статический портал не использует отслеживающие cookie."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "Запрещённые действия",
+        "paragraphs": [
+          "Несанкционированный доступ, взлом, фишинг, вредоносные APK-файлы и выдача себя за сотрудников Garena строго запрещены.",
+          "Незаконные запросы отклоняются."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "Жалобы и права клиентов",
+        "paragraphs": [
+          "Клиенты сохраняют все законные права потребителей. Никакой дисклеймер не отменяет обязательных норм закона.",
+          "Вы вправе требовать квитанции, письменные пояснения и обращаться в органы защиты прав потребителей."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "Применимое законодательство Индии",
+        "paragraphs": [
+          "Настоящие уведомления и споры регулируются законами Индии, включая Consumer Protection Act 2019, IT Act 2000 и Indian Contract Act 1872.",
+          "Юрисдикция компетентных судов Индии не ограничивается."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "Честная коммуникация",
+        "paragraphs": [
+          "APEX обязуется предоставлять честную информацию без ложной срочности, вымышленных процентов успеха и поддельных экранов оплаты.",
+          "Переводы носят справочный характер; юридической силой обладает английский текст."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "Заключительное подтверждение",
+        "paragraphs": [
+          "Продолжая работу, вы подтверждаете независимость APEX от Garena и Free Fire, отсутствие гарантии разблокировки и сохранение всех потребительских прав.",
+          "Если каналы отмечены как ненастроенные, не переводите деньги третьим лицам."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "ВАЖНОЕ УВЕДОМЛЕНИЕ ОБ ОПЛАТЕ",
+    "subtitle": "Изучите каждое правило проверки перед отправкой средств.",
+    "checklistTitle": "Правила проверки перед оплатой",
+    "items": [
+      {
+        "title": "Прочитайте условия до оплаты",
+        "desc": "Изучите все 12 разделов дисклеймера и политику возврата."
+      },
+      {
+        "title": "Проверьте личность получателя",
+        "desc": "Убедитесь, что реквизиты совпадают с официальными каналами портала."
+      },
+      {
+        "title": "Подтвердите итоговую сумму",
+        "desc": "Получите письменное подтверждение точной суммы без скрытых комиссий."
+      },
+      {
+        "title": "Никогда не передавайте OTP и UPI PIN",
+        "desc": "Добросовестные исполнители никогда не просят OTP, PIN или пароли."
+      },
+      {
+        "title": "Сохраняйте квитанции и ID транзакций",
+        "desc": "Храните скриншоты, номера UTR и дату платежа."
+      },
+      {
+        "title": "Не платите за обещания гарантированной разблокировки",
+        "desc": "APEX не гарантирует снятие блокировки. Итоговое решение за Garena."
+      },
+      {
+        "title": "Запросите квитанцию у исполнителя",
+        "desc": "Сразу после оплаты запросите официальную квитанцию."
+      }
+    ],
+    "infoSectionTitle": "Информация о подтверждении оплаты",
+    "unavailableMsg": "Информация об оплате в настоящее время недоступна. Свяжитесь с официальным поставщиком услуг для получения проверенных инструкций.",
+    "noFakeNotice": "Для вашей защиты на этом портале нет фальшивых кнопок оплаты или автоматических подтверждений.",
+    "configuredRecipient": "Проверенный получатель",
+    "configuredMethod": "Принимаемый способ",
+    "configuredInstructions": "Инструкции по оплате",
+    "configuredReceipt": "Порядок получения квитанции"
+  },
+  "refund": {
+    "heading": "Политика возврата и отмены",
+    "subtitle": "Прозрачные правила отмены, невыполнения, частичного исполнения и жалоб.",
+    "rightsBannerTitle": "Обязательные права потребителей не могут быть отменены",
+    "rightsBannerBody": "Никакое положение этого сайта не ограничивает законные права потребителей.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Отмена до начала оказания услуги",
+        "body": "При отмене до начала работ возможен полный возврат уплаченной суммы согласно условиям."
+      },
+      {
+        "number": "02",
+        "title": "Отмена после начала оказания услуги",
+        "body": "После начала работ с вашего согласия возврат оценивается пропорционально выполненным этапам."
+      },
+      {
+        "number": "03",
+        "title": "Услуга не оказана",
+        "body": "Если услуга не оказана в согласованный срок, вы вправе запросить полный возврат."
+      },
+      {
+        "number": "04",
+        "title": "Частичное выполнение услуги",
+        "body": "При частичном выполнении возможен пропорциональный возврат за невыполненную часть."
+      },
+      {
+        "number": "05",
+        "title": "Спорные транзакции",
+        "body": "При двойном списании сохраните UTR и немедленно свяжитесь с APEX и банком."
+      },
+      {
+        "number": "06",
+        "title": "Порядок запроса возврата",
+        "body": "Отправьте ID транзакции, дату, сумму и причину по официальному каналу — без OTP и PIN."
+      },
+      {
+        "number": "07",
+        "title": "Порядок подачи жалоб",
+        "body": "Если вопрос не решён, направьте письменную жалобу; вы сохраняете право обращения в органы защиты потребителей."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "Безопасность клиентов и защита от мошенников",
+    "subtitle": "Критически важные предупреждения для защиты ваших средств и устройства.",
+    "cards": [
+      {
+        "title": "Никогда не сообщайте OTP",
+        "body": "OTP подтверждает переводы и входы. APEX никогда не запрашивает коды из SMS или почты."
+      },
+      {
+        "title": "Никогда не сообщайте UPI PIN",
+        "body": "UPI PIN используется только для отправки денег, никогда для получения."
+      },
+      {
+        "title": "Не передавайте банковские данные",
+        "body": "Никому не сообщайте номер карты, CVV и пароли от интернет-банка."
+      },
+      {
+        "title": "Не устанавливайте неизвестные APK-файлы",
+        "body": "Не скачивайте непроверенные APK или модифицированные приложения."
+      },
+      {
+        "title": "Не предоставляйте удалённый доступ к телефону",
+        "body": "Отказывайтесь от установки AnyDesk, TeamViewer и программ удалённого управления."
+      },
+      {
+        "title": "Не верьте лже-сотрудникам Garena",
+        "body": "APEX не связан с Garena или Free Fire. Блокируйте тех, кто обещает платную разблокировку от имени сотрудников."
+      }
+    ],
+    "advisoryTitle": "Проверяйте перед доверием",
+    "advisoryBody": "Всегда сверяйте официальные контакты на этом портале перед ответом в Telegram или WhatsApp."
+  },
+  "contact": {
+    "heading": "Официальные контакты и жалобы",
+    "subtitle": "Используйте только указанные ниже официальные каналы.",
+    "channelsTitle": "Настроенные официальные каналы",
+    "unconfiguredMsg": "Официальная контактная информация ещё не настроена.",
+    "unconfiguredNote": "Пока официальные каналы не настроены, не отправляйте средства третьим лицам.",
+    "telegramLabel": "Официальный Telegram URL",
+    "whatsappLabel": "Официальный WhatsApp URL",
+    "emailLabel": "Электронная почта поддержки",
+    "hoursLabel": "Часы поддержки",
+    "openChannel": "Открыть официальный канал",
+    "notSet": "Не настроено",
+    "complaintTitle": "Инструкция по подаче жалобы",
+    "complaintSteps": [
+      {
+        "title": "Подготовьте подтверждение оплаты",
+        "desc": "Укажите ID транзакции (UTR), дату, сумму и краткое описание."
+      },
+      {
+        "title": "Защитите конфиденциальные данные",
+        "desc": "НЕ прикладывайте OTP, UPI PIN, CVV или пароли."
+      },
+      {
+        "title": "Отправьте через официальный канал",
+        "desc": "После настройки используйте только официальный Email, Telegram или WhatsApp с этой страницы."
+      },
+      {
+        "title": "Сохраняйте свои права",
+        "desc": "Сохраняйте копии переписки для возможного обращения в потребительские инстанции."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – ОФИЦИАЛЬНЫЙ ПОРТАЛ УВЕДОМЛЕНИЙ",
+    "portalSubtitle": "Независимый информационный портал",
+    "affiliation": "APEX является независимым сервисом и не связан с Garena или Free Fire.",
+    "copyright": "Copyright © 2026–2027 APEX. Все права защищены.",
+    "links": {
+      "terms": "Условия обслуживания",
+      "payment": "Уведомление об оплате",
+      "refund": "Политика возврата",
+      "privacy": "Конфиденциальность",
+      "safety": "Безопасность клиентов"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

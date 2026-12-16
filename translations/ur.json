@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "ur",
+    "name": "Urdu",
+    "nativeName": "اردو",
+    "dir": "rtl",
+    "translationNotice": "یہ اردو ترجمہ صرف صارفین کی سہولت کے لیے فراہم کیا گیا ہے۔ قانونی طور پر انگریزی متن ہی مستند حوالہ رہے گا۔"
+  },
+  "nav": {
+    "home": "مرکزی صفحہ",
+    "disclaimer": "دستبرداری",
+    "payment": "ادائیگی کا نوٹس",
+    "refund": "ریفنڈ پالیسی",
+    "safety": "صارف کی حفاظت",
+    "contact": "رابطہ",
+    "skipToContent": "مرکزی مواد پر جائیں",
+    "menuToggle": "نیویگیشن مینو کھولیں",
+    "themeDark": "ڈارک تھیم منتخب کریں",
+    "themeLight": "لائٹ تھیم منتخب کریں",
+    "searchLanguage": "زبان تلاش کریں...",
+    "noLanguagesFound": "کوئی مماثل زبان نہیں ملی۔",
+    "switchToEnglish": "انگریزی میں دیکھیں",
+    "fallbackNotice": "منتخب زبان میں کچھ حصے دستیاب نہ ہونے کی وجہ سے انگریزی میں دکھائے گئے ہیں۔"
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – سرکاری ادائیگی کا نوٹس اور سروس کی شرائط",
+    "docVersionLabel": "دستاویز کا ورژن",
+    "lastUpdatedLabel": "آخری اپ ڈیٹ",
+    "readDisclaimerBtn": "مکمل دستبرداری پڑھیں",
+    "paymentNoticeBtn": "ادائیگی کا نوٹس",
+    "refundPolicyBtn": "ریفنڈ پالیسی دیکھیں",
+    "safetyBtn": "صارف حفاظتی رہنما",
+    "contactBtn": "رابطہ اور شکایات",
+    "copyBtn": "پالیسی کا متن کاپی کریں",
+    "copiedMsg": "مکمل دستبرداری کلپ بورڈ پر کاپی ہو گئی۔",
+    "printBtn": "پرنٹ کریں",
+    "downloadBtn": "TXT ڈاؤن لوڈ",
+    "downloadedMsg": "دستبرداری TXT فائل کے طور پر ڈاؤن لوڈ ہو گئی۔",
+    "shareBtn": "صفحہ شیئر کریں",
+    "sharedMsg": "صفحہ کا لنک شیئر کرنے کے لیے تیار ہے۔",
+    "backToTop": "اوپر جائیں",
+    "loadingText": "APEX آفیشل نوٹس پورٹل لوڈ ہو رہا ہے",
+    "unconfiguredBadge": "غیر ترتیب شدہ نوٹس موڈ"
+  },
+  "home": {
+    "heading": "سرکاری ادائیگی کا نوٹس",
+    "subtitle": "سروس کی شرائط اور صارف معلومات 2026–2027",
+    "announcementTitle": "ادائیگی سے قبل لازمی قانونی اعلان",
+    "announcementBody": "براہ کرم کوئی بھی ادائیگی کرنے سے پہلے مکمل دستبرداری، ادائیگی کی شرائط اور ریفنڈ پالیسی پڑھیں۔",
+    "docCardTitle": "پورٹل اشاعت کا ریکارڈ",
+    "docStatusLabel": "پورٹل کی حیثیت",
+    "docStatusValue": "آزاد معلوماتی پورٹل",
+    "docScopeLabel": "مدت",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "تیسرے فریق سے وابستگی",
+    "docAffiliationValue": "کوئی نہیں (Garena یا Free Fire سے وابستہ نہیں)",
+    "docJurisdictionLabel": "قابل اطلاق قانون",
+    "docJurisdictionValue": "قابل اطلاق بھارتی قوانین",
+    "highlightsKicker": "صارف معلومات کا خلاصہ",
+    "highlightsTitle": "آگے بڑھنے سے پہلے ضروری شرائط",
+    "highlightsLead": "جانیں کہ APEX کیسے کام کرتا ہے، آپ کی حفاظت کیسے کی جاتی ہے اور ریفنڈ و شکایات کے کیا حقوق لاگو ہوتے ہیں۔",
+    "safetyTitle": "ادائیگی کی حفاظت کا نوٹس",
+    "safetyDesc": "کبھی بھی OTP، UPI PIN یا بینکنگ پاس ورڈ شیئر نہ کریں۔ ادائیگی سے قبل وصول کنندہ کی تصدیق کریں اور ٹرانزیکشن آئی ڈی محفوظ رکھیں۔",
+    "safetyLink": "ادائیگی کی شرائط دیکھیں",
+    "rightsTitle": "صارف کے حقوق اور آزاد حیثیت",
+    "rightsDesc": "APEX ایک آزاد سروس فراہم کنندہ ہے اور Garena یا Free Fire سے سرکاری طور پر وابستہ نہیں ہے۔ لازمی صارف حقوق ختم نہیں کیے جا سکتے۔",
+    "rightsLink": "تمام 12 دفعات پڑھیں",
+    "refundTitle": "ریفنڈ اور منسوخی کا خلاصہ",
+    "refundDesc": "سروس شروع ہونے سے پہلے منسوخی، عدم فراہمی، جزوی تکمیل اور متنازع لین دین کے لیے قانون کے مطابق واضح اصول لاگو ہیں۔",
+    "refundLink": "مکمل ریفنڈ پالیسی دیکھیں",
+    "contactTitle": "رابطہ اور شکایات کی معلومات",
+    "contactDesc": "سرکاری سپورٹ ذرائع اور شکایت درج کرانے کی ہدایات شفافیت کے ساتھ شائع کی گئی ہیں۔ رقم بھیجنے سے پہلے یہاں تصدیق کریں۔",
+    "contactLink": "رابطہ کا صفحہ کھولیں"
+  },
+  "disclaimer": {
+    "heading": "مکمل قانونی دستبرداری اور سروس کی شرائط",
+    "subtitle": "APEX ڈیجیٹل خدمات، ادائیگیوں، رازداری اور قانونی صارف تحفظ سے متعلق تمام 12 دفعات (2026–2027)۔",
+    "searchPlaceholder": "دفعات تلاش کریں (مثلاً Garena، ریفنڈ، OTP)...",
+    "expandAll": "سب کھولیں",
+    "collapseAll": "سب بند کریں",
+    "showingCount": "12 میں سے {count} دفعات دکھائی جا رہی ہیں",
+    "noResults": "آپ کی تلاش سے کوئی دفعہ نہیں ملی۔",
+    "resetSearch": "تلاش صاف کریں",
+    "ackCheckbox": "میں نے APEX کی سروس کی شرائط اور ادائیگی کا نوٹس پڑھ اور سمجھ لیا ہے۔",
+    "ackNote": "اس باکس کو منتخب کرنے سے صرف مقامی مطالعے کی تصدیق ریکارڈ ہوتی ہے۔ اس سے کوئی قانونی حق ختم نہیں ہوتا اور نہ ہی کوئی ادائیگی شروع ہوتی ہے۔",
+    "ackConfirmed": "مطالعے کی تصدیق مقامی طور پر محفوظ ہو گئی ہے۔ کوئی ادائیگی شروع نہیں ہوئی اور آپ کے صارف حقوق مکمل محفوظ ہیں۔",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "سروس کی نوعیت",
+        "paragraphs": [
+          "APEX صرف ایک آزاد ڈیجیٹل معاونت اور معلوماتی سپورٹ فراہم کنندہ کے طور پر کام کرتا ہے۔ خدمات صارف کی رضاکارانہ درخواست پر مشاورت اور دستاویزی رہنمائی تک محدود ہیں۔",
+          "APEX کوئی گیم پبلشر، سرکاری سپورٹ ڈیسک یا مالیاتی ادارہ نہیں ہے۔"
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "کوئی سرکاری وابستگی نہیں",
+        "paragraphs": [
+          "APEX ایک آزاد سروس فراہم کنندہ ہے اور Garena International، Garena Online یا Free Fire سے سرکاری طور پر وابستہ یا منظور شدہ نہیں ہے۔",
+          "تمام ٹریڈ مارکس ان کے متعلقہ مالکان کی ملکیت ہیں۔"
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "ان بین کی کوئی گارنٹی نہیں",
+        "paragraphs": [
+          "APEX ان بین کی کوئی گارنٹی یا اکاؤنٹ کی بحالی کا کوئی وعدہ نہیں کرتا۔",
+          "Free Fire اکاؤنٹ کی پابندیوں اور اپیلوں پر حتمی اختیار Garena کے پاس ہے۔"
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "رضاکارانہ ادائیگی کی پالیسی",
+        "paragraphs": [
+          "APEX کو کی جانے والی تمام ادائیگیاں مکمل طور پر رضاکارانہ ہیں اور سروس کے دائرہ کار اور کل فیس پڑھنے کے بعد ہی کی جانی چاہئیں۔",
+          "دباؤ یا جھوٹی ضمانتوں کی بنیاد پر ادائیگی نہ کریں۔"
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "ریفنڈ اور منسوخی کی پالیسی",
+        "paragraphs": [
+          "ریفنڈ اور منسوخی کی درخواستیں قابل اطلاق بھارتی قوانین اور تحریری شرائط کے مطابق شفافیت سے نمٹائی جاتی ہیں۔",
+          "اگر سروس شروع نہ ہوئی ہو، فراہم نہ کی گئی ہو یا جزوی ہو تو ریفنڈ طلب کیا جا سکتا ہے۔"
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "صارف کی ذمہ داریاں",
+        "paragraphs": [
+          "ادائیگی سے پہلے تمام نوٹس پڑھنا، وصول کنندہ کی تصدیق کرنا اور رسیدیں و ٹرانزیکشن آئی ڈی محفوظ رکھنا صارف کی ذمہ داری ہے۔",
+          "اگر کوئی شخص بینکنگ راز، پاس ورڈ یا ریموٹ رسائی مانگے تو فوراً رابطہ بند کر دیں۔"
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "رازداری اور اکاؤنٹ کی حفاظت",
+        "paragraphs": [
+          "APEX کبھی بھی آپ کا OTP، UPI PIN، ATM PIN، CVV یا پاس ورڈ نہیں مانگے گا۔",
+          "یہ جامد پورٹل کوئی ٹریکنگ کوکیز استعمال نہیں کرتا۔"
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "ممنوعہ سرگرمیاں",
+        "paragraphs": [
+          "غیر مجاز اکاؤنٹ رسائی، ہیکنگ، فشنگ، نقصان دہ APK کی تقسیم یا Garena عملے کا روپ دھارنا سختی سے ممنوع ہے۔",
+          "غیر قانونی درخواستیں مسترد کر دی جاتی ہیں۔"
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "صارف کی شکایات اور حقوق",
+        "paragraphs": [
+          "صارفین قانون کے تحت اپنے تمام قانونی اور صارف حقوق برقرار رکھتے ہیں۔ کوئی دستبرداری قانونی ذمہ داریوں کو ختم نہیں کر سکتی۔",
+          "رسیدوں، تحریری وضاحت اور صارف فورمز سے رجوع کرنے کا حق حاصل ہے۔"
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "قابل اطلاق بھارتی قوانین",
+        "paragraphs": [
+          "یہ نوٹس اور تنازعات کنزیومر پروٹیکشن ایکٹ 2019، انفارمیشن ٹیکنالوجی ایکٹ 2000 اور انڈین کنٹریکٹ ایکٹ 1872 کے تابع ہیں۔",
+          "مجاز بھارتی عدالتوں یا صارف کمیشنوں کا دائرہ اختیار محدود نہیں ہے۔"
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "دیانتدارانہ رابطہ",
+        "paragraphs": [
+          "APEX جھوٹی عجلت، فرضی کامیابی کی شرح یا جعلی ادائیگی اسکرینوں کے بغیر سچی معلومات فراہم کرنے کا پابند ہے۔",
+          "تراجم صرف سہولت کے لیے ہیں؛ قانونی حوالہ انگریزی متن ہوگا۔"
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "حتمی اعتراف",
+        "paragraphs": [
+          "آگے بڑھ کر آپ تسلیم کرتے ہیں کہ APEX کا Garena یا Free Fire سے کوئی تعلق نہیں، ان بین کی کوئی گارنٹی نہیں اور آپ کے صارف حقوق محفوظ ہیں۔",
+          "اگر پورٹل پر ادائیگی یا رابطے کی تفصیلات ترتیب نہ دی گئی ہوں تو کسی غیر سرکاری شخص کو رقم نہ بھیجیں۔"
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "اہم ادائیگی کا نوٹس",
+    "subtitle": "کوئی بھی رقم منتقل کرنے سے پہلے نیچے دیے گئے ہر تصدیقی اصول کو پڑھیں۔",
+    "checklistTitle": "ادائیگی سے قبل تصدیق کے اصول",
+    "items": [
+      {
+        "title": "ادائیگی سے پہلے سروس کی شرائط پڑھیں",
+        "desc": "رقم بھیجنے سے پہلے APEX دستبرداری اور ریفنڈ پالیسی کی 12 دفعات پڑھیں۔"
+      },
+      {
+        "title": "وصول کنندہ کی شناخت کی تصدیق کریں",
+        "desc": "تصدیق کریں کہ وصول کنندہ کی تفصیلات اس سرکاری پورٹل سے میل کھاتی ہیں۔"
+      },
+      {
+        "title": "کل ادائیگی کی رقم کی تصدیق کریں",
+        "desc": "بغیر کسی پوشیدہ فیس کے صحیح رقم کی تحریری تصدیق حاصل کریں۔"
+      },
+      {
+        "title": "کبھی بھی OTP یا UPI PIN شیئر نہ کریں",
+        "desc": "جائز سروس فراہم کنندہ ادائیگی کی تصدیق کے لیے OTP یا UPI PIN نہیں مانگتے۔"
+      },
+      {
+        "title": "ادائیگی کی رسیدیں اور ٹرانزیکشن آئی ڈی محفوظ رکھیں",
+        "desc": "ہر لین دین کے اسکرین شاٹس اور UTR نمبر محفوظ رکھیں۔"
+      },
+      {
+        "title": "گارنٹی شدہ ان بین وعدوں پر ادائیگی نہ کریں",
+        "desc": "APEX اکاؤنٹ ان بین کی گارنٹی نہیں دیتا۔ حتمی اختیار Garena کے پاس ہے۔"
+      },
+      {
+        "title": "رسید اور وضاحت کے لیے رابطہ کریں",
+        "desc": "ادائیگی کے فوراً بعد سرکاری رسید اور تحریری تصدیق طلب کریں۔"
+      }
+    ],
+    "infoSectionTitle": "ادائیگی کی تصدیق کی معلومات",
+    "unavailableMsg": "ادائیگی کی معلومات فی الحال دستیاب نہیں ہیں۔ تصدیق شدہ ہدایات کے لیے سرکاری سروس فراہم کنندہ سے رابطہ کریں۔",
+    "noFakeNotice": "آپ کی حفاظت کے لیے یہ پورٹل جعلی ادائیگی بٹن یا خودکار تصدیقی اسکرینیں استعمال نہیں کرتا۔",
+    "configuredRecipient": "تصدیق شدہ وصول کنندہ",
+    "configuredMethod": "منظور شدہ طریقہ",
+    "configuredInstructions": "ادائیگی کی ہدایات",
+    "configuredReceipt": "رسید اور تصدیق کی رہنمائی"
+  },
+  "refund": {
+    "heading": "ریفنڈ اور منسوخی کی پالیسی",
+    "subtitle": "منسوخی، سروس کی عدم فراہمی، جزوی تکمیل اور شکایات کے لیے واضح قانونی اصول۔",
+    "rightsBannerTitle": "لازمی صارف حقوق ختم نہیں کیے جا سکتے",
+    "rightsBannerBody": "اس ویب سائٹ کا کوئی بھی بیان قابل اطلاق قانون کے تحت دیے گئے لازمی صارف حقوق کو محدود نہیں کر سکتا۔",
+    "sections": [
+      {
+        "number": "01",
+        "title": "سروس شروع ہونے سے پہلے منسوخی",
+        "body": "اگر آپ کام شروع ہونے سے پہلے درخواست منسوخ کرتے ہیں تو طے شدہ شرائط کے مطابق مکمل فیس کی واپسی کے مستحق ہیں۔"
+      },
+      {
+        "number": "02",
+        "title": "سروس شروع ہونے کے بعد منسوخی",
+        "body": "آپ کی رضامندی سے کام شروع ہونے کے بعد مکمل شدہ مراحل کے مطابق قانون کے تحت متناسب ریفنڈ کا جائزہ لیا جاتا ہے۔"
+      },
+      {
+        "number": "03",
+        "title": "سروس فراہم نہ کی جائے",
+        "body": "اگر مقررہ وقت میں سروس فراہم نہ ہو تو آپ مکمل ریفنڈ کی درخواست کر سکتے ہیں۔"
+      },
+      {
+        "number": "04",
+        "title": "جزوی سروس کی تکمیل",
+        "body": "اگر سروس کا صرف ایک حصہ مکمل ہوا ہو تو باقی حصے کے لیے متناسب ریفنڈ مانگا جا سکتا ہے۔"
+      },
+      {
+        "number": "05",
+        "title": "متنازع لین دین",
+        "body": "ڈبل کٹوتی یا غیر مجاز چارج کی صورت میں UTR محفوظ رکھ کر فوراً APEX اور بینک سے رابطہ کریں۔"
+      },
+      {
+        "number": "06",
+        "title": "ریفنڈ درخواست کا طریقہ",
+        "body": "رابطہ صفحہ پر موجود سرکاری چینل کے ذریعے ٹرانزیکشن آئی ڈی، تاریخ، رقم اور وجہ بھیجیں۔ OTP/PIN نہ بھیجیں۔"
+      },
+      {
+        "number": "07",
+        "title": "صارف کی شکایت کا طریقہ",
+        "body": "اگر مسئلہ حل نہ ہو تو تحریری شکایت جمع کرائیں؛ بھارتی صارف فورمز سے بھی رجوع کیا جا سکتا ہے۔"
+      }
+    ]
+  },
+  "safety": {
+    "heading": "صارف کی حفاظت اور دھوکہ دہی سے بچاؤ",
+    "subtitle": "جعلی عملے اور مالی فراڈ سے اپنی رقم اور فون کو بچانے کے لیے اہم انتباہات۔",
+    "cards": [
+      {
+        "title": "OTP کبھی شیئر نہ کریں",
+        "body": "OTP بینک منتقلی اور لاگ ان کی اجازت دیتا ہے۔ APEX کبھی SMS یا ای میل OTP نہیں مانگے گا۔"
+      },
+      {
+        "title": "UPI PIN کبھی شیئر نہ کریں",
+        "body": "UPI PIN صرف رقم بھیجنے کے لیے ہے۔ رقم وصول کرنے کے بہانے کبھی PIN درج نہ کریں۔"
+      },
+      {
+        "title": "بینکنگ معلومات شیئر نہ کریں",
+        "body": "کارڈ نمبر، CVV یا نیٹ بینکنگ پاس ورڈ کسی کو نہ بتائیں۔"
+      },
+      {
+        "title": "نامعلوم APK فائلیں انسٹال نہ کریں",
+        "body": "غیر تصدیق شدہ APK فائلیں یا ترمیم شدہ گیم ایپس ڈاؤن لوڈ نہ کریں۔"
+      },
+      {
+        "title": "فون کی ریموٹ رسائی نہ دیں",
+        "body": "AnyDesk یا TeamViewer جیسی اسکرین شیئرنگ ایپس انسٹال کرنے کی درخواست مسترد کریں۔"
+      },
+      {
+        "title": "جعلی Garena ملازم کے دعووں پر بھروسہ نہ کریں",
+        "body": "APEX کا Garena یا Free Fire سے کوئی تعلق نہیں۔ پیسے لے کر ان بین کرنے کا دعویٰ کرنے والوں کو بلاک کریں۔"
+      }
+    ],
+    "advisoryTitle": "بھروسہ کرنے سے پہلے تصدیق کریں",
+    "advisoryBody": "ٹیلی گرام، واٹس ایپ یا سوشل میڈیا پیغامات کا جواب دینے سے پہلے اس پورٹل پر سرکاری ذرائع چیک کریں۔"
+  },
+  "contact": {
+    "heading": "سرکاری رابطہ اور شکایات کی معلومات",
+    "subtitle": "رسیدوں، وضاحتوں اور شکایات کے لیے صرف نیچے دیے گئے سرکاری ذرائع استعمال کریں۔",
+    "channelsTitle": "ترتیب دیے گئے سرکاری ذرائع",
+    "unconfiguredMsg": "سرکاری رابطے کی معلومات ابھی ترتیب نہیں دی گئی ہیں۔",
+    "unconfiguredNote": "جب تک پورٹل سیٹنگز میں سرکاری ذرائع شامل نہ ہوں، APEX کا نام لینے والے کسی بھی اکاؤنٹ کو رقم نہ بھیجیں۔",
+    "telegramLabel": "سرکاری Telegram URL",
+    "whatsappLabel": "سرکاری WhatsApp URL",
+    "emailLabel": "سپورٹ ای میل",
+    "hoursLabel": "سپورٹ اوقات",
+    "openChannel": "سرکاری چینل کھولیں",
+    "notSet": "ترتیب نہیں دی گئی",
+    "complaintTitle": "شکایت جمع کرانے کی ہدایات",
+    "complaintSteps": [
+      {
+        "title": "لین دین کے شواہد تیار رکھیں",
+        "desc": "ٹرانزیکشن آئی ڈی (UTR)، تاریخ، رقم اور مسئلے کا خلاصہ شامل کریں۔"
+      },
+      {
+        "title": "حساس ڈیٹا محفوظ رکھیں",
+        "desc": "شکایت میں OTP، UPI PIN، CVV یا پاس ورڈ کبھی نہ بھیجیں۔"
+      },
+      {
+        "title": "سرکاری چینل سے بھیجیں",
+        "desc": "ترتیب دیے جانے کے بعد صرف اس صفحہ پر موجود ای میل، Telegram یا WhatsApp کے ذریعے بھیجیں۔"
+      },
+      {
+        "title": "قانونی حقوق محفوظ رکھیں",
+        "desc": "تمام خط و کتابت کی نقول محفوظ رکھیں؛ حل نہ ہونے پر بھارتی صارف فورمز سے رجوع کیا جا سکتا ہے۔"
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – سرکاری نوٹس پورٹل",
+    "portalSubtitle": "آزاد سروس معلوماتی پورٹل",
+    "affiliation": "APEX ایک آزاد سروس ہے اور Garena یا Free Fire سے وابستہ نہیں ہے۔",
+    "copyright": "Copyright © 2026–2027 APEX. جملہ حقوق محفوظ ہیں۔",
+    "links": {
+      "terms": "سروس کی شرائط",
+      "payment": "ادائیگی کا نوٹس",
+      "refund": "ریفنڈ پالیسی",
+      "privacy": "رازداری",
+      "safety": "صارف کی حفاظت"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

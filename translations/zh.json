@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "zh",
+    "name": "Chinese",
+    "nativeName": "中文",
+    "dir": "ltr",
+    "translationNotice": "本中文翻译仅为方便客户阅读而提供。法律效力及最终解释均以英文原文为准。"
+  },
+  "nav": {
+    "home": "首页",
+    "disclaimer": "免责声明",
+    "payment": "付款须知",
+    "refund": "退款政策",
+    "safety": "客户安全",
+    "contact": "联系我们",
+    "skipToContent": "跳至主要内容",
+    "menuToggle": "打开导航菜单",
+    "themeDark": "切换到深色主题",
+    "themeLight": "切换到浅色主题",
+    "searchLanguage": "搜索语言...",
+    "noLanguagesFound": "未找到匹配的语言。",
+    "switchToEnglish": "查看英文版",
+    "fallbackNotice": "部分内容在所选语言中暂不可用，已使用英文参考文本显示。"
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – 官方付款须知与服务条款",
+    "docVersionLabel": "文档版本",
+    "lastUpdatedLabel": "最后更新",
+    "readDisclaimerBtn": "阅读完整免责声明",
+    "paymentNoticeBtn": "付款须知",
+    "refundPolicyBtn": "查看退款政策",
+    "safetyBtn": "客户安全指南",
+    "contactBtn": "联系与投诉",
+    "copyBtn": "复制条款文本",
+    "copiedMsg": "完整免责声明已复制到剪贴板。",
+    "printBtn": "打印免责声明",
+    "downloadBtn": "下载 TXT",
+    "downloadedMsg": "免责声明已下载为 TXT 文件。",
+    "shareBtn": "分享页面",
+    "sharedMsg": "页面链接已准备好分享。",
+    "backToTop": "返回顶部",
+    "loadingText": "正在加载 APEX 官方通知门户",
+    "unconfiguredBadge": "未配置通知模式"
+  },
+  "home": {
+    "heading": "官方付款须知",
+    "subtitle": "服务条款与客户信息 2026–2027",
+    "announcementTitle": "付款前强制法律提示",
+    "announcementBody": "在进行任何付款之前，请务必阅读完整的免责声明、付款条件和退款政策。",
+    "docCardTitle": "门户发布记录",
+    "docStatusLabel": "门户状态",
+    "docStatusValue": "独立信息门户",
+    "docScopeLabel": "适用期限",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "第三方关联",
+    "docAffiliationValue": "无（与 Garena 或 Free Fire 无任何关联）",
+    "docJurisdictionLabel": "适用法律",
+    "docJurisdictionValue": "适用印度法律",
+    "highlightsKicker": "客户信息摘要",
+    "highlightsTitle": "继续操作前的必要条件",
+    "highlightsLead": "了解 APEX 的运作方式、安全保护措施以及适用的退款与投诉权益。",
+    "safetyTitle": "付款安全提示",
+    "safetyDesc": "切勿泄露 OTP、UPI PIN、银行密码或账号密码。付款前请核实收款方身份并保存每一笔交易 ID。",
+    "safetyLink": "查看付款条件",
+    "rightsTitle": "客户权益与独立声明",
+    "rightsDesc": "APEX 为独立服务提供方，与 Garena 或 Free Fire 无官方隶属关系。法定消费者权益不可放弃。",
+    "rightsLink": "阅读全部 12 项声明",
+    "refundTitle": "退款与取消政策概览",
+    "refundDesc": "针对服务开始前取消、未交付、部分完成及争议交易，均依据适用法律设有明确规则。",
+    "refundLink": "查看完整退款政策",
+    "contactTitle": "联系与投诉信息",
+    "contactDesc": "官方渠道和投诉提交步骤在此透明公开。汇款前请务必先在本门户核实。",
+    "contactLink": "打开联系页面"
+  },
+  "disclaimer": {
+    "heading": "完整法律免责声明与服务条款",
+    "subtitle": "规范 APEX 数字服务、付款、隐私及消费者权益保护的全部 12 项条款（2026–2027）。",
+    "searchPlaceholder": "搜索条款（例如：Garena、退款、OTP、印度法律）...",
+    "expandAll": "全部展开",
+    "collapseAll": "全部收起",
+    "showingCount": "显示 {count} / 12 项条款",
+    "noResults": "没有找到匹配您搜索的条款。",
+    "resetSearch": "清除搜索",
+    "ackCheckbox": "我已阅读并理解 APEX 服务条款及付款须知。",
+    "ackNote": "勾选此框仅在本地记录阅读确认，不会放弃任何法定消费者权益，也不会发起任何付款。",
+    "ackConfirmed": "阅读确认已在本地记录。未发起任何付款，您的法定消费者权益完全受保护。",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "服务性质",
+        "paragraphs": [
+          "APEX 仅作为独立的数字协助与信息支持提供方运营，应客户自愿请求提供咨询、流程文书指导和一般行政协助。",
+          "APEX 不是游戏发行商、官方客服中心或金融机构。"
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "无官方关联",
+        "paragraphs": [
+          "APEX 为独立服务提供方，与 Garena International、Garena Online 或 Free Fire 没有任何官方隶属、认可或赞助关系。",
+          "所有商标均归其各自所有者所有。"
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "不保证解封",
+        "paragraphs": [
+          "APEX 不作任何解封保证，也不承诺账号恢复结果。",
+          "Garena 对所有 Free Fire 账号限制、封禁及申诉保留唯一且最终的决定权。"
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "自愿付款政策",
+        "paragraphs": [
+          "向 APEX 支付的所有款项均为完全自愿，仅应在阅读服务范围、总费用及退款条款后进行。",
+          "切勿在催促压力或虚假保证下付款。"
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "退款与取消政策",
+        "paragraphs": [
+          "退款与取消申请将依据适用印度法律及书面约定条款透明处理。",
+          "如服务尚未开始、未交付或仅部分完成，客户可申请退款审核。"
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "客户责任",
+        "paragraphs": [
+          "客户有责任在付款前阅读所有须知、核实官方收款方、确认金额并保留收据与交易 ID。",
+          "若有人索要银行机密、密码或远程访问权限，请立即停止联系。"
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "隐私与账号安全",
+        "paragraphs": [
+          "APEX 绝不会索要您的 OTP、UPI PIN、银行卡 PIN、CVV、网银信息或个人账号密码。",
+          "本静态信息门户不使用追踪 Cookie，亦无需登录。"
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "禁止活动",
+        "paragraphs": [
+          "APEX 严禁未经授权访问账号、黑客攻击、网络钓鱼、传播恶意 APK 或冒充 Garena 工作人员。",
+          "一切违法或欺诈请求均予拒绝。"
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "客户投诉与权益",
+        "paragraphs": [
+          "客户保留法律赋予的全部法定与消费者权益。任何免责声明均不能免除强制性法律责任。",
+          "客户有权获取收据、书面说明并向消费者保护机构申诉。"
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "适用印度法律",
+        "paragraphs": [
+          "本须知及相关争议受适用印度法律管辖，包括《2019年消费者保护法》《2000年信息技术法》及《1872年印度合同法》。",
+          "不限制印度主管法院或消费者争议解决机构的管辖权。"
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "诚实沟通",
+        "paragraphs": [
+          "APEX 承诺进行诚实、透明的沟通，不使用虚假紧迫感、编造成功率或伪造付款确认界面。",
+          "多语言翻译仅为方便阅读；英文文本为法定参考依据。"
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "最终确认",
+        "paragraphs": [
+          "继续操作即表示您知悉 APEX 独立于 Garena 和 Free Fire、不保证解封结果且您的法定消费者权益受保护。",
+          "若本门户显示收款或联系渠道未配置，请勿向任何非官方个人汇款。"
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "重要付款须知",
+    "subtitle": "在授权任何转账前，请逐条核对以下安全规则。",
+    "checklistTitle": "付款前核对清单",
+    "items": [
+      {
+        "title": "付款前阅读服务条款",
+        "desc": "转账前请阅读 APEX 免责声明及退款政策的全部 12 项条款。"
+      },
+      {
+        "title": "核实收款人身份",
+        "desc": "确认收款账号与本官方门户公布的信息一致。"
+      },
+      {
+        "title": "确认付款总金额",
+        "desc": "在无任何隐藏费用的前提下，获得准确总金额的书面确认。"
+      },
+      {
+        "title": "切勿泄露 OTP 或 UPI PIN",
+        "desc": "合法服务方绝不会索要 OTP、PIN 或密码来验证付款。"
+      },
+      {
+        "title": "保留付款收据和交易 ID",
+        "desc": "保存每笔交易的截图、UTR 编号及时间记录。"
+      },
+      {
+        "title": "切勿轻信保证解封的承诺而付款",
+        "desc": "APEX 无法保证账号解封，最终决定权归 Garena 所有。"
+      },
+      {
+        "title": "联系服务方索取收据与说明",
+        "desc": "付款后请立即索取正式收据与书面确认。"
+      }
+    ],
+    "infoSectionTitle": "付款确认信息",
+    "unavailableMsg": "付款信息当前不可用。请联系官方服务提供方获取经核实的付款说明。",
+    "noFakeNotice": "为保障您的安全，本门户绝不提供虚假付款按钮或伪造的自动成功界面。",
+    "configuredRecipient": "已核实收款方",
+    "configuredMethod": "支持方式",
+    "configuredInstructions": "付款说明",
+    "configuredReceipt": "收据与确认指引"
+  },
+  "refund": {
+    "heading": "退款与取消政策",
+    "subtitle": "关于服务取消、未交付、部分完成及客户投诉的明确合法规则。",
+    "rightsBannerTitle": "法定消费者权益不可放弃",
+    "rightsBannerBody": "本网站任何条款均不得限制或免除适用法律赋予您的强制性消费者权益。",
+    "sections": [
+      {
+        "number": "01",
+        "title": "服务开始前取消",
+        "body": "在 APEX 开始工作前取消已确认请求，您有权按约定条款获得全额服务费退款。"
+      },
+      {
+        "number": "02",
+        "title": "服务开始后取消",
+        "body": "经您同意开始工作后，将依据已完成阶段与适用法律按比例评估退款。"
+      },
+      {
+        "number": "03",
+        "title": "未提供服务",
+        "body": "若未在约定时间内提供服务且无双方同意的延期，您可申请全额退款。"
+      },
+      {
+        "number": "04",
+        "title": "部分服务完成",
+        "body": "若仅完成部分服务，可就未交付部分申请按比例退款。"
+      },
+      {
+        "number": "05",
+        "title": "争议交易",
+        "body": "如遇重复扣款或未授权扣费，请保留 UTR 编号并立即联系 APEX 及您的银行。"
+      },
+      {
+        "number": "06",
+        "title": "退款申请流程",
+        "body": "通过联系页面上的官方渠道提交交易 ID、日期、金额与原因。切勿发送 OTP 或 PIN。"
+      },
+      {
+        "number": "07",
+        "title": "客户投诉流程",
+        "body": "如问题未获满意解决，请提交书面投诉；您始终有权向印度消费者权益机构申诉。"
+      }
+    ]
+  },
+  "safety": {
+    "heading": "客户安全与防诈骗提示",
+    "subtitle": "保护您的资金、手机和个人账号免受冒充者与诈骗侵害的重要警示。",
+    "cards": [
+      {
+        "title": "切勿泄露 OTP",
+        "body": "OTP 用于授权银行转账和登录。APEX 绝不会索要短信、邮件或验证器 OTP。"
+      },
+      {
+        "title": "切勿泄露 UPI PIN",
+        "body": "UPI PIN 仅用于主动付款，绝不需要用于“收款”。"
+      },
+      {
+        "title": "切勿泄露银行凭据",
+        "body": "切勿向任何人透露银行卡号、CVV 安全码或网银密码。"
+      },
+      {
+        "title": "切勿安装未知 APK 文件",
+        "body": "不要下载未经核实的 APK 或修改版游戏应用，它们常包含木马间谍软件。"
+      },
+      {
+        "title": "切勿授予手机远程控制权限",
+        "body": "拒绝安装 AnyDesk、TeamViewer 等屏幕共享或远程控制应用。"
+      },
+      {
+        "title": "切勿轻信假冒 Garena 员工",
+        "body": "APEX 独立于 Garena 和 Free Fire。请拉黑任何自称官方员工并收费解封的人。"
+      }
+    ],
+    "advisoryTitle": "信任前先核实",
+    "advisoryBody": "在回复 Telegram、WhatsApp 或社交媒体消息前，请务必在本门户核对官方渠道。"
+  },
+  "contact": {
+    "heading": "官方联系与投诉信息",
+    "subtitle": "索取收据、咨询或正式投诉请仅使用下方列出的官方渠道。",
+    "channelsTitle": "已配置的官方渠道",
+    "unconfiguredMsg": "官方联系信息尚未配置。",
+    "unconfiguredNote": "在门户配置文件启用官方渠道之前，请勿向任何声称代表 APEX 的账号汇款或发送资料。",
+    "telegramLabel": "官方 Telegram 链接",
+    "whatsappLabel": "官方 WhatsApp 链接",
+    "emailLabel": "支持邮箱",
+    "hoursLabel": "服务时间",
+    "openChannel": "打开官方渠道",
+    "notSet": "未配置",
+    "complaintTitle": "投诉提交指引",
+    "complaintSteps": [
+      {
+        "title": "准备交易凭证",
+        "desc": "附上交易 ID (UTR)、日期、付款金额及情况简述。"
+      },
+      {
+        "title": "保护敏感信息",
+        "desc": "切勿在任何投诉消息中附上 OTP、UPI PIN、CVV 或密码。"
+      },
+      {
+        "title": "通过官方渠道发送",
+        "desc": "配置完成后，请仅通过本页公布的官方邮箱、Telegram 或 WhatsApp 发送。"
+      },
+      {
+        "title": "保留法定申诉权",
+        "desc": "保存所有沟通记录；如未解决，可向适用印度消费者保护机构求助。"
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – 官方公告门户",
+    "portalSubtitle": "独立服务信息门户",
+    "affiliation": "APEX 是一项独立服务，与 Garena 或 Free Fire 无任何关联。",
+    "copyright": "Copyright © 2026–2027 APEX. 保留所有权利。",
+    "links": {
+      "terms": "服务条款",
+      "payment": "付款须知",
+      "refund": "退款政策",
+      "privacy": "隐私声明",
+      "safety": "客户安全"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

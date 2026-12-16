@@ -1,0 +1,97 @@
+{
+  "entities": {
+    "UniqueIdRecord": {
+      "title": "UniqueIdRecord",
+      "description": "Verified acceptance record linking one of the 100 official APEX Unique IDs to a visitor's real name and acceptance timestamp.",
+      "type": "object",
+      "properties": {
+        "uniqueId": {
+          "type": "string",
+          "description": "Official APEX Unique ID from the 100-slot registry (APEX-2026-001 through APEX-2026-100).",
+          "minLength": 13,
+          "maxLength": 13,
+          "pattern": "^APEX-2026-(00[1-9]|0[1-9][0-9]|100)$"
+        },
+        "slotNumber": {
+          "type": "integer",
+          "description": "Numeric slot index from 1 to 100."
+        },
+        "realName": {
+          "type": "string",
+          "description": "Visitor's entered real name.",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "accepted": {
+          "type": "boolean",
+          "description": "Confirmation that the visitor read and accepted the disclaimer and terms."
+        },
+        "documentVersion": {
+          "type": "string",
+          "description": "Portal document version accepted by the visitor.",
+          "minLength": 2,
+          "maxLength": 24
+        },
+        "language": {
+          "type": "string",
+          "description": "Language code active when accepted.",
+          "minLength": 2,
+          "maxLength": 10
+        },
+        "acceptedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when acceptance was recorded."
+        }
+      },
+      "required": [
+        "uniqueId",
+        "slotNumber",
+        "realName",
+        "accepted",
+        "documentVersion",
+        "language",
+        "acceptedAt"
+      ]
+    },
+    "RegistryPoolState": {
+      "title": "RegistryPoolState",
+      "description": "Atomic allocation pointer tracking how many of the 100 official APEX Unique IDs have been claimed.",
+      "type": "object",
+      "properties": {
+        "nextSlot": {
+          "type": "integer",
+          "description": "Next available slot number between 1 and 101."
+        },
+        "claimedCount": {
+          "type": "integer",
+          "description": "Total claimed Unique IDs between 0 and 100."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest atomic allocation."
+        }
+      },
+      "required": [
+        "nextSlot",
+        "claimedCount",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/unique_ids/{uniqueId}": {
+      "schema": {
+        "$ref": "#/entities/UniqueIdRecord"
+      },
+      "description": "Individual claimed Unique ID documents strictly restricted to APEX-2026-001 through APEX-2026-100."
+    },
+    "/registry_meta/{poolId}": {
+      "schema": {
+        "$ref": "#/entities/RegistryPoolState"
+      },
+      "description": "Single pool state document ('apex_pool') enforcing sequential, collision-free claiming across the 100 Unique IDs."
+    }
+  }
+}

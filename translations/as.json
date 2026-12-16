@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "as",
+    "name": "Assamese",
+    "nativeName": "অসমীয়া",
+    "dir": "ltr",
+    "translationNotice": "এই অসমীয়া অনুবাদ গ্ৰাহকৰ সুবিধাৰ বাবে আগবঢ়োৱা হৈছে। আইনীভাৱে ইংৰাজী পাঠহে প্ৰামাণিক হ'ব।"
+  },
+  "nav": {
+    "home": "মূল পৃষ্ঠা",
+    "disclaimer": "দায়মুক্তি",
+    "payment": "পৰিশোধ জাননী",
+    "refund": "ধন ঘূৰাই দিয়া নীতি",
+    "safety": "গ্ৰাহক সুৰক্ষা",
+    "contact": "যোগাযোগ",
+    "skipToContent": "মূল বিষয়বস্তুলৈ যাওক",
+    "menuToggle": "নেভিগেশ্যন মেনু খোলক",
+    "themeDark": "ডাৰ্ক থীমলৈ সলনি কৰক",
+    "themeLight": "লাইট থীমলৈ সলনি কৰক",
+    "searchLanguage": "ভাষা বিচাৰক...",
+    "noLanguagesFound": "কোনো মিল থকা ভাষা পোৱা নগ'ল।",
+    "switchToEnglish": "ইংৰাজীত চাওক",
+    "fallbackNotice": "নিৰ্বাচিত ভাষাত কিছুমান অংশ উপলব্ধ নোহোৱাত ইংৰাজীত দেখুওৱা হৈছে।"
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – চৰকাৰী পৰিশোধ জাননী আৰু সেৱাৰ চৰ্তাৱলী",
+    "docVersionLabel": "নথি সংস্কৰণ",
+    "lastUpdatedLabel": "শেহতীয়া আপডেট",
+    "readDisclaimerBtn": "সম্পূৰ্ণ দায়মুক্তি পঢ়ক",
+    "paymentNoticeBtn": "পৰিশোধ জাননী",
+    "refundPolicyBtn": "ধন ঘূৰাই দিয়া নীতি চাওক",
+    "safetyBtn": "গ্ৰাহক সুৰক্ষা গাইড",
+    "contactBtn": "যোগাযোগ আৰু অভিযোগ",
+    "copyBtn": "নীতি পাঠ্য কপি কৰক",
+    "copiedMsg": "সম্পূৰ্ণ দায়মুক্তি ক্লিপব'ৰ্ডলৈ কপি কৰা হ'ল।",
+    "printBtn": "প্ৰিণ্ট কৰক",
+    "downloadBtn": "TXT ডাউনলোড",
+    "downloadedMsg": "দায়মুক্তি TXT ফাইল হিচাপে ডাউনলোড কৰা হ'ল।",
+    "shareBtn": "পৃষ্ঠা শ্বেয়াৰ কৰক",
+    "sharedMsg": "পৃষ্ঠাৰ লিংক শ্বেয়াৰৰ বাবে সাজু।",
+    "backToTop": "ওপৰলৈ যাওক",
+    "loadingText": "APEX চৰকাৰী জাননী প'ৰ্টেল লোড হৈ আছে",
+    "unconfiguredBadge": "কনফিগাৰ নকৰা জাননী ম'ড"
+  },
+  "home": {
+    "heading": "চৰকাৰী পৰিশোধ জাননী",
+    "subtitle": "সেৱাৰ চৰ্তাৱলী আৰু গ্ৰাহক তথ্য 2026–2027",
+    "announcementTitle": "পৰিশোধৰ পূৰ্বে বাধ্যতামূলক আইনী জাননী",
+    "announcementBody": "অনুগ্ৰহ কৰি যিকোনো ধন পৰিশোধ কৰাৰ আগতে সম্পূৰ্ণ দায়মুক্তি, পৰিশোধৰ চৰ্ত আৰু ধন ঘূৰাই দিয়া নীতি পঢ়ক।",
+    "docCardTitle": "প'ৰ্টেল প্ৰকাশন তথ্য",
+    "docStatusLabel": "প'ৰ্টেল অৱস্থা",
+    "docStatusValue": "স্বতন্ত্ৰ তথ্য প'ৰ্টেল",
+    "docScopeLabel": "সময়সীমা",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "তৃতীয়-পক্ষ সংযোগ",
+    "docAffiliationValue": "নাই (Garena বা Free Fire-ৰ সৈতে জড়িত নহয়)",
+    "docJurisdictionLabel": "প্ৰযোজ্য আইন",
+    "docJurisdictionValue": "প্ৰযোজ্য ভাৰতীয় আইন",
+    "highlightsKicker": "গ্ৰাহক তথ্যৰ সাৰাংশ",
+    "highlightsTitle": "আগবঢ়াৰ আগতে প্ৰয়োজনীয় চৰ্তসমূহ",
+    "highlightsLead": "APEX কেনেকৈ কাম কৰে, আপোনাৰ সুৰক্ষা আৰু ধন ঘূৰাই পোৱাৰ অধিকাৰ কেনেকৈ সুৰক্ষিত থাকে জানক।",
+    "safetyTitle": "পৰিশোধ সুৰক্ষা জাননী",
+    "safetyDesc": "কেতিয়াও OTP, UPI PIN বা বেংকিং পাছৱৰ্ড শ্বেয়াৰ নকৰিব। ধন পঠিওৱাৰ আগতে প্ৰাপক নিশ্চিত কৰক আৰু লেনদেন আইডি সংৰক্ষণ কৰক।",
+    "safetyLink": "পৰিশোধৰ চৰ্ত চাওক",
+    "rightsTitle": "গ্ৰাহক অধিকাৰ আৰু স্বতন্ত্ৰ অৱস্থান",
+    "rightsDesc": "APEX এটা স্বতন্ত্ৰ সেৱা প্ৰদানকাৰী আৰু Garena বা Free Fire-ৰ সৈতে জড়িত নহয়। বাধ্যতামূলক উপভোক্তা অধিকাৰ বাতিল কৰিব নোৱাৰি।",
+    "rightsLink": "সকলো ১২টা অংশ পঢ়ক",
+    "refundTitle": "ধন ঘূৰাই দিয়া আৰু বাতিল নীতি",
+    "refundDesc": "সেৱা আৰম্ভৰ পূৰ্বে বাতিল, সেৱা নোপোৱা বা আংশিক সম্পূৰ্ণতাৰ বাবে আইন অনুসৰি স্পষ্ট নিয়ম প্ৰযোজ্য।",
+    "refundLink": "সম্পূৰ্ণ নীতি চাওক",
+    "contactTitle": "যোগাযোগ আৰু অভিযোগ তথ্য",
+    "contactDesc": "চৰকাৰী সহায় চেনেল আৰু অভিযোগ প্ৰক্ৰিয়া ইয়াত প্ৰকাশ কৰা হৈছে। ধন পঠিওৱাৰ আগতে পৰীক্ষা কৰক।",
+    "contactLink": "যোগাযোগ পৃষ্ঠা খোলক"
+  },
+  "disclaimer": {
+    "heading": "সম্পূৰ্ণ আইনী দায়মুক্তি আৰু সেৱাৰ চৰ্তাৱলী",
+    "subtitle": "APEX ডিজিটেল সেৱা, পৰিশোধ, গোপনীয়তা আৰু উপভোক্তা সুৰক্ষা সম্পৰ্কীয় সকলো ১২টা অংশ (2026–2027)।",
+    "searchPlaceholder": "ধাৰা বিচাৰক (যেনে Garena, ৰিফাণ্ড, OTP)...",
+    "expandAll": "সকলো খোলক",
+    "collapseAll": "সকলো বন্ধ কৰক",
+    "showingCount": "১২টাৰ ভিতৰত {count}টা অংশ দেখুওৱা হৈছে",
+    "noResults": "আপোনাৰ সন্ধানৰ সৈতে কোনো অংশ মিল খোৱা নাই।",
+    "resetSearch": "সন্ধান মচক",
+    "ackCheckbox": "মই APEX-ৰ সেৱাৰ চৰ্তাৱলী আৰু পৰিশোধ জাননী পঢ়ি বুজি পাইছোঁ।",
+    "ackNote": "এই বাকচটো নিৰ্বাচন কৰিলে কেৱল স্থানীয় পঠন নিশ্চিতকৰণ ৰেকৰ্ড হয়। ই কোনো আইনী অধিকাৰ বাতিল নকৰে আৰু কোনো পৰিশোধ আৰম্ভ নকৰে।",
+    "ackConfirmed": "পঠন নিশ্চিতকৰণ স্থানীয়ভাৱে ৰেকৰ্ড কৰা হৈছে। কোনো পৰিশোধ আৰম্ভ হোৱা নাই আৰু আপোনাৰ উপভোক্তা অধিকাৰ সুৰক্ষিত আছে।",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "সেৱাৰ প্ৰকৃতি",
+        "paragraphs": [
+          "APEX এটা স্বতন্ত্ৰ ডিজিটেল সহায় আৰু তথ্যমূলক সমৰ্থন প্ৰদানকাৰী। গ্ৰাহকে স্বেচ্ছাই বিচৰা পৰামৰ্শ আৰু নথি নিৰ্দেশনাতহে সেৱা সীমাবদ্ধ।",
+          "APEX কোনো গেম প্ৰকাশক, চৰকাৰী ছাপ'ৰ্ট ডেস্ক বা বিত্তীয় প্ৰতিষ্ঠান নহয়।"
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "কোনো চৰকাৰী সংযোগ নাই",
+        "paragraphs": [
+          "APEX স্বতন্ত্ৰ সেৱা প্ৰদানকাৰী আৰু Garena International, Garena Online বা Free Fire-ৰ সৈতে আনুষ্ঠানিকভাৱে জড়িত নহয়।",
+          "সকলো ট্ৰেডমাৰ্ক নিজ নিজ স্বত্বাধিকাৰীৰ।"
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "আনবেনৰ কোনো নিশ্চয়তা নাই",
+        "paragraphs": [
+          "APEX-এ আনবেনৰ কোনো নিশ্চয়তা বা একাউণ্ট ঘূৰাই পোৱাৰ প্ৰতিশ্ৰুতি নিদিয়ে।",
+          "Free Fire একাউণ্ট নিষেধাজ্ঞা আৰু আপীলৰ চূড়ান্ত কৰ্তৃত্ব Garena-ৰ হাতত থাকে।"
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "স্বেচ্ছামূলক পৰিশোধ নীতি",
+        "paragraphs": [
+          "APEX-লৈ কৰা সকলো পৰিশোধ স্বেচ্ছামূলক আৰু সেৱাৰ চৰ্ত ও মুঠ মাচুল পঢ়াৰ পিছতহে কৰিব লাগে।",
+          "চাপ বা মিছা নিশ্চয়তাৰ ভিত্তিত ধন নিদিব।"
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "ধন ঘূৰাই দিয়া আৰু বাতিল নীতি",
+        "paragraphs": [
+          "ধন ঘূৰাই দিয়া আৰু বাতিলৰ অনুৰোধ প্ৰযোজ্য ভাৰতীয় আইন আৰু লিখিত চৰ্ত অনুসৰি স্বচ্ছভাৱে বিবেচনা কৰা হয়।",
+          "সেৱা আৰম্ভ নহ'লে, নাপালে বা আংশিক হ'লে ধন ঘূৰাই বিচাৰিব পাৰি।"
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "গ্ৰাহকৰ দায়িত্ব",
+        "paragraphs": [
+          "ধন দিয়াৰ আগতে জাননী পঢ়া, প্ৰাপক নিশ্চিত কৰা আৰু ৰচিদ ও লেনদেন আইডি ৰখা গ্ৰাহকৰ দায়িত্ব।",
+          "যদি কোনোবাই বেংকিং গোপন তথ্য, পাছৱৰ্ড বা ৰিম'ট এক্সেছ বিচাৰে তেন্তে লগে লগে যোগাযোগ বন্ধ কৰক।"
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "গোপনীয়তা আৰু একাউণ্ট সুৰক্ষা",
+        "paragraphs": [
+          "APEX-এ কেতিয়াও আপোনাৰ OTP, UPI PIN, ATM PIN, CVV বা পাছৱৰ্ড নিবিচাৰে।",
+          "এই ষ্টেটিক প'ৰ্টেলে কোনো ট্ৰেকিং কুকি ব্যৱহাৰ নকৰে।"
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "নিষিদ্ধ কাৰ্য্যকলাপ",
+        "paragraphs": [
+          "অননুমোদিত প্ৰৱেশ, হেকিং, ফিছিং, ক্ষতিকাৰক APK বিতৰণ বা Garena কৰ্মচাৰীৰ ভাও লোৱা কঠোৰভাৱে নিষিদ্ধ।",
+          "অবৈধ অনুৰোধ নাকচ কৰা হয়।"
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "গ্ৰাহকৰ অভিযোগ আৰু অধিকাৰ",
+        "paragraphs": [
+          "গ্ৰাহকে আইনৰ অধীনত সকলো উপভোক্তা অধিকাৰ বজাই ৰাখে। কোনো দায়মুক্তিয়ে আইনী দায়িত্ব আঁতৰাব নোৱাৰে।",
+          "ৰচিদ, লিখিত স্পষ্টীকৰণ আৰু উপভোক্তা মঞ্চত যোৱাৰ অধিকাৰ আছে।"
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "প্ৰযোজ্য ভাৰতীয় আইন",
+        "paragraphs": [
+          "এই জাননী আৰু বিবাদসমূহ উপভোক্তা সুৰক্ষা আইন ২০১৯, আইটি আইন ২০০০ আৰু ভাৰতীয় চুক্তি আইন ১৮৭২-ৰ দ্বাৰা পৰিচালিত।",
+          "ভাৰতীয় আদালত বা উপভোক্তা আয়োগৰ অধিকাৰ সীমিত নহয়।"
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "সৎ যোগাযোগ",
+        "paragraphs": [
+          "ভুৱা জৰুৰী অৱস্থা, কাল্পনিক সফলতাৰ হাৰ বা নকল পৰিশোধ স্ক্ৰীণ অবিহনে সৎ যোগাযোগৰ বাবে APEX প্ৰতিশ্ৰুতিবদ্ধ।",
+          "অনুবাদ সুবিধাৰ বাবেহে; ইংৰাজী পাঠ আইনী ভিত্তি।"
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "চূড়ান্ত স্বীকৃতি",
+        "paragraphs": [
+          "আগবাঢ়ি আপুনি মানি লৈছে যে APEX Garena বা Free Fire-ৰ সৈতে জড়িত নহয়, আনবেনৰ নিশ্চয়তা নাই আৰু আপোনাৰ উপভোক্তা অধিকাৰ সুৰক্ষিত।",
+          "প'ৰ্টেলত তথ্য কনফিগাৰ নকৰা হ'লে আন কাকো ধন নপঠিয়াব।"
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "গুৰুত্বপূৰ্ণ পৰিশোধ জাননী",
+    "subtitle": "ধন হস্তান্তৰ কৰাৰ আগতে তলৰ প্ৰতিটো পৰীক্ষা নিয়ম পঢ়ক।",
+    "checklistTitle": "পৰিশোধ-পূৰ্ব পৰীক্ষা নিয়ম",
+    "items": [
+      {
+        "title": "পৰিশোধৰ আগতে সেৱাৰ চৰ্ত পঢ়ক",
+        "desc": "ধন পঠিওৱাৰ আগতে APEX দায়মুক্তি আৰু ধন ঘূৰাই দিয়া নীতিৰ ১২টা অংশ পঢ়ক।"
+      },
+      {
+        "title": "প্ৰাপকৰ পৰিচয় পৰীক্ষা কৰক",
+        "desc": "প্ৰাপকৰ তথ্য এই চৰকাৰী প'ৰ্টেলৰ সৈতে মিল খাইছে নে নাই চাওক।"
+      },
+      {
+        "title": "মুঠ পৰিশোধৰ পৰিমাণ নিশ্চিত কৰক",
+        "desc": "কোনো গোপন মাচুল অবিহনে সঠিক মুঠ মাচুলৰ লিখিত নিশ্চিতকৰণ লওক।"
+      },
+      {
+        "title": "কেতিয়াও OTP বা UPI PIN শ্বেয়াৰ নকৰিব",
+        "desc": "বৈধ সেৱা প্ৰদানকাৰীয়ে কেতিয়াও OTP বা UPI PIN নিবিচাৰে।"
+      },
+      {
+        "title": "ৰচিদ আৰু লেনদেন আইডি সংৰক্ষণ কৰক",
+        "desc": "প্ৰতিটো লেনদেনৰ স্ক্ৰীণশ্বট আৰু UTR নম্বৰ ৰাখক।"
+      },
+      {
+        "title": "নিশ্চিত আনবেনৰ প্ৰতিশ্ৰুতিত ধন নিদিব",
+        "desc": "APEX-এ আনবেনৰ নিশ্চয়তা নিদিয়ে। চূড়ান্ত অধিকাৰ Garena-ৰ।"
+      },
+      {
+        "title": "ৰচিদ আৰু স্পষ্টীকৰণৰ বাবে যোগাযোগ কৰক",
+        "desc": "পৰিশোধৰ লগে লগে চৰকাৰী ৰচিদ আৰু লিখিত নিশ্চিতকৰণ বিচাৰক।"
+      }
+    ],
+    "infoSectionTitle": "পৰিশোধ নিশ্চিতকৰণ তথ্য",
+    "unavailableMsg": "পৰিশোধ তথ্য বৰ্তমান উপলব্ধ নহয়। নিশ্চিত কৰা নিৰ্দেশনাৰ বাবে চৰকাৰী সেৱা প্ৰদানকাৰীৰ সৈতে যোগাযোগ কৰক।",
+    "noFakeNotice": "আপোনাৰ সুৰক্ষাৰ বাবে এই প'ৰ্টেলত কোনো ভুৱা পৰিশোধ বুটাম বা স্বয়ংক্ৰিয় নিশ্চিতকৰণ স্ক্ৰীণ নাই।",
+    "configuredRecipient": "নিশ্চিত প্ৰাপক",
+    "configuredMethod": "গ্ৰহণযোগ্য মাধ্যম",
+    "configuredInstructions": "পৰিশোধ নিৰ্দেশনা",
+    "configuredReceipt": "ৰচিদ আৰু নিশ্চিতকৰণ নিৰ্দেশনা"
+  },
+  "refund": {
+    "heading": "ধন ঘূৰাই দিয়া আৰু বাতিল নীতি",
+    "subtitle": "বাতিল, সেৱা নোপোৱা, আংশিক সম্পূৰ্ণতা আৰু অভিযোগৰ স্পষ্ট নিয়ম।",
+    "rightsBannerTitle": "বাধ্যতামূলক উপভোক্তা অধিকাৰ বাতিল কৰিব নোৱাৰি",
+    "rightsBannerBody": "এই ৱেবছাইটৰ কোনো নীতিয়ে প্ৰযোজ্য আইনৰ অধীনত থকা বাধ্যতামূলক উপভোক্তা অধিকাৰ সীমিত কৰিব নোৱাৰে।",
+    "sections": [
+      {
+        "number": "01",
+        "title": "সেৱা আৰম্ভৰ পূৰ্বে বাতিল",
+        "body": "কাম আৰম্ভ হোৱাৰ আগতে বাতিল কৰিলে সন্মত চৰ্ত অনুসৰি সম্পূৰ্ণ মাচুল ঘূৰাই পাব।"
+      },
+      {
+        "number": "02",
+        "title": "সেৱা আৰম্ভৰ পিছত বাতিল",
+        "body": "আপোনাৰ সন্মতিত কাম আৰম্ভ হোৱাৰ পিছত সম্পূৰ্ণ হোৱা পৰ্যায় অনুসৰি আইন মতে আনুপাতিক ধন ঘূৰাই বিবেচনা কৰা হ'ব।"
+      },
+      {
+        "number": "03",
+        "title": "সেৱা প্ৰদান নকৰিলে",
+        "body": "নিৰ্ধাৰিত সময়ত সেৱা নাপালে আপুনি সম্পূৰ্ণ ধন ঘূৰাই বিচাৰিব পাৰে।"
+      },
+      {
+        "number": "04",
+        "title": "আংশিক সেৱা সম্পূৰ্ণতা",
+        "body": "সেৱাৰ এটা অংশহে সম্পূৰ্ণ হ'লে বাকী অংশৰ বাবে আনুপাতিক ধন ঘূৰাই বিচাৰিব পাৰি।"
+      },
+      {
+        "number": "05",
+        "title": "বিবাদিত লেনদেন",
+        "body": "দুবাৰ ধন কটা হ'লে UTR ৰাখি APEX আৰু বেংকৰ সৈতে লগে লগে যোগাযোগ কৰক।"
+      },
+      {
+        "number": "06",
+        "title": "ধন ঘূৰাই বিচৰা পদ্ধতি",
+        "body": "যোগাযোগ পৃষ্ঠাৰ চৰকাৰী চেনেলত লেনদেন আইডি, তাৰিখ, পৰিমাণ আৰু কাৰণ পঠিয়াওক। OTP/PIN নপঠিয়াব।"
+      },
+      {
+        "number": "07",
+        "title": "গ্ৰাহক অভিযোগ পদ্ধতি",
+        "body": "সমাধান নহ'লে লিখিত অভিযোগ দিয়ক; ভাৰতীয় উপভোক্তা মঞ্চতো আবেদন কৰিব পাৰে।"
+      }
+    ]
+  },
+  "safety": {
+    "heading": "গ্ৰাহক সুৰক্ষা আৰু প্ৰতাৰণা প্ৰতিৰোধ",
+    "subtitle": "ভুৱা কৰ্মচাৰী আৰু আৰ্থিক প্ৰতাৰণাৰ পৰা আপোনাৰ ধন ও ফোন বচাবলৈ জৰুৰী সতৰ্কবাণী।",
+    "cards": [
+      {
+        "title": "OTP কেতিয়াও শ্বেয়াৰ নকৰিব",
+        "body": "OTP-এ বেংক লেনদেন অনুমোদন কৰে। APEX-এ কেতিয়াও SMS বা ইমেইল OTP নিবিচাৰে।"
+      },
+      {
+        "title": "UPI PIN কেতিয়াও শ্বেয়াৰ নকৰিব",
+        "body": "UPI PIN কেৱল ধন পঠিওৱাৰ বাবে। ধন পোৱাৰ নামত কেতিয়াও PIN নিদিব।"
+      },
+      {
+        "title": "বেংকিং তথ্য শ্বেয়াৰ নকৰিব",
+        "body": "কাৰ্ড নম্বৰ, CVV বা নেট-বেংকিং পাছৱৰ্ড কাকো নক'ব।"
+      },
+      {
+        "title": "অচিনাকি APK ফাইল ইনষ্টল নকৰিব",
+        "body": "অনিশ্চিত APK ফাইল বা সলনি কৰা গেম এপ ডাউনলোড নকৰিব।"
+      },
+      {
+        "title": "ফোনৰ ৰিম'ট এক্সেছ নিদিব",
+        "body": "AnyDesk বা TeamViewer-ৰ দৰে স্ক্ৰীণ-শ্বেয়াৰিং এপ ইনষ্টল অনুৰোধ নাকচ কৰক।"
+      },
+      {
+        "title": "ভুৱা Garena কৰ্মচাৰীৰ দাবী বিশ্বাস নকৰিব",
+        "body": "APEX Garena বা Free Fire-ৰ সৈতে জড়িত নহয়। ধন লৈ আনবেন দিয়া বুলি কোৱাসকলক ব্লক কৰক।"
+      }
+    ],
+    "advisoryTitle": "বিশ্বাস কৰাৰ আগতে পৰীক্ষা কৰক",
+    "advisoryBody": "টেলিগ্ৰাম, হোৱাটছএপ বা ছ'চিয়েল মিডিয়া বাৰ্তাৰ উত্তৰ দিয়াৰ আগতে ইয়াত চৰকাৰী চেনেল চাওক।"
+  },
+  "contact": {
+    "heading": "চৰকাৰী যোগাযোগ আৰু অভিযোগ তথ্য",
+    "subtitle": "ৰচিদ, স্পষ্টীকৰণ আৰু অভিযোগৰ বাবে কেৱল তলত দিয়া চৰকাৰী চেনেল ব্যৱহাৰ কৰক।",
+    "channelsTitle": "কনফিগাৰ কৰা চৰকাৰী চেনেল",
+    "unconfiguredMsg": "চৰকাৰী যোগাযোগ তথ্য এতিয়াও কনফিগাৰ কৰা হোৱা নাই।",
+    "unconfiguredNote": "প'ৰ্টেল ছেটিংছত চৰকাৰী চেনেল যোগ নোহোৱালৈকে APEX-ৰ নাম লোৱা কোনো একাউণ্টলৈ ধন নপঠিয়াব।",
+    "telegramLabel": "চৰকাৰী Telegram URL",
+    "whatsappLabel": "চৰকাৰী WhatsApp URL",
+    "emailLabel": "সহায় ইমেইল",
+    "hoursLabel": "সহায়ৰ সময়",
+    "openChannel": "চৰকাৰী চেনেল খোলক",
+    "notSet": "কনফিগাৰ হোৱা নাই",
+    "complaintTitle": "অভিযোগ দাখিলৰ নিৰ্দেশনা",
+    "complaintSteps": [
+      {
+        "title": "লেনদেনৰ প্ৰমাণ সাজু ৰাখক",
+        "desc": "লেনদেন আইডি (UTR), তাৰিখ, পৰিমাণ আৰু সমস্যাৰ বিৱৰণ যোগ কৰক।"
+      },
+      {
+        "title": "সংবেদনশীল তথ্য সুৰক্ষিত ৰাখক",
+        "desc": "অভিযোগত OTP, UPI PIN, CVV বা পাছৱৰ্ড কেতিয়াও নপঠিয়াব।"
+      },
+      {
+        "title": "চৰকাৰী চেনেলত পঠিয়াওক",
+        "desc": "কনফিগাৰ হোৱাৰ পিছত কেৱল এই পৃষ্ঠাৰ ইমেইল, Telegram বা WhatsApp-ত পঠিয়াওক।"
+      },
+      {
+        "title": "আইনী অধিকাৰ ৰাখক",
+        "desc": "সকলো বাৰ্তাৰ প্ৰতিলিপি ৰাখক; সমাধান নহ'লে ভাৰতীয় উপভোক্তা মঞ্চত যাব পাৰে।"
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – চৰকাৰী জাননী প'ৰ্টেল",
+    "portalSubtitle": "স্বতন্ত্ৰ সেৱা তথ্য প'ৰ্টেল",
+    "affiliation": "APEX এটা স্বতন্ত্ৰ সেৱা আৰু Garena বা Free Fire-ৰ সৈতে জড়িত নহয়।",
+    "copyright": "Copyright © 2026–2027 APEX. সকলো অধিকাৰ সংৰক্ষিত।",
+    "links": {
+      "terms": "সেৱাৰ চৰ্তাৱলী",
+      "payment": "পৰিশোধ জাননী",
+      "refund": "ধন ঘূৰাই দিয়া নীতি",
+      "privacy": "গোপনীয়তা",
+      "safety": "গ্ৰাহক সুৰক্ষা"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

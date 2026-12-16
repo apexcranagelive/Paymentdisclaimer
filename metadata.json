@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "APEX Official Payment Notice & Disclaimer Portal",
+  "description": "Official Payment Notice, Terms of Service, 12-part Disclaimer, Refund Policy, and Customer Safety Portal for APEX (2026–2027).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

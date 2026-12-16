@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "ko",
+    "name": "Korean",
+    "nativeName": "한국어",
+    "dir": "ltr",
+    "translationNotice": "이 한국어 번역은 고객 편의를 위해 제공됩니다. 법적 기준은 영어 원문입니다."
+  },
+  "nav": {
+    "home": "개요",
+    "disclaimer": "면책조항",
+    "payment": "결제 안내",
+    "refund": "환불 정책",
+    "safety": "고객 안전",
+    "contact": "문의하기",
+    "skipToContent": "본문으로 건너뛰기",
+    "menuToggle": "탐색 메뉴 열기",
+    "themeDark": "다크 테마로 전환",
+    "themeLight": "라이트 테마로 전환",
+    "searchLanguage": "언어 검색...",
+    "noLanguagesFound": "일치하는 언어가 없습니다.",
+    "switchToEnglish": "영어로 보기",
+    "fallbackNotice": "선택한 언어에서 제공되지 않는 일부 항목은 영어 기준으로 표시됩니다."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – 공식 결제 안내 및 이용약관",
+    "docVersionLabel": "문서 버전",
+    "lastUpdatedLabel": "최종 업데이트",
+    "readDisclaimerBtn": "전체 면책조항 읽기",
+    "paymentNoticeBtn": "결제 안내",
+    "refundPolicyBtn": "환불 정책 보기",
+    "safetyBtn": "고객 안전 가이드",
+    "contactBtn": "문의 및 민원",
+    "copyBtn": "전문 복사",
+    "copiedMsg": "전체 면책조항이 클립보드에 복사되었습니다.",
+    "printBtn": "인쇄하기",
+    "downloadBtn": "TXT 다운로드",
+    "downloadedMsg": "면책조항이 TXT 파일로 다운로드되었습니다.",
+    "shareBtn": "페이지 공유",
+    "sharedMsg": "페이지 링크를 공유할 준비가 되었습니다.",
+    "backToTop": "맨 위로",
+    "loadingText": "APEX 공식 안내 포털을 불러오는 중",
+    "unconfiguredBadge": "미설정 안내 모드"
+  },
+  "home": {
+    "heading": "공식 결제 안내",
+    "subtitle": "이용약관 및 고객 안내 2026–2027",
+    "announcementTitle": "결제 전 필수 법적 고지",
+    "announcementBody": "결제를 진행하기 전에 전체 면책조항, 결제 조건 및 환불 정책을 반드시 읽어주시기 바랍니다.",
+    "docCardTitle": "포털 게시 기록",
+    "docStatusLabel": "포털 상태",
+    "docStatusValue": "독립 정보 포털",
+    "docScopeLabel": "적용 기간",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "제3자 제휴",
+    "docAffiliationValue": "없음 (Garena 또는 Free Fire와 무관)",
+    "docJurisdictionLabel": "준거법",
+    "docJurisdictionValue": "적용 가능한 인도 법률",
+    "highlightsKicker": "고객 안내 요약",
+    "highlightsTitle": "진행 전 필수 확인 조건",
+    "highlightsLead": "APEX 운영 방식, 보안 보호 원칙, 환불 및 민원 권리를 확인하세요.",
+    "safetyTitle": "결제 안전 안내",
+    "safetyDesc": "OTP, UPI PIN, 금융 비밀번호를 절대 공유하지 마세요. 송금 전 수취인을 확인하고 거래 ID를 보관하세요.",
+    "safetyLink": "결제 조건 확인",
+    "rightsTitle": "고객 권리 및 독립성",
+    "rightsDesc": "APEX는 Garena 또는 Free Fire와 공식 제휴가 없는 독립 서비스 제공자입니다. 법정 소비자 권리는 포기할 수 없습니다.",
+    "rightsLink": "12개 조항 모두 읽기",
+    "refundTitle": "환불 및 취소 안내",
+    "refundDesc": "서비스 시작 전 취소, 미제공, 부분 완료 및 분쟁 거래에 대한 명확한 규정이 적용됩니다.",
+    "refundLink": "전체 환불 정책 보기",
+    "contactTitle": "문의 및 민원 안내",
+    "contactDesc": "공식 연락 채널과 민원 접수 절차가 투명하게 게시되어 있습니다.",
+    "contactLink": "문의 페이지 열기"
+  },
+  "disclaimer": {
+    "heading": "전체 법적 면책조항 및 이용약관",
+    "subtitle": "APEX 디지털 서비스, 결제, 개인정보 보호 및 소비자 보호에 관한 12개 조항 (2026–2027).",
+    "searchPlaceholder": "조항 검색 (예: Garena, 환불, OTP)...",
+    "expandAll": "모두 펼치기",
+    "collapseAll": "모두 접기",
+    "showingCount": "12개 중 {count}개 조항 표시",
+    "noResults": "검색어와 일치하는 조항이 없습니다.",
+    "resetSearch": "검색 초기화",
+    "ackCheckbox": "APEX 이용약관 및 결제 안내를 읽고 이해했습니다.",
+    "ackNote": "이 확인란을 선택하면 로컬 읽기 확인만 기록됩니다. 법적 권리를 포기하거나 결제를 시작하지 않습니다.",
+    "ackConfirmed": "읽기 확인이 로컬에 기록되었습니다. 결제는 시작되지 않았으며 소비자 권리는 그대로 유지됩니다.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "서비스의 성격",
+        "paragraphs": [
+          "APEX는 고객의 자발적 요청에 따라 상담 및 절차 안내를 제공하는 독립 디지털 지원 서비스입니다.",
+          "게임 퍼블리셔, 공식 고객센터 또는 금융 기관이 아닙니다."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "공식 제휴 없음",
+        "paragraphs": [
+          "APEX는 Garena International, Garena Online 또는 Free Fire와 공식 제휴, 후원 또는 승인 관계가 없습니다.",
+          "모든 상표는 각 소유자에게 있습니다."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "정지 해제 보장 없음",
+        "paragraphs": [
+          "APEX는 정지 해제(언밴)나 계정 복구 결과를 보장하지 않습니다.",
+          "Free Fire 계정 제한 및 이의 제기에 대한 최종 권한은 Garena에 있습니다."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "자발적 결제 정책",
+        "paragraphs": [
+          "APEX에 대한 모든 결제는 자발적이며 서비스 범위와 총 금액을 확인한 후에만 이루어져야 합니다.",
+          "압박이나 허위 보장에 따라 결제하지 마세요."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "환불 및 취소 정책",
+        "paragraphs": [
+          "환불 및 취소 요청은 적용 가능한 인도 법률과 서면 약관에 따라 투명하게 처리됩니다.",
+          "서비스 미개시, 미제공 또는 부분 완료 시 환불을 요청할 수 있습니다."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "고객의 책임",
+        "paragraphs": [
+          "결제 전 안내 확인, 수취인 검증, 영수증 및 거래 ID 보관은 고객의 책임입니다.",
+          "금융 비밀정보나 원격 제어를 요구하면 즉시 연락을 중단하세요."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "개인정보 및 계정 보안",
+        "paragraphs": [
+          "APEX는 절대 OTP, UPI PIN, 비밀번호, CVV를 요구하지 않습니다.",
+          "이 정적 포털은 추적 쿠키를 사용하지 않습니다."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "금지 행위",
+        "paragraphs": [
+          "무단 접속, 해킹, 피싱, 악성 APK 유포, Garena 직원 사칭은 엄격히 금지됩니다.",
+          "불법 요청은 모두 거부됩니다."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "고객 민원 및 권리",
+        "paragraphs": [
+          "고객은 법률상 모든 소비자 권리를 보유하며, 어떠한 면책조항도 법적 책임을 면제할 수 없습니다.",
+          "영수증, 서면 설명 및 소비자 보호 기관 구제 권리가 보장됩니다."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "적용 인도 법률",
+        "paragraphs": [
+          "본 안내와 분쟁은 2019년 소비자보호법, 2000년 정보기술법, 1872년 인도계약법 등 인도 법률의 적용을 받습니다.",
+          "인도 법원 및 소비자 위원회의 관할권은 제한되지 않습니다."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "정직한 소통",
+        "paragraphs": [
+          "APEX는 거짓 긴급성, 조작된 성공률, 가짜 결제 화면 없이 정직하게 안내합니다.",
+          "번역은 편의용이며 법적 기준은 영어 원문입니다."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "최종 확인",
+        "paragraphs": [
+          "계속 진행하면 Garena·Free Fire와 무관함, 언밴 보장 없음, 소비자 권리 보호에 동의하는 것입니다.",
+          "채널이 미설정 상태인 경우 제3자에게 송금하지 마세요."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "중요 결제 안내",
+    "subtitle": "송금을 승인하기 전에 아래의 모든 확인 규칙을 읽으세요.",
+    "checklistTitle": "결제 전 필수 확인 규칙",
+    "items": [
+      {
+        "title": "결제 전 서비스 조건 읽기",
+        "desc": "송금 전 면책조항 12개 조항과 환불 정책을 확인하세요."
+      },
+      {
+        "title": "수취인 신원 확인",
+        "desc": "이 공식 포털에 안내된 채널과 일치하는지 확인하세요."
+      },
+      {
+        "title": "총 결제 금액 확인",
+        "desc": "숨겨진 수수료 없이 정확한 총액을 서면으로 확인하세요."
+      },
+      {
+        "title": "OTP 또는 UPI PIN 절대 공유 금지",
+        "desc": "정상적인 제공자는 OTP, PIN, 비밀번호를 요구하지 않습니다."
+      },
+      {
+        "title": "영수증 및 거래 ID 보관",
+        "desc": "스크린샷과 UTR 번호를 반드시 저장하세요."
+      },
+      {
+        "title": "언밴 보장 약속으로 결제 금지",
+        "desc": "APEX는 계정 정지 해제를 보장하지 않습니다."
+      },
+      {
+        "title": "영수증 및 확인 요청",
+        "desc": "결제 직후 공식 영수증을 요청하세요."
+      }
+    ],
+    "infoSectionTitle": "결제 확인 정보",
+    "unavailableMsg": "결제 정보를 현재 사용할 수 없습니다. 확인된 결제 안내는 공식 서비스 제공자에게 문의하세요.",
+    "noFakeNotice": "안전을 위해 이 포털은 가짜 결제 버튼이나 자동 완료 화면을 사용하지 않습니다.",
+    "configuredRecipient": "확인된 수취인",
+    "configuredMethod": "허용 결제 수단",
+    "configuredInstructions": "결제 안내",
+    "configuredReceipt": "영수증 안내"
+  },
+  "refund": {
+    "heading": "환불 및 취소 정책",
+    "subtitle": "취소, 미제공, 부분 완료 및 민원 절차에 대한 명확한 규정입니다.",
+    "rightsBannerTitle": "법정 소비자 권리는 포기할 수 없습니다",
+    "rightsBannerBody": "본 사이트의 어떤 내용도 법률상 보장된 필수 소비자 권리를 제한하지 않습니다.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "서비스 시작 전 취소",
+        "body": "작업 시작 전 취소 시 합의된 조건에 따라 전액 환불이 가능합니다."
+      },
+      {
+        "number": "02",
+        "title": "서비스 시작 후 취소",
+        "body": "동의 후 작업이 시작된 경우 완료 단계에 비례하여 환불이 평가됩니다."
+      },
+      {
+        "number": "03",
+        "title": "서비스 미제공",
+        "body": "약속된 기한 내 서비스가 제공되지 않으면 전액 환불을 요청할 수 있습니다."
+      },
+      {
+        "number": "04",
+        "title": "부분 서비스 완료",
+        "body": "일부만 완료된 경우 미제공 부분에 대한 비례 환불을 요청할 수 있습니다."
+      },
+      {
+        "number": "05",
+        "title": "분쟁 거래",
+        "body": "중복 출금 시 UTR을 보관하고 즉시 APEX 및 은행에 연락하세요."
+      },
+      {
+        "number": "06",
+        "title": "환불 요청 절차",
+        "body": "공식 채널로 거래 ID, 날짜, 금액, 사유를 보내세요(OTP/PIN 전송 금지)."
+      },
+      {
+        "number": "07",
+        "title": "고객 민원 절차",
+        "body": "해결되지 않을 경우 서면 민원을 접수할 수 있으며 소비자 기관 구제 권리가 유지됩니다."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "고객 안전 및 사기 예방",
+    "subtitle": "사칭 및 금융 사기로부터 자금과 기기를 보호하기 위한 필수 경고입니다.",
+    "cards": [
+      {
+        "title": "OTP 절대 공유 금지",
+        "body": "OTP는 계좌 이체와 로그인을 승인합니다. APEX는 OTP를 요구하지 않습니다."
+      },
+      {
+        "title": "UPI PIN 절대 공유 금지",
+        "body": "UPI PIN은 송금 전용이며 돈을 받기 위해 입력하지 않습니다."
+      },
+      {
+        "title": "금융 정보 공유 금지",
+        "body": "카드 번호, CVV, 인터넷 뱅킹 비밀번호를 알려주지 마세요."
+      },
+      {
+        "title": "알 수 없는 APK 설치 금지",
+        "body": "검증되지 않은 APK나 변조 앱에는 스파이웨어가 포함될 수 있습니다."
+      },
+      {
+        "title": "휴대폰 원격 제어 허용 금지",
+        "body": "AnyDesk, TeamViewer 등 화면 공유 앱 설치 요청을 거절하세요."
+      },
+      {
+        "title": "가짜 Garena 직원 사칭 주의",
+        "body": "APEX는 Garena 및 Free Fire와 무관합니다. 유료 언밴 사칭자를 차단하세요."
+      }
+    ],
+    "advisoryTitle": "신뢰하기 전에 확인",
+    "advisoryBody": "Telegram이나 WhatsApp 메시지에 답하기 전에 항상 이 포털에서 공식 채널을 확인하세요."
+  },
+  "contact": {
+    "heading": "공식 연락처 및 민원 안내",
+    "subtitle": "영수증, 문의 및 공식 민원은 아래 공식 채널만 이용하세요.",
+    "channelsTitle": "설정된 공식 채널",
+    "unconfiguredMsg": "공식 연락처 정보가 아직 설정되지 않았습니다.",
+    "unconfiguredNote": "공식 채널이 설정되기 전에는 APEX를 사칭하는 계정에 송금하지 마세요.",
+    "telegramLabel": "공식 Telegram URL",
+    "whatsappLabel": "공식 WhatsApp URL",
+    "emailLabel": "지원 이메일",
+    "hoursLabel": "운영 시간",
+    "openChannel": "공식 채널 열기",
+    "notSet": "미설정",
+    "complaintTitle": "민원 접수 안내",
+    "complaintSteps": [
+      {
+        "title": "거래 증빙 준비",
+        "desc": "거래 ID(UTR), 날짜, 금액 및 요약을 준비하세요."
+      },
+      {
+        "title": "민감 정보 보호",
+        "desc": "OTP, UPI PIN, CVV, 비밀번호를 절대 첨부하지 마세요."
+      },
+      {
+        "title": "공식 채널로 전송",
+        "desc": "설정 후 이 페이지에 표시된 이메일, Telegram, WhatsApp만 이용하세요."
+      },
+      {
+        "title": "법적 권리 유지",
+        "desc": "모든 대화 사본을 보관하여 필요 시 소비자 기관에 제출하세요."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – 공식 안내 포털",
+    "portalSubtitle": "독립 서비스 정보 포털",
+    "affiliation": "APEX는 독립 서비스이며 Garena 또는 Free Fire와 제휴하지 않았습니다.",
+    "copyright": "Copyright © 2026–2027 APEX. All rights reserved.",
+    "links": {
+      "terms": "이용약관",
+      "payment": "결제 안내",
+      "refund": "환불 정책",
+      "privacy": "개인정보 보호",
+      "safety": "고객 안전"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

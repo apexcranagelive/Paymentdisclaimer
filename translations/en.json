@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "dir": "ltr",
+    "translationNotice": "English is the controlling reference edition of all APEX legal notices and terms."
+  },
+  "nav": {
+    "home": "Overview",
+    "disclaimer": "Disclaimer",
+    "payment": "Payment Notice",
+    "refund": "Refund Policy",
+    "safety": "Customer Safety",
+    "contact": "Contact",
+    "skipToContent": "Skip to main content",
+    "menuToggle": "Toggle navigation menu",
+    "themeDark": "Switch to dark theme",
+    "themeLight": "Switch to light theme",
+    "searchLanguage": "Search language...",
+    "noLanguagesFound": "No matching language found.",
+    "switchToEnglish": "View in English",
+    "fallbackNotice": "Some strings were unavailable in the selected language and are shown using the English reference fallback."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – Official Payment Notice & Terms of Service",
+    "docVersionLabel": "Document Version",
+    "lastUpdatedLabel": "Last Updated",
+    "readDisclaimerBtn": "Read Full Disclaimer",
+    "paymentNoticeBtn": "Payment Notice",
+    "refundPolicyBtn": "View Refund Policy",
+    "safetyBtn": "Customer Safety Guide",
+    "contactBtn": "Contact & Complaints",
+    "copyBtn": "Copy Policy Text",
+    "copiedMsg": "Complete disclaimer text copied to clipboard.",
+    "printBtn": "Print Disclaimer",
+    "downloadBtn": "Download TXT",
+    "downloadedMsg": "Disclaimer downloaded as TXT file.",
+    "shareBtn": "Share Page",
+    "sharedMsg": "Page link ready to share.",
+    "backToTop": "Back to top",
+    "loadingText": "Loading APEX Official Notice Portal",
+    "unconfiguredBadge": "Unconfigured Notice Mode"
+  },
+  "home": {
+    "heading": "OFFICIAL PAYMENT NOTICE",
+    "subtitle": "Terms of Service & Customer Information 2026–2027",
+    "announcementTitle": "Mandatory Pre-Payment Legal Notice",
+    "announcementBody": "Please read the complete disclaimer, payment conditions and refund policy before making any payment.",
+    "docCardTitle": "Portal Publication Record",
+    "docStatusLabel": "Portal Status",
+    "docStatusValue": "Independent Information Notice",
+    "docScopeLabel": "Coverage Period",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "Third-Party Affiliation",
+    "docAffiliationValue": "None (Not affiliated with Garena or Free Fire)",
+    "docJurisdictionLabel": "Governing Framework",
+    "docJurisdictionValue": "Applicable Indian Laws",
+    "highlightsKicker": "Customer Information Summary",
+    "highlightsTitle": "Essential Conditions Before You Proceed",
+    "highlightsLead": "Review how APEX operates, how your security is protected, and what refund and complaint protections apply.",
+    "safetyTitle": "Payment Safety Notice",
+    "safetyDesc": "Never share an OTP, UPI PIN, banking password, or game login credentials. Confirm recipient details and retain every transaction ID before and after paying.",
+    "safetyLink": "Review payment conditions",
+    "rightsTitle": "Customer Rights & Independent Status",
+    "rightsDesc": "APEX is an independent service provider with no official affiliation with Garena or Free Fire. Mandatory consumer protection rights cannot be waived.",
+    "rightsLink": "Read all 12 disclaimer clauses",
+    "refundTitle": "Refund & Cancellation Preview",
+    "refundDesc": "Clear eligibility rules apply for cancellations before service begins, non-delivery, partial completion, and disputed transactions under applicable law.",
+    "refundLink": "Inspect full refund policy",
+    "contactTitle": "Contact & Complaint Information",
+    "contactDesc": "Official support channels and structured complaint instructions are published transparently. Verify official handles here before sending funds or personal records.",
+    "contactLink": "Open contact & complaint page"
+  },
+  "disclaimer": {
+    "heading": "Complete Legal Disclaimer & Terms of Service",
+    "subtitle": "All 12 binding disclosure sections governing APEX digital services, payments, privacy, and statutory consumer protections (2026–2027).",
+    "searchPlaceholder": "Search disclaimer clauses (e.g., Garena, refund, OTP, Indian law)...",
+    "expandAll": "Expand All",
+    "collapseAll": "Collapse All",
+    "showingCount": "Showing {count} of 12 sections",
+    "noResults": "No disclaimer sections matched your search query.",
+    "resetSearch": "Clear Search",
+    "ackCheckbox": "I have read and understood the APEX Terms of Service and Payment Notice.",
+    "ackNote": "Checking this box records a local reading confirmation only. It does not waive any statutory or consumer rights and does not initiate any payment.",
+    "ackConfirmed": "Reading confirmation recorded locally. No payment has been initiated and your statutory consumer rights remain fully intact.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "Nature of Service",
+        "paragraphs": [
+          "APEX operates strictly as an independent digital assistance and informational support provider. Services offered are limited to consultation, procedural documentation guidance, appeal formatting, and general administrative assistance requested voluntarily by the customer.",
+          "APEX does not operate as a game publisher, official support desk, financial institution, or automated technical recovery authority. Any assistance provided is advisory and procedural in nature."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "No Official Affiliation",
+        "paragraphs": [
+          "APEX is an independent service provider and is NOT officially affiliated with, endorsed by, sponsored by, partnered with, or authorized by Garena International, Garena Online, or Free Fire.",
+          "All trademarks, game titles, logos, and platform names belong exclusively to their respective owners. Any mention of Garena or Free Fire in this portal is solely to clarify independence and prevent customer confusion."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "No Unban Guarantee",
+        "paragraphs": [
+          "APEX makes no guaranteed unban claims, no promised account restoration outcomes, and no assured timelines for third-party enforcement decisions.",
+          "Garena retains sole, final, and absolute authority over all Free Fire account restrictions, suspensions, bans, and appeal reviews. Paying for informational or procedural assistance never guarantees that a third-party restriction will be lifted."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "Voluntary Payment Policy",
+        "paragraphs": [
+          "All payments to APEX are strictly voluntary and apply only after the customer has read and understood the service scope, total price, non-affiliation disclosure, and refund terms.",
+          "All payment terms must be transparent and confirmed in writing before any transfer. Never make a payment under urgency pressure, misleading guarantees, or unverified third-party claims."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "Refund & Cancellation Policy",
+        "paragraphs": [
+          "Refund and cancellation requests are handled transparently in accordance with applicable Indian laws and the agreed written service terms.",
+          "Customers may request cancellation or refund review where services have not commenced, were not delivered, or were only partially completed, as detailed on the Refund & Cancellation Policy page. No clause in this notice restricts lawful refund remedies."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "Customer Responsibilities",
+        "paragraphs": [
+          "Customers are responsible for reading all notices prior to payment, verifying official recipient details, confirming the exact payable amount, and retaining official receipts and transaction reference IDs.",
+          "Customers must provide truthful, lawful, non-confidential case information and must immediately stop communication if any person demands sensitive banking secrets, passwords, or remote device access."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "Privacy & Account Security",
+        "paragraphs": [
+          "APEX will NEVER request your One-Time Password (OTP), UPI PIN, ATM PIN, CVV, net-banking credentials, or personal game/email account passwords.",
+          "Any person requesting your OTP, UPI PIN, password, or remote phone control while claiming to represent APEX is engaging in unauthorized or fraudulent conduct. This static notice portal uses zero tracking cookies and requires no account login."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "Prohibited Activities",
+        "paragraphs": [
+          "APEX strictly prohibits unauthorized account access, hacking, exploiting software vulnerabilities, credential phishing, tampering with game clients, distributing malicious APK files, or impersonating Garena staff.",
+          "APEX refuses all requests involving illegal system intrusion, fraudulent chargebacks, forged documentation, or harassment."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "Customer Complaints & Rights",
+        "paragraphs": [
+          "Customers retain all statutory legal, contractual, and consumer rights available to them under law. No disclaimer, notice, or checkbox can waive or eliminate statutory legal responsibilities.",
+          "Customers have the right to request itemized payment receipts, written clarification of service status, fair complaint resolution, and escalation to official consumer protection forums."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "Applicable Indian Laws",
+        "paragraphs": [
+          "These notices and any dispute arising from services rendered by APEX are governed by applicable Indian laws, including the Consumer Protection Act, 2019, the Information Technology Act, 2000, and the Indian Contract Act, 1872.",
+          "Nothing herein limits the jurisdiction of competent Indian courts or statutory consumer dispute redressal commissions."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "Honest Communication",
+        "paragraphs": [
+          "APEX commits to honest, plain-language communication without deceptive urgency, fabricated success percentages, fake payment confirmation screens, or hidden charges.",
+          "Where translations are provided for accessibility, they are offered for informational convenience; English remains the controlling legal reference text."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "Final Acknowledgement",
+        "paragraphs": [
+          "By continuing to review or engage APEX services, you acknowledge that you have been informed that APEX is an independent provider unaffiliated with Garena or Free Fire, that no unban outcome is guaranteed, and that your statutory consumer rights remain protected.",
+          "If official payment or contact channels are marked as unconfigured on this portal, do not transfer funds to any unofficial individual claiming to represent APEX."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "IMPORTANT PAYMENT NOTICE",
+    "subtitle": "Read every verification rule below before authorizing any transfer. Never pay under pressure or based on outcome guarantees.",
+    "checklistTitle": "Pre-Payment Verification Rules",
+    "items": [
+      {
+        "title": "Read service conditions before paying",
+        "desc": "Review all 12 sections of the APEX Disclaimer and Refund Policy before initiating any transfer."
+      },
+      {
+        "title": "Verify the recipient's identity",
+        "desc": "Confirm that the recipient handle, UPI ID, or bank details match the verified channels listed on this official portal."
+      },
+      {
+        "title": "Confirm the total payment amount",
+        "desc": "Obtain clear written confirmation of the exact total fee and scope of work with zero hidden charges."
+      },
+      {
+        "title": "Never share OTP or UPI PIN",
+        "desc": "Legitimate service providers never ask for an OTP, UPI PIN, password, or screen-sharing session to process or verify a payment."
+      },
+      {
+        "title": "Keep payment receipts and transaction IDs",
+        "desc": "Save screenshots, UTR numbers, timestamps, and written fee confirmations for every transaction."
+      },
+      {
+        "title": "Never pay based on guaranteed unban promises",
+        "desc": "APEX cannot guarantee account unbans. Garena holds final authority over Free Fire account restrictions."
+      },
+      {
+        "title": "Contact the service provider for a receipt and clarification",
+        "desc": "Request an official receipt and written confirmation of service commencement immediately after paying."
+      }
+    ],
+    "infoSectionTitle": "Payment Confirmation Information",
+    "unavailableMsg": "Payment information is currently unavailable. Contact the official service provider for verified payment instructions.",
+    "noFakeNotice": "For your protection, this portal never uses automated payment buttons, fake transaction confirmations, or instant checkout popups.",
+    "configuredRecipient": "Verified Recipient",
+    "configuredMethod": "Accepted Method",
+    "configuredInstructions": "Payment Instructions",
+    "configuredReceipt": "Receipt & Confirmation Guidance"
+  },
+  "refund": {
+    "heading": "Refund & Cancellation Policy",
+    "subtitle": "Clear, lawful rules governing cancellations, service non-delivery, partial completion, and customer complaints.",
+    "rightsBannerTitle": "Mandatory Consumer Rights Cannot Be Waived",
+    "rightsBannerBody": "No policy statement or disclaimer on this website can waive or restrict mandatory statutory consumer rights granted under applicable law.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Cancellation Before Service Begins",
+        "body": "If you cancel a confirmed request before APEX has begun work or incurred documented third-party administrative costs, you are eligible for a full refund of the paid service fee in accordance with agreed terms."
+      },
+      {
+        "number": "02",
+        "title": "Cancellation After Service Begins",
+        "body": "Once active consultation, drafting, or review work has commenced with your consent, any refund is evaluated proportionally based on completed milestones and documented effort, subject to applicable consumer protection law."
+      },
+      {
+        "number": "03",
+        "title": "Service Not Delivered",
+        "body": "If APEX fails to deliver the agreed informational or procedural service within the communicated timeframe without a mutually agreed extension, you are entitled to request a full refund."
+      },
+      {
+        "number": "04",
+        "title": "Partial Service Completion",
+        "body": "Where only part of an agreed multi-step service is delivered, the customer may request a proportional partial refund covering the undelivered portion or pursue lawful remedies."
+      },
+      {
+        "number": "05",
+        "title": "Disputed Transactions",
+        "body": "For duplicate debits, unauthorized charges, or amount discrepancies, preserve your UTR/transaction reference and contact both APEX and your bank/UPI provider promptly for formal reconciliation."
+      },
+      {
+        "number": "06",
+        "title": "Refund Request Procedure",
+        "body": "Submit your refund request through the official contact channel listed on the Contact page, including your transaction ID, payment date, amount paid, and reason for request. Never include OTPs or PINs."
+      },
+      {
+        "number": "07",
+        "title": "Customer Complaint Procedure",
+        "body": "If a refund or service concern is not resolved satisfactorily, submit a formal written complaint for senior review. You always retain the right to escalate unresolved disputes to Indian consumer redressal authorities."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "Customer Safety & Anti-Scam Notice",
+    "subtitle": "Critical security warnings to protect your finances, phone, and personal accounts from impersonators and fraud.",
+    "cards": [
+      {
+        "title": "Never share OTP",
+        "body": "One-Time Passwords authorize bank transfers and account logins. APEX will never ask for any SMS, email, or authenticator OTP."
+      },
+      {
+        "title": "Never share UPI PIN",
+        "body": "Your UPI PIN is only for approving outgoing payments on your own device. Never enter it to 'receive' money or share it with anyone."
+      },
+      {
+        "title": "Never share banking credentials",
+        "body": "Never disclose debit/credit card numbers, CVV codes, net-banking passwords, or banking login details under any pretext."
+      },
+      {
+        "title": "Never install unknown APK files",
+        "body": "Do not download or sideload unverified APK files, 'recovery tools', or modified game apps. They commonly contain spyware and credential stealers."
+      },
+      {
+        "title": "Never provide remote access to your phone",
+        "body": "Refuse requests to install screen-sharing or remote-control apps (such as AnyDesk, TeamViewer, or QuickSupport) during support or payment."
+      },
+      {
+        "title": "Never trust fake Garena employee claims",
+        "body": "APEX is independent and unaffiliated with Garena or Free Fire. Block anyone claiming to be an official Garena employee offering paid private unbans."
+      }
+    ],
+    "advisoryTitle": "Verify Before You Trust",
+    "advisoryBody": "Always cross-check official channels on this portal before responding to messages on Telegram, WhatsApp, or social media."
+  },
+  "contact": {
+    "heading": "Official Contact & Complaint Information",
+    "subtitle": "Use only the official channels listed below for receipts, clarifications, and formal complaints.",
+    "channelsTitle": "Configured Official Channels",
+    "unconfiguredMsg": "Official contact information has not yet been configured.",
+    "unconfiguredNote": "Until official channels are configured in the portal settings file, do not send payments or personal records to third-party accounts claiming to represent APEX.",
+    "telegramLabel": "Official Telegram URL",
+    "whatsappLabel": "Official WhatsApp URL",
+    "emailLabel": "Support Email",
+    "hoursLabel": "Support Availability",
+    "openChannel": "Open Official Channel",
+    "notSet": "Not configured",
+    "complaintTitle": "Complaint Submission Instructions",
+    "complaintSteps": [
+      {
+        "title": "Prepare Transaction Evidence",
+        "desc": "Include your transaction ID (UTR), date, amount paid, and a brief summary of your service request."
+      },
+      {
+        "title": "Protect Sensitive Data",
+        "desc": "Do NOT attach OTPs, UPI PINs, card CVVs, or account passwords to any complaint message."
+      },
+      {
+        "title": "Send via Official Channel",
+        "desc": "Transmit your complaint solely through the verified Support Email, Telegram, or WhatsApp channel shown on this page once configured."
+      },
+      {
+        "title": "Retain Legal Escalation Rights",
+        "desc": "Keep copies of all correspondence. If an issue remains unresolved, you may seek relief through applicable Indian consumer protection forums."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – OFFICIAL NOTICE PORTAL",
+    "portalSubtitle": "Independent Service Information Portal",
+    "affiliation": "APEX is an independent service and is not affiliated with Garena or Free Fire.",
+    "copyright": "Copyright © 2026–2027 APEX. All rights reserved.",
+    "links": {
+      "terms": "Terms of Service",
+      "payment": "Payment Notice",
+      "refund": "Refund Policy",
+      "privacy": "Privacy",
+      "safety": "Customer Safety"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

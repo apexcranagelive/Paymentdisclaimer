@@ -1,0 +1,118 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidApexUniqueId(id) {
+      return isValidId(id)
+        && id.size() == 13
+        && id.matches('^APEX-2026-(00[1-9]|0[1-9][0-9]|100)$');
+    }
+
+    function formatApexId(slot) {
+      return slot < 10
+        ? 'APEX-2026-00' + string(slot)
+        : (slot < 100 ? 'APEX-2026-0' + string(slot) : 'APEX-2026-100');
+    }
+
+    function isValidUniqueIdRecord(data, uniqueId) {
+      return data.keys().hasAll([
+          'uniqueId',
+          'slotNumber',
+          'realName',
+          'accepted',
+          'documentVersion',
+          'language',
+          'acceptedAt'
+        ])
+        && data.keys().hasOnly([
+          'uniqueId',
+          'slotNumber',
+          'realName',
+          'accepted',
+          'documentVersion',
+          'language',
+          'acceptedAt'
+        ])
+        && data.uniqueId is string
+        && data.uniqueId == uniqueId
+        && data.slotNumber is int
+        && data.slotNumber >= 1
+        && data.slotNumber <= 100
+        && uniqueId == formatApexId(data.slotNumber)
+        && data.realName is string
+        && data.realName.trim().size() >= 2
+        && data.realName.size() <= 80
+        && data.accepted is bool
+        && data.accepted == true
+        && data.documentVersion is string
+        && data.documentVersion.size() >= 2
+        && data.documentVersion.size() <= 24
+        && data.language is string
+        && data.language.size() >= 2
+        && data.language.size() <= 10
+        && data.acceptedAt is timestamp
+        && data.acceptedAt == request.time;
+    }
+
+    function isValidRegistryPool(data) {
+      return data.keys().hasAll(['nextSlot', 'claimedCount', 'updatedAt'])
+        && data.keys().hasOnly(['nextSlot', 'claimedCount', 'updatedAt'])
+        && data.nextSlot is int
+        && data.nextSlot >= 1
+        && data.nextSlot <= 101
+        && data.claimedCount is int
+        && data.claimedCount >= 0
+        && data.claimedCount <= 100
+        && data.claimedCount == data.nextSlot - 1
+        && data.updatedAt is timestamp
+        && data.updatedAt == request.time;
+    }
+
+    // 100-ID Registry Records (Public single-ID verification; atomic create; immutable once claimed)
+    match /unique_ids/{uniqueId} {
+      allow get: if isValidApexUniqueId(uniqueId);
+      allow list: if false;
+      allow create: if isValidApexUniqueId(uniqueId)
+        && isValidUniqueIdRecord(incoming(), uniqueId)
+        && getAfter(/databases/$(database)/documents/registry_meta/apex_pool).data.nextSlot == incoming().slotNumber + 1;
+      allow update: if false;
+      allow delete: if false;
+    }
+
+    // Atomic Pool Counter ('apex_pool') tracking sequential allocation across 1..100
+    match /registry_meta/{poolId} {
+      allow get: if poolId == 'apex_pool';
+      allow list: if false;
+      allow create: if poolId == 'apex_pool'
+        && isValidRegistryPool(incoming())
+        && incoming().nextSlot == 2
+        && incoming().claimedCount == 1
+        && existsAfter(/databases/$(database)/documents/unique_ids/APEX-2026-001);
+      allow update: if poolId == 'apex_pool'
+        && isValidRegistryPool(incoming())
+        && existing().nextSlot <= 100
+        && incoming().nextSlot == existing().nextSlot + 1
+        && incoming().claimedCount == existing().claimedCount + 1
+        && incoming().diff(existing()).affectedKeys().hasOnly(['nextSlot', 'claimedCount', 'updatedAt'])
+        && existsAfter(/databases/$(database)/documents/unique_ids/$(formatApexId(existing().nextSlot)));
+      allow delete: if false;
+    }
+  }
+}

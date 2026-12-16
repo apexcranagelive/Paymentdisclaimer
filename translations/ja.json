@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "ja",
+    "name": "Japanese",
+    "nativeName": "日本語",
+    "dir": "ltr",
+    "translationNotice": "この日本語訳はお客様の利便性のために提供されています。法的な正文は英語版となります。"
+  },
+  "nav": {
+    "home": "概要",
+    "disclaimer": "免責事項",
+    "payment": "お支払い通知",
+    "refund": "返金ポリシー",
+    "safety": "安全ガイド",
+    "contact": "お問い合わせ",
+    "skipToContent": "メインコンテンツへ",
+    "menuToggle": "メニューを開く",
+    "themeDark": "ダークテーマに切替",
+    "themeLight": "ライトテーマに切替",
+    "searchLanguage": "言語を検索...",
+    "noLanguagesFound": "一致する言語が見つかりません。",
+    "switchToEnglish": "英語で表示",
+    "fallbackNotice": "選択した言語で利用できない一部項目は英語で表示されています。"
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – 公式お支払い通知・利用規約",
+    "docVersionLabel": "文書バージョン",
+    "lastUpdatedLabel": "最終更新日",
+    "readDisclaimerBtn": "免責事項全文を読む",
+    "paymentNoticeBtn": "お支払い通知",
+    "refundPolicyBtn": "返金ポリシーを見る",
+    "safetyBtn": "安全ガイド",
+    "contactBtn": "連絡・苦情窓口",
+    "copyBtn": "全文をコピー",
+    "copiedMsg": "免責事項全文をクリップボードにコピーしました。",
+    "printBtn": "印刷する",
+    "downloadBtn": "TXTダウンロード",
+    "downloadedMsg": "TXTファイルとしてダウンロードしました。",
+    "shareBtn": "ページを共有",
+    "sharedMsg": "共有用リンクの準備ができました。",
+    "backToTop": "先頭へ戻る",
+    "loadingText": "APEX公式通知ポータルを読み込み中",
+    "unconfiguredBadge": "未設定通知モード"
+  },
+  "home": {
+    "heading": "公式お支払い通知",
+    "subtitle": "利用規約およびお客様情報 2026–2027",
+    "announcementTitle": "お支払い前の必須法的通知",
+    "announcementBody": "お支払いを行う前に、免責事項全文、お支払い条件、返金ポリシーを必ずお読みください。",
+    "docCardTitle": "公開記録",
+    "docStatusLabel": "ポータル区分",
+    "docStatusValue": "独立情報ポータル",
+    "docScopeLabel": "適用期間",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "第三者提携",
+    "docAffiliationValue": "なし（Garena・Free Fireとは無関係）",
+    "docJurisdictionLabel": "準拠法",
+    "docJurisdictionValue": "適用されるインド法",
+    "highlightsKicker": "お客様情報概要",
+    "highlightsTitle": "手続きを進める前の重要事項",
+    "highlightsLead": "APEXの運営方針、セキュリティ保護、返金および苦情申し立ての権利をご確認ください。",
+    "safetyTitle": "お支払い安全通知",
+    "safetyDesc": "OTP、UPI PIN、銀行パスワードは絶対に共有しないでください。送金前に受取人を確認し、取引IDを保管してください。",
+    "safetyLink": "お支払い条件を確認",
+    "rightsTitle": "お客様の権利と独立性",
+    "rightsDesc": "APEXはGarenaやFree Fireと公式提携のない独立事業者です。法定の消費者権利は放棄できません。",
+    "rightsLink": "全12項目を読む",
+    "refundTitle": "返金・キャンセルの概要",
+    "refundDesc": "業務開始前のキャンセル、未提供、一部完了、異議のある取引に関する明確な規定を定めています。",
+    "refundLink": "返金ポリシー全文へ",
+    "contactTitle": "お問い合わせ・苦情窓口",
+    "contactDesc": "公式連絡先と苦情受付手順を透明性をもって掲載しています。送金前に必ずこちらでご確認ください。",
+    "contactLink": "連絡先ページを開く"
+  },
+  "disclaimer": {
+    "heading": "完全版 法的免責事項および利用規約",
+    "subtitle": "APEXのデジタル支援、支払い、プライバシー、消費者保護に関する全12項目（2026–2027）。",
+    "searchPlaceholder": "条項を検索（例：Garena、返金、OTP）...",
+    "expandAll": "すべて展開",
+    "collapseAll": "すべて折りたたむ",
+    "showingCount": "12項目中 {count}件を表示",
+    "noResults": "検索条件に一致する項目はありません。",
+    "resetSearch": "検索をクリア",
+    "ackCheckbox": "APEXの利用規約およびお支払い通知を読み、理解しました。",
+    "ackNote": "このチェックは端末上での閲覧確認のみを記録します。法的権利の放棄や支払いの開始は一切行われません。",
+    "ackConfirmed": "閲覧確認をローカルに記録しました。支払いは開始されておらず、消費者の法的権利は完全に保護されます。",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "サービスの性質",
+        "paragraphs": [
+          "APEXはお客様の任意のご依頼に基づき、相談や手続き書類の案内等を行う独立した情報支援事業者です。",
+          "ゲーム発行元、公式サポート窓口、金融機関ではありません。"
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "公式提携の不存在",
+        "paragraphs": [
+          "APEXは独立しており、Garena International、Garena Online、Free Fireとの公式な提携・承認・後援関係はありません。",
+          "すべての商標は各権利者に帰属します。"
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "解除保証の不存在",
+        "paragraphs": [
+          "APEXはアカウントのBAN解除や復旧結果を一切保証しません。",
+          "Free Fireアカウントの制限や異議審査の最終権限はすべてGarenaが保有します。"
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "任意支払ポリシー",
+        "paragraphs": [
+          "APEXへの支払いはすべて任意であり、サービス内容と総額をご確認の上で行ってください。",
+          "緊急を煽る要求や誤解を招く保証に基づく支払いはお控えください。"
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "返金・キャンセルポリシー",
+        "paragraphs": [
+          "返金およびキャンセル請求は、適用されるインド法および合意された書面条件に従い透明に対応します。",
+          "開始前キャンセル、未提供、一部完了の場合は返金審査を申請できます。"
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "お客様の責任",
+        "paragraphs": [
+          "お支払い前にすべての通知を確認し、公式受取人を照合し、領収書と取引IDを保管してください。",
+          "銀行秘密情報や遠隔操作を求められた場合は直ちに連絡を中止してください。"
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "プライバシーとアカウント保護",
+        "paragraphs": [
+          "APEXがOTP、UPI PIN、暗証番号、CVV、パスワードを求めることは絶対にありません。",
+          "この静的ポータルは追跡Cookieやログインを使用しません。"
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "禁止事項",
+        "paragraphs": [
+          "不正アクセス、ハッキング、フィッシング、悪質なAPK配布、Garena社員へのなりすましは厳禁です。",
+          "違法な依頼はすべて拒否します。"
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "苦情とお客様の権利",
+        "paragraphs": [
+          "お客様は法律上のあらゆる消費者権利を保持します。免責事項によって法定責任を免れることはできません。",
+          "領収書の受領、書面での説明、消費者保護機関への相談権があります。"
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "準拠法（インド法）",
+        "paragraphs": [
+          "本通知および紛争は、2019年消費者保護法、2000年情報技術法、1872年インド契約法等の適用インド法に準拠します。",
+          "管轄裁判所および消費者委員会の権限は制限されません。"
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "誠実な情報提供",
+        "paragraphs": [
+          "APEXは偽りの緊急性、架空の成功率、偽の決済完了画面を用いず誠実な連絡を行います。",
+          "翻訳は便宜上の提供であり、法的基準は英文となります。"
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "最終確認",
+        "paragraphs": [
+          "続行することにより、Garena・Free Fireとの無関係性、解除保証なし、および消費者権利の保護を確認したことになります。",
+          "連絡先や支払情報が未設定の場合は第三者へ送金しないでください。"
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "重要なお支払い通知",
+    "subtitle": "送金を承認する前に以下の確認事項を必ずお読みください。",
+    "checklistTitle": "お支払い前確認チェックリスト",
+    "items": [
+      {
+        "title": "支払い前に利用条件を読む",
+        "desc": "免責事項全12項目と返金ポリシーを確認してください。"
+      },
+      {
+        "title": "受取人の本人確認を行う",
+        "desc": "この公式ポータルに掲載された正規連絡先と一致するか確認してください。"
+      },
+      {
+        "title": "支払総額を確認する",
+        "desc": "隠れた手数料のない正確な総額を書面で確認してください。"
+      },
+      {
+        "title": "OTPやUPI PINを絶対に共有しない",
+        "desc": "正規の事業者がOTPやPINを求めることはありません。"
+      },
+      {
+        "title": "領収書と取引IDを保管する",
+        "desc": "スクリーンショットやUTR番号を保存してください。"
+      },
+      {
+        "title": "解除保証の約束で支払わない",
+        "desc": "APEXはBAN解除を保証できません。最終決定権はGarenaにあります。"
+      },
+      {
+        "title": "領収書と説明を求める",
+        "desc": "支払い後すぐに公式領収書を請求してください。"
+      }
+    ],
+    "infoSectionTitle": "お支払い確認情報",
+    "unavailableMsg": "現在、お支払い情報は利用できません。確認済みの支払い手順については公式サービス提供元にお問い合わせください。",
+    "noFakeNotice": "安全のため、当ポータルでは偽の決済ボタンや自動完了画面を一切使用しません。",
+    "configuredRecipient": "確認済み受取人",
+    "configuredMethod": "対応方法",
+    "configuredInstructions": "お支払い手順",
+    "configuredReceipt": "領収書・確認案内"
+  },
+  "refund": {
+    "heading": "返金およびキャンセルポリシー",
+    "subtitle": "キャンセル、未提供、一部完了、苦情に関する明確な規定です。",
+    "rightsBannerTitle": "法定の消費者権利は放棄できません",
+    "rightsBannerBody": "本サイトのいかなる規定も、法律に基づく必須の消費者権利を制限するものではありません。",
+    "sections": [
+      {
+        "number": "01",
+        "title": "サービス開始前のキャンセル",
+        "body": "作業開始前にキャンセルされた場合、合意条件に基づき全額返金の対象となります。"
+      },
+      {
+        "number": "02",
+        "title": "サービス開始後のキャンセル",
+        "body": "同意の上で作業開始後は、完了段階に応じて比例配分で返金を審査します。"
+      },
+      {
+        "number": "03",
+        "title": "サービス未提供の場合",
+        "body": "合意期限内にサービスが提供されない場合、全額返金を請求できます。"
+      },
+      {
+        "number": "04",
+        "title": "一部のみ完了した場合",
+        "body": "一部のみ提供された場合、未提供部分に応じた比例返金を申請できます。"
+      },
+      {
+        "number": "05",
+        "title": "異議のある取引",
+        "body": "二重引き落とし等があった場合はUTR番号を保管し、APEXと銀行へご連絡ください。"
+      },
+      {
+        "number": "06",
+        "title": "返金申請手順",
+        "body": "取引ID、日付、金額、理由を公式連絡先へ送信してください（OTPやPINは送信禁止）。"
+      },
+      {
+        "number": "07",
+        "title": "苦情申し立て手順",
+        "body": "解決しない場合は書面で苦情を提出でき、消費者保護機関への相談権利も維持されます。"
+      }
+    ]
+  },
+  "safety": {
+    "heading": "お客様の安全と詐欺防止",
+    "subtitle": "なりすましや金融詐欺から資産と端末を守るための重要な警告です。",
+    "cards": [
+      {
+        "title": "OTPを絶対に共有しない",
+        "body": "OTPは送金やログインを承認するものです。APEXがOTPを尋ねることはありません。"
+      },
+      {
+        "title": "UPI PINを絶対に共有しない",
+        "body": "UPI PINは送金専用であり、受取のために入力することは決してありません。"
+      },
+      {
+        "title": "銀行情報を共有しない",
+        "body": "カード番号、CVV、ネットバンキングのパスワードを他人に教えないでください。"
+      },
+      {
+        "title": "不明なAPKをインストールしない",
+        "body": "未検証のAPKや改造アプリにはスパイウェアが含まれる危険があります。"
+      },
+      {
+        "title": "端末の遠隔操作を許可しない",
+        "body": "AnyDeskやTeamViewerなどの画面共有アプリのインストール要求は拒否してください。"
+      },
+      {
+        "title": "偽のGarena社員を信用しない",
+        "body": "APEXはGarenaやFree Fireと無関係です。有料解除を謳う公式詐称者をブロックしてください。"
+      }
+    ],
+    "advisoryTitle": "信用する前に確認",
+    "advisoryBody": "TelegramやWhatsAppのメッセージに返信する前に、必ずこのポータルで公式連絡先をご確認ください。"
+  },
+  "contact": {
+    "heading": "公式お問い合わせ・苦情情報",
+    "subtitle": "領収書、確認、正式な苦情には下記の公式窓口のみをご利用ください。",
+    "channelsTitle": "設定済みの公式窓口",
+    "unconfiguredMsg": "公式の連絡先情報はまだ設定されていません。",
+    "unconfiguredNote": "公式窓口が設定されるまで、APEXを名乗る第三者アカウントへ送金しないでください。",
+    "telegramLabel": "公式 Telegram URL",
+    "whatsappLabel": "公式 WhatsApp URL",
+    "emailLabel": "サポートメール",
+    "hoursLabel": "対応時間",
+    "openChannel": "公式窓口を開く",
+    "notSet": "未設定",
+    "complaintTitle": "苦情提出手順",
+    "complaintSteps": [
+      {
+        "title": "取引証拠を準備",
+        "desc": "取引ID (UTR)、日付、金額、概要をまとめてください。"
+      },
+      {
+        "title": "機密情報を保護",
+        "desc": "OTP、UPI PIN、CVV、パスワードは絶対に添付しないでください。"
+      },
+      {
+        "title": "公式窓口へ送信",
+        "desc": "設定後に本ページに表示される公式メール、Telegram、WhatsAppのみを使用してください。"
+      },
+      {
+        "title": "法的権利の保持",
+        "desc": "やり取りの控えを保管し、未解決の場合は消費者保護機関にご相談いただけます。"
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – 公式通知ポータル",
+    "portalSubtitle": "独立サービス情報ポータル",
+    "affiliation": "APEXは独立したサービスであり、GarenaまたはFree Fireとは提携していません。",
+    "copyright": "Copyright © 2026–2027 APEX. All rights reserved.",
+    "links": {
+      "terms": "利用規約",
+      "payment": "お支払い通知",
+      "refund": "返金ポリシー",
+      "privacy": "プライバシー",
+      "safety": "安全ガイド"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

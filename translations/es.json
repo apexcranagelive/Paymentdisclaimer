@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "code": "es",
+    "name": "Spanish",
+    "nativeName": "Español",
+    "dir": "ltr",
+    "translationNotice": "Esta traducción al español se ofrece para comodidad del cliente. El texto en inglés constituye la referencia legal oficial."
+  },
+  "nav": {
+    "home": "Inicio",
+    "disclaimer": "Aviso legal",
+    "payment": "Aviso de pago",
+    "refund": "Reembolsos",
+    "safety": "Seguridad",
+    "contact": "Contacto",
+    "skipToContent": "Ir al contenido principal",
+    "menuToggle": "Abrir menú de navegación",
+    "themeDark": "Cambiar a tema oscuro",
+    "themeLight": "Cambiar a tema claro",
+    "searchLanguage": "Buscar idioma...",
+    "noLanguagesFound": "No se encontraron idiomas.",
+    "switchToEnglish": "Ver en inglés",
+    "fallbackNotice": "Algunos textos no estaban disponibles en el idioma seleccionado y se muestran en inglés."
+  },
+  "common": {
+    "brandName": "APEX",
+    "portalTitle": "APEX – Aviso Oficial de Pago y Condiciones de Servicio",
+    "docVersionLabel": "Versión del documento",
+    "lastUpdatedLabel": "Última actualización",
+    "readDisclaimerBtn": "Leer aviso legal completo",
+    "paymentNoticeBtn": "Aviso de pago",
+    "refundPolicyBtn": "Ver política de reembolso",
+    "safetyBtn": "Guía de seguridad",
+    "contactBtn": "Contacto y quejas",
+    "copyBtn": "Copiar texto legal",
+    "copiedMsg": "Aviso legal completo copiado al portapapeles.",
+    "printBtn": "Imprimir aviso",
+    "downloadBtn": "Descargar TXT",
+    "downloadedMsg": "Aviso legal descargado como archivo TXT.",
+    "shareBtn": "Compartir página",
+    "sharedMsg": "Enlace listo para compartir.",
+    "backToTop": "Volver arriba",
+    "loadingText": "Cargando Portal Oficial de Avisos APEX",
+    "unconfiguredBadge": "Modo de aviso sin configurar"
+  },
+  "home": {
+    "heading": "AVISO OFICIAL DE PAGO",
+    "subtitle": "Condiciones de servicio e información al cliente 2026–2027",
+    "announcementTitle": "Aviso legal obligatorio previo al pago",
+    "announcementBody": "Lea el aviso legal completo, las condiciones de pago y la política de reembolso antes de realizar cualquier pago.",
+    "docCardTitle": "Registro de publicación",
+    "docStatusLabel": "Estado del portal",
+    "docStatusValue": "Portal informativo independiente",
+    "docScopeLabel": "Período de vigencia",
+    "docScopeValue": "2026–2027",
+    "docAffiliationLabel": "Afiliación externa",
+    "docAffiliationValue": "Ninguna (sin vínculo con Garena ni Free Fire)",
+    "docJurisdictionLabel": "Marco legal",
+    "docJurisdictionValue": "Leyes aplicables de la India",
+    "highlightsKicker": "Resumen para el cliente",
+    "highlightsTitle": "Condiciones esenciales antes de continuar",
+    "highlightsLead": "Revise cómo opera APEX, cómo se protege su seguridad y qué derechos de reembolso y reclamación aplican.",
+    "safetyTitle": "Aviso de seguridad en pagos",
+    "safetyDesc": "Nunca comparta códigos OTP, PIN de UPI, claves bancarias ni contraseñas. Verifique la identidad del destinatario y guarde cada ID de transacción.",
+    "safetyLink": "Revisar condiciones de pago",
+    "rightsTitle": "Derechos del cliente e independencia",
+    "rightsDesc": "APEX es un proveedor independiente sin afiliación oficial con Garena o Free Fire. Los derechos legales del consumidor son irrenunciables.",
+    "rightsLink": "Leer las 12 cláusulas legales",
+    "refundTitle": "Resumen de reembolso y cancelación",
+    "refundDesc": "Existen reglas claras para cancelaciones antes o después del inicio, falta de entrega, cumplimiento parcial y transacciones disputadas.",
+    "refundLink": "Ver política completa",
+    "contactTitle": "Contacto y presentación de quejas",
+    "contactDesc": "Los canales oficiales y el procedimiento de quejas se publican aquí con transparencia. Verifique siempre antes de enviar fondos.",
+    "contactLink": "Abrir página de contacto"
+  },
+  "disclaimer": {
+    "heading": "Aviso Legal Completo y Condiciones de Servicio",
+    "subtitle": "Las 12 secciones informativas que rigen los servicios digitales de APEX, pagos, privacidad y protección al consumidor (2026–2027).",
+    "searchPlaceholder": "Buscar cláusulas (ej. Garena, reembolso, OTP, ley)...",
+    "expandAll": "Expandir todo",
+    "collapseAll": "Contraer todo",
+    "showingCount": "Mostrando {count} de 12 secciones",
+    "noResults": "Ninguna sección coincidió con su búsqueda.",
+    "resetSearch": "Limpiar búsqueda",
+    "ackCheckbox": "He leído y comprendido las Condiciones de Servicio y el Aviso de Pago de APEX.",
+    "ackNote": "Marcar esta casilla registra únicamente una confirmación local de lectura. No renuncia a derechos legales ni inicia ningún pago.",
+    "ackConfirmed": "Confirmación de lectura registrada localmente. No se ha iniciado ningún pago y sus derechos como consumidor permanecen intactos.",
+    "sections": [
+      {
+        "id": "nature-of-service",
+        "number": "01",
+        "title": "Naturaleza del servicio",
+        "paragraphs": [
+          "APEX actúa estrictamente como proveedor independiente de asistencia digital y soporte informativo. Los servicios se limitan a asesoría, orientación documental y asistencia administrativa solicitada voluntariamente.",
+          "APEX no es un editor de videojuegos, mesa de soporte oficial ni entidad financiera."
+        ]
+      },
+      {
+        "id": "no-official-affiliation",
+        "number": "02",
+        "title": "Sin afiliación oficial",
+        "paragraphs": [
+          "APEX es un proveedor independiente y NO está afiliado, respaldado ni patrocinado oficialmente por Garena International, Garena Online ni Free Fire.",
+          "Todas las marcas comerciales pertenecen a sus respectivos propietarios."
+        ]
+      },
+      {
+        "id": "no-unban-guarantee",
+        "number": "03",
+        "title": "Sin garantía de desbloqueo",
+        "paragraphs": [
+          "APEX no ofrece garantías de desbaneo ni resultados asegurados de recuperación de cuentas.",
+          "Garena conserva la autoridad única y definitiva sobre todas las restricciones y apelaciones de Free Fire."
+        ]
+      },
+      {
+        "id": "voluntary-payment-policy",
+        "number": "04",
+        "title": "Política de pago voluntario",
+        "paragraphs": [
+          "Todos los pagos a APEX son estrictamente voluntarios y solo deben realizarse tras leer el alcance del servicio, el importe total y la política de reembolso.",
+          "Nunca pague bajo presión ni promesas engañosas."
+        ]
+      },
+      {
+        "id": "refund-cancellation-policy",
+        "number": "05",
+        "title": "Política de reembolso y cancelación",
+        "paragraphs": [
+          "Las solicitudes de reembolso y cancelación se gestionan con transparencia conforme a las leyes indias aplicables y los términos acordados.",
+          "Puede solicitar revisión si el servicio no comenzó, no se entregó o se completó parcialmente."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "06",
+        "title": "Responsabilidades del cliente",
+        "paragraphs": [
+          "El cliente es responsable de leer todos los avisos antes de pagar, verificar al destinatario oficial y conservar recibos e IDs de transacción.",
+          "Detenga toda comunicación si alguien solicita claves bancarias, contraseñas o acceso remoto."
+        ]
+      },
+      {
+        "id": "privacy-account-security",
+        "number": "07",
+        "title": "Privacidad y seguridad de la cuenta",
+        "paragraphs": [
+          "APEX NUNCA solicitará su OTP, UPI PIN, PIN de cajero, CVV, banca en línea ni contraseñas personales.",
+          "Este portal estático no utiliza cookies de rastreo ni requiere inicio de sesión."
+        ]
+      },
+      {
+        "id": "prohibited-activities",
+        "number": "08",
+        "title": "Actividades prohibidas",
+        "paragraphs": [
+          "Se prohíbe estrictamente el acceso no autorizado, hackeo, phishing, distribución de APK maliciosos o suplantación del personal de Garena.",
+          "Se rechaza toda solicitud ilegal o fraudulenta."
+        ]
+      },
+      {
+        "id": "customer-complaints-rights",
+        "number": "09",
+        "title": "Quejas y derechos del cliente",
+        "paragraphs": [
+          "Los clientes conservan todos sus derechos legales y de consumo. Ningún descargo puede eliminar responsabilidades legales obligatorias.",
+          "Tiene derecho a recibir recibos, aclaraciones escritas y acudir a organismos de protección al consumidor."
+        ]
+      },
+      {
+        "id": "applicable-indian-laws",
+        "number": "10",
+        "title": "Leyes indias aplicables",
+        "paragraphs": [
+          "Estos avisos y cualquier disputa se rigen por las leyes aplicables de la India, incluida la Ley de Protección al Consumidor de 2019, la Ley de TI de 2000 y la Ley de Contratos de 1872.",
+          "Nada limita la jurisdicción de los tribunales indios competentes."
+        ]
+      },
+      {
+        "id": "honest-communication",
+        "number": "11",
+        "title": "Comunicación honesta",
+        "paragraphs": [
+          "APEX se compromete a una comunicación clara y veraz, sin urgencia falsa, cifras inventadas ni pantallas falsas de confirmación.",
+          "Las traducciones se facilitan por conveniencia; el texto en inglés prevalece como referencia legal."
+        ]
+      },
+      {
+        "id": "final-acknowledgement",
+        "number": "12",
+        "title": "Reconocimiento final",
+        "paragraphs": [
+          "Al continuar, reconoce que APEX es independiente de Garena y Free Fire, que no garantiza desbaneos y que sus derechos como consumidor permanecen protegidos.",
+          "Si los canales de pago o contacto figuran sin configurar, no envíe dinero a terceros no oficiales."
+        ]
+      }
+    ]
+  },
+  "payment": {
+    "heading": "AVISO IMPORTANTE DE PAGO",
+    "subtitle": "Lea cada regla de verificación antes de autorizar cualquier transferencia.",
+    "checklistTitle": "Lista de verificación previa al pago",
+    "items": [
+      {
+        "title": "Lea las condiciones del servicio antes de pagar",
+        "desc": "Revise las 12 secciones del Aviso Legal y la Política de Reembolso antes de transferir."
+      },
+      {
+        "title": "Verifique la identidad del destinatario",
+        "desc": "Confirme que el destinatario coincida con los canales oficiales publicados en este portal."
+      },
+      {
+        "title": "Confirme el monto total a pagar",
+        "desc": "Obtenga confirmación escrita del precio total exacto sin cargos ocultos."
+      },
+      {
+        "title": "Nunca comparta OTP ni UPI PIN",
+        "desc": "Ningún proveedor legítimo solicita OTP, PIN ni contraseñas para verificar un pago."
+      },
+      {
+        "title": "Conserve recibos e IDs de transacción",
+        "desc": "Guarde capturas de pantalla, números UTR y comprobantes de cada operación."
+      },
+      {
+        "title": "Nunca pague por promesas garantizadas de desbaneo",
+        "desc": "APEX no garantiza desbloqueos. Garena tiene la autoridad final."
+      },
+      {
+        "title": "Solicite recibo y aclaración al proveedor",
+        "desc": "Pida su recibo oficial y confirmación escrita inmediatamente después de pagar."
+      }
+    ],
+    "infoSectionTitle": "Información de confirmación de pago",
+    "unavailableMsg": "La información de pago no está disponible actualmente. Contacte al proveedor de servicios oficial para recibir instrucciones verificadas.",
+    "noFakeNotice": "Para su seguridad, este portal no utiliza botones de pago falsos ni confirmaciones automáticas simuladas.",
+    "configuredRecipient": "Destinatario verificado",
+    "configuredMethod": "Método aceptado",
+    "configuredInstructions": "Instrucciones de pago",
+    "configuredReceipt": "Guía de recibo y confirmación"
+  },
+  "refund": {
+    "heading": "Política de Reembolso y Cancelación",
+    "subtitle": "Reglas transparentes sobre cancelaciones, falta de entrega, cumplimiento parcial y quejas.",
+    "rightsBannerTitle": "Los derechos obligatorios del consumidor son irrenunciables",
+    "rightsBannerBody": "Ninguna cláusula de este sitio puede restringir ni anular los derechos legales obligatorios del consumidor.",
+    "sections": [
+      {
+        "number": "01",
+        "title": "Cancelación antes de iniciar el servicio",
+        "body": "Si cancela antes de que comience el trabajo, tiene derecho al reembolso íntegro de la tarifa pagada según lo acordado."
+      },
+      {
+        "number": "02",
+        "title": "Cancelación después de iniciar el servicio",
+        "body": "Una vez iniciado el trabajo con su consentimiento, cualquier reembolso se evalúa proporcionalmente según las etapas completadas."
+      },
+      {
+        "number": "03",
+        "title": "Servicio no entregado",
+        "body": "Si APEX no entrega el servicio acordado en el plazo indicado sin prórroga pactada, puede solicitar reembolso total."
+      },
+      {
+        "number": "04",
+        "title": "Cumplimiento parcial del servicio",
+        "body": "Cuando solo se completa una parte del servicio, puede solicitar un reembolso proporcional por la parte no entregada."
+      },
+      {
+        "number": "05",
+        "title": "Transacciones disputadas",
+        "body": "Ante cargos duplicados o no autorizados, conserve su UTR y contacte de inmediato a APEX y a su banco."
+      },
+      {
+        "number": "06",
+        "title": "Procedimiento de solicitud de reembolso",
+        "body": "Envíe su solicitud por el canal oficial con ID de transacción, fecha, monto y motivo. Nunca incluya OTP ni PIN."
+      },
+      {
+        "number": "07",
+        "title": "Procedimiento de quejas",
+        "body": "Si una disputa no se resuelve, presente una queja formal por escrito; siempre conserva el derecho de acudir a autoridades de consumo."
+      }
+    ]
+  },
+  "safety": {
+    "heading": "Seguridad del Cliente y Prevención de Estafas",
+    "subtitle": "Advertencias esenciales para proteger su dinero, dispositivo y credenciales.",
+    "cards": [
+      {
+        "title": "Nunca comparta su OTP",
+        "body": "Los códigos OTP autorizan transferencias y accesos. APEX nunca pedirá un OTP por SMS ni correo."
+      },
+      {
+        "title": "Nunca comparta su UPI PIN",
+        "body": "Su UPI PIN solo sirve para enviar pagos en su propio teléfono. Nunca lo ingrese para recibir dinero."
+      },
+      {
+        "title": "Nunca comparta credenciales bancarias",
+        "body": "No revele números de tarjeta, códigos CVV ni claves de banca en línea bajo ningún pretexto."
+      },
+      {
+        "title": "Nunca instale archivos APK desconocidos",
+        "body": "No descargue APK no verificados ni apps modificadas; suelen contener software espía."
+      },
+      {
+        "title": "Nunca dé acceso remoto a su teléfono",
+        "body": "Rechace instalar aplicaciones de control remoto como AnyDesk o TeamViewer."
+      },
+      {
+        "title": "Nunca confíe en falsos empleados de Garena",
+        "body": "APEX es independiente de Garena y Free Fire. Bloquee a quien prometa desbaneos privados pagados."
+      }
+    ],
+    "advisoryTitle": "Verifique antes de confiar",
+    "advisoryBody": "Compruebe siempre los canales oficiales publicados en este portal antes de responder mensajes en Telegram, WhatsApp o redes sociales."
+  },
+  "contact": {
+    "heading": "Contacto Oficial e Información de Quejas",
+    "subtitle": "Utilice únicamente los canales oficiales publicados aquí para recibos, consultas y quejas.",
+    "channelsTitle": "Canales oficiales configurados",
+    "unconfiguredMsg": "La información de contacto oficial aún no ha sido configurada.",
+    "unconfiguredNote": "Mientras los canales oficiales no estén configurados aquí, no envíe dinero ni documentos a terceros que digan representar a APEX.",
+    "telegramLabel": "URL oficial de Telegram",
+    "whatsappLabel": "URL oficial de WhatsApp",
+    "emailLabel": "Correo de soporte",
+    "hoursLabel": "Horario de atención",
+    "openChannel": "Abrir canal oficial",
+    "notSet": "No configurado",
+    "complaintTitle": "Instrucciones para presentar quejas",
+    "complaintSteps": [
+      {
+        "title": "Reúna las pruebas de transacción",
+        "desc": "Incluya ID de transacción (UTR), fecha, importe pagado y resumen del caso."
+      },
+      {
+        "title": "Proteja datos sensibles",
+        "desc": "NO adjunte OTP, UPI PIN, CVV ni contraseñas."
+      },
+      {
+        "title": "Envíe por el canal oficial",
+        "desc": "Use únicamente el correo, Telegram o WhatsApp oficial cuando esté configurado en esta página."
+      },
+      {
+        "title": "Conserve sus derechos legales",
+        "desc": "Guarde copias de todo; si no se resuelve, puede acudir a organismos de protección al consumidor."
+      }
+    ]
+  },
+  "footer": {
+    "portalTitle": "APEX – PORTAL OFICIAL DE AVISOS",
+    "portalSubtitle": "Portal Independiente de Información de Servicios",
+    "affiliation": "APEX es un servicio independiente y no está afiliado con Garena ni Free Fire.",
+    "copyright": "Copyright © 2026–2027 APEX. Todos los derechos reservados.",
+    "links": {
+      "terms": "Condiciones de Servicio",
+      "payment": "Aviso de Pago",
+      "refund": "Política de Reembolso",
+      "privacy": "Privacidad",
+      "safety": "Seguridad del Cliente"
+    }
+  },
+  "registry": {
+    "kicker": "Visitor Verification & 100 Official Unique IDs",
+    "sectionTitle": "Enter Your Real Name & Search Official Unique IDs",
+    "sectionLead": "First enter your real name and accept the complete APEX legal disclaimer to receive one of 100 official Unique IDs. Anyone can verify or search any Unique ID below.",
+    "step1Title": "Step 1: Enter Your Real Name",
+    "step1Body": "Provide your real full name first, then read and accept the complete 12-part disclaimer to claim your official APEX Unique ID.",
+    "realNameLabel": "Your Real Full Name",
+    "realNamePlaceholder": "Enter your real full name (e.g., Rahul Sharma)",
+    "proceedAcceptBtn": "Proceed to Read & Accept",
+    "claimBtn": "Accept & Issue My Unique ID",
+    "issuingBtn": "Assigning Unique ID...",
+    "issuedCardTitle": "Official APEX Unique ID Issued",
+    "copyIdBtn": "Copy Unique ID",
+    "idCopied": "Unique ID copied to clipboard.",
+    "yourIssuedPrefix": "Your Issued Unique ID:",
+    "invalidNameError": "Please enter your real full name (2 to 80 characters) before accepting.",
+    "mustAcceptCheckbox": "Please check the acknowledgement box confirming you read the disclaimer first.",
+    "poolExhausted": "All 100 official APEX Unique IDs have already been issued.",
+    "serviceUnavailable": "Registry database is currently unavailable.",
+    "claimFailedError": "Could not issue a Unique ID right now. Please try again.",
+    "alreadyIssuedToast": "Your issued Unique ID is ready: ",
+    "issuedSuccessToast": "Assigned Official Unique ID: ",
+    "searchCardTitle": "Public Unique ID Search (100-ID Registry)",
+    "searchCardBody": "Anyone can search an official Unique ID (APEX-2026-001 to APEX-2026-100 or slot number 1–100) to verify its live status.",
+    "searchPlaceholder": "Enter Unique ID (e.g., APEX-2026-001 or 42)...",
+    "searchBtn": "Search ID",
+    "poolStats": "{claimed} / 100 Issued · {remaining} Available",
+    "toggleDirectoryBtn": "Browse All 100 Unique IDs",
+    "batchAll": "All 100",
+    "directoryCount": "Showing {count} of 100 Official Unique IDs",
+    "searchEmptyPrompt": "Enter a Unique ID such as APEX-2026-001 or a slot number between 1 and 100.",
+    "searchingMsg": "Checking registry record...",
+    "lookupError": "Unable to query the registry right now. Please try again.",
+    "resultVerifiedTitle": "Verified & Issued Unique ID",
+    "resultAvailableTitle": "Valid Official Registry ID — Unclaimed",
+    "resultAvailableBody": "This ID ({id}) is part of the 100 official APEX registry IDs and has not yet been assigned to a visitor.",
+    "resultInvalidTitle": "Not Found in Official 100-ID Registry",
+    "resultInvalidBody": "Only Unique IDs between APEX-2026-001 and APEX-2026-100 belong to the official APEX registry.",
+    "labelUniqueId": "Unique ID",
+    "labelRealName": "Registered Real Name",
+    "labelStatus": "Acceptance Status",
+    "statusAccepted": "Read & Accepted",
+    "labelVersion": "Document Version",
+    "labelAcceptedAt": "Accepted At"
+  }
+}

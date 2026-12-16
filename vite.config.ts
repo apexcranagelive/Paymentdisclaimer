@@ -1,5 +1,3 @@
-import tailwindcss from '@tailwindcss/vite';
-import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
@@ -7,43 +5,50 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     plugins: [
-      react(),
-      tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
       {
-        name: 'copy-unbundled-src-assets',
+        name: 'copy-static-portal-assets',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
             return;
           }
           const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
-          const distAssets = path.resolve(distDir, 'src/assets');
-          if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
-            fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
+          const dirsToCopy = ['assets', 'translations'];
+          const filesToCopy = ['config.json', 'firebase-applet-config.json', 'robots.txt', 'sitemap.xml', 'README.md'];
+
+          for (const dir of dirsToCopy) {
+            const srcPath = path.resolve(__dirname, dir);
+            const destPath = path.resolve(distDir, dir);
+            if (fs.existsSync(distDir) && fs.existsSync(srcPath)) {
+              fs.cpSync(srcPath, destPath, {recursive: true, force: true});
+            }
+          }
+
+          for (const file of filesToCopy) {
+            const srcFile = path.resolve(__dirname, file);
+            const destFile = path.resolve(distDir, file);
+            if (fs.existsSync(distDir) && fs.existsSync(srcFile)) {
+              fs.copyFileSync(srcFile, destFile);
+            }
           }
         },
       },
     ],
-    // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
-    // with HMR disabled cannot split React across mismatched .vite/deps hashes.
-    optimizeDeps: {
-      include: ['react', 'react-dom', 'react-dom/client', 'lucide-react'],
-    },
-    resolve: {
-      dedupe: ['react', 'react-dom'],
-      alias: {
-        '@': path.resolve(__dirname, '.'),
+    build: {
+      rollupOptions: {
+        external: [/^https:\/\/www\.gstatic\.com\//],
+        input: {
+          index: path.resolve(__dirname, 'index.html'),
+          disclaimer: path.resolve(__dirname, 'disclaimer.html'),
+          paymentNotice: path.resolve(__dirname, 'payment-notice.html'),
+          refundPolicy: path.resolve(__dirname, 'refund-policy.html'),
+          customerSafety: path.resolve(__dirname, 'customer-safety.html'),
+          contact: path.resolve(__dirname, 'contact.html'),
+        },
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
-      // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };
